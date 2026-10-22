@@ -3,7 +3,6 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { MeshGradientBackground } from "@/components/marketing/MeshGradientBackground";
-import { AuroraSection } from "@/components/marketing/AuroraSection";
 import { GlassCard } from "@/components/marketing/GlassCard";
 import { BentoCell } from "@/components/marketing/BentoCell";
 import {
@@ -148,15 +147,15 @@ export function ServicesPage() {
               delay={0}
               className="col-span-1 md:col-span-2 lg:col-span-3"
             >
-              <AuroraSection
+              <MeshGradientBackground
+                variant="noche"
                 as="div"
-                className="mkt-mesh-noche rounded-2xl"
-                scrim="dark"
+                className="rounded-2xl overflow-hidden"
               >
                 <GlassCard interactive tone="dark">
                   <ServiceCardBody cardKey={featuredCard.key} featured />
                 </GlassCard>
-              </AuroraSection>
+              </MeshGradientBackground>
             </VibrantFadeUp>
 
             {/* Regular service cells */}
