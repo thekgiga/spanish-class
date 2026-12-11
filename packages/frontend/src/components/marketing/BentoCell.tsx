@@ -14,11 +14,11 @@ interface Props {
 }
 
 const toneClasses: Record<BentoCellTone, string> = {
-  noche:        'mkt-mesh-noche text-[hsl(var(--mkt-azahar))]',
-  fiesta:       'mkt-mesh-fiesta text-[hsl(var(--mkt-azahar))]',
-  sol:          'mkt-mesh-sol text-[hsl(var(--mkt-noche))]',
-  mediterraneo: 'mkt-mesh-mediterraneo text-[hsl(var(--mkt-azahar))]',
-  azahar:       'bg-[hsl(var(--mkt-azahar))] text-[hsl(var(--mkt-noche))]',
+  noche:        'bg-[hsl(var(--mkt-noche))] border border-white/[0.12] text-[hsl(var(--mkt-azahar))]',
+  fiesta:       'bg-[hsl(var(--mkt-fiesta))] border border-white/[0.18] text-[hsl(var(--mkt-azahar))]',
+  sol:          'bg-[hsl(var(--mkt-sol))] border border-black/[0.10] text-[hsl(var(--mkt-noche))]',
+  mediterraneo: 'bg-[hsl(var(--mkt-mediterraneo))] border border-white/[0.18] text-[hsl(var(--mkt-azahar))]',
+  azahar:       'bg-[hsl(var(--mkt-azahar))] border border-[hsl(var(--mkt-noche)/0.10)] text-[hsl(var(--mkt-noche))]',
   'glass-dark':  'backdrop-blur-md bg-[hsl(var(--mkt-glass-bg)/0.08)] border border-[hsl(var(--mkt-glass-border)/0.15)] text-[hsl(var(--mkt-azahar))]',
   'glass-light': 'backdrop-blur-md bg-[hsl(0_0%_100%/0.75)] border border-[hsl(var(--mkt-glass-border)/0.2)] text-[hsl(var(--mkt-noche))]',
 };

@@ -10,7 +10,7 @@ import {
   type GuideArticleMeta,
 } from "@/content/elite-guide";
 import { MeshGradientBackground } from "@/components/marketing/MeshGradientBackground";
-import { GlassCard } from "@/components/marketing/GlassCard";
+import { BentoCell } from "@/components/marketing/BentoCell";
 import {
   SolRule,
   MarketingPageHeader,
@@ -33,6 +33,13 @@ const THEME_ICONS: Record<GuideTheme, React.ElementType> = {
   stories: Compass,
 };
 
+const THEME_TONES: Record<GuideTheme, 'noche' | 'mediterraneo' | 'fiesta'> = {
+  study:    'mediterraneo',
+  language: 'fiesta',
+  living:   'noche',
+  stories:  'mediterraneo',
+};
+
 /** Top-of-page intent shortcuts. `anchor` targets a theme section id below. */
 const PATHS: { key: string; anchor: string; Icon: React.ElementType }[] = [
   { key: "study", anchor: "guide-study", Icon: GraduationCap },
@@ -53,7 +60,7 @@ function ArticleCard({ slug, rubric, titleKey, excerptKey }: {
       to={`/elite-guide/${slug}`}
       className="group flex h-full flex-col overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--mkt-mediterraneo))] focus-visible:ring-offset-2 rounded-2xl"
     >
-      <GlassCard tone="light" interactive className="flex flex-1 flex-col h-full">
+      <div className="flex flex-1 flex-col h-full rounded-2xl bg-surface border border-line group-hover:border-[hsl(var(--mkt-mediterraneo))] transition-colors">
         <div className="flex flex-1 flex-col p-5">
           <div className="mb-3 flex items-center gap-1.5">
             <Icon className="h-3.5 w-3.5 text-[hsl(var(--mkt-mediterraneo))] shrink-0" aria-hidden="true" />
@@ -72,7 +79,7 @@ function ArticleCard({ slug, rubric, titleKey, excerptKey }: {
             <ArrowRight className="h-3.5 w-3.5 translate-x-0 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
           </div>
         </div>
-      </GlassCard>
+      </div>
     </Link>
   );
 }
@@ -81,17 +88,17 @@ function ArticleCard({ slug, rubric, titleKey, excerptKey }: {
 function StartHereCard({ slug }: { slug: string }) {
   const { t } = useTranslation("elite-guide");
   return (
-    <section className="bg-mkt-azahar pt-14 sm:pt-20">
-      <div className="mx-auto max-w-screen-lg px-4 sm:px-6 lg:px-8">
+    <MeshGradientBackground variant="noche" as="section" className="pt-0 pb-14 sm:pb-20">
+      <div className="mx-auto max-w-screen-lg px-4 sm:px-6 lg:px-8 pt-14 sm:pt-20">
         <VibrantFadeUp>
-          <div className="rounded-ui-lg border border-line bg-surface p-6 sm:p-10">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-[hsl(var(--mkt-mediterraneo))]">
+          <div className="rounded-2xl border border-white/10 bg-white/5 p-6 sm:p-10">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-mkt-sol">
               {t("start_here.label")}
             </p>
-            <h2 className="max-w-2xl font-display text-2xl font-semibold leading-snug text-ink sm:text-3xl">
+            <h2 className="max-w-2xl font-display text-2xl font-semibold leading-snug text-mkt-azahar sm:text-3xl">
               {t("start_here.title")}
             </h2>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-secondary">
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-mkt-azahar/80">
               {t("start_here.body")}
             </p>
             <Button variant="primary" size="lg" className="mt-6" asChild>
@@ -103,7 +110,7 @@ function StartHereCard({ slug }: { slug: string }) {
           </div>
         </VibrantFadeUp>
       </div>
-    </section>
+    </MeshGradientBackground>
   );
 }
 
@@ -148,22 +155,25 @@ function PathsRow() {
 function ThemeSection({ theme, articles }: { theme: GuideTheme; articles: GuideArticleMeta[] }) {
   const { t } = useTranslation("elite-guide");
   const Icon = THEME_ICONS[theme];
+  const tone = THEME_TONES[theme];
   return (
     <section id={`guide-${theme}`} tabIndex={-1} className="scroll-mt-24 focus:outline-none">
       <VibrantFadeUp>
-        <div className="flex items-start gap-3 border-b border-line pb-4">
-          <Icon className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--mkt-mediterraneo))]" aria-hidden="true" />
-          <div>
-            <h2 className="font-display text-xl font-semibold text-ink sm:text-2xl">
-              {t(`themes.${theme}.label`)}
-            </h2>
-            <p className="mt-1 max-w-2xl text-small leading-relaxed text-ink-secondary">
-              {t(`themes.${theme}.description`)}
-            </p>
+        <BentoCell tone={tone} className="py-4 px-5 mb-6">
+          <div className="flex items-start gap-3">
+            <Icon className="mt-0.5 h-5 w-5 shrink-0 text-mkt-sol" aria-hidden="true" />
+            <div>
+              <h2 className="font-display text-xl font-semibold text-mkt-azahar sm:text-2xl">
+                {t(`themes.${theme}.label`)}
+              </h2>
+              <p className="mt-1 max-w-2xl text-small leading-relaxed text-mkt-azahar/75">
+                {t(`themes.${theme}.description`)}
+              </p>
+            </div>
           </div>
-        </div>
+        </BentoCell>
       </VibrantFadeUp>
-      <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {articles.map((article, i) => (
           <VibrantFadeUp key={article.slug} delay={i * 0.04}>
             <ArticleCard

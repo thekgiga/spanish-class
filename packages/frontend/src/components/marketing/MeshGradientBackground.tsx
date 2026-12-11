@@ -12,6 +12,13 @@ interface Props {
   as?: 'div' | 'section' | 'header';
 }
 
+const variantClasses: Record<MeshVariant, string> = {
+  noche:        'mkt-mesh-noche',
+  fiesta:       'mkt-mesh-fiesta',
+  sol:          'mkt-mesh-sol',
+  mediterraneo: 'mkt-mesh-mediterraneo',
+};
+
 /**
  * Full-bleed mesh gradient background.
  * Pure CSS: 3–4 stacked radial-gradient stops — no canvas, no WebGL.
@@ -30,7 +37,7 @@ export function MeshGradientBackground({
   return (
     <Tag
       className={cn(
-        `mkt-mesh-${variant}`,
+        variantClasses[variant],
         shouldAnimate && 'mkt-mesh-animate md:mkt-mesh-animate',
         className,
       )}

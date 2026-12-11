@@ -4,8 +4,7 @@ import { useTranslation } from 'react-i18next';
 
 import { SEOMeta } from '@/components/shared/SEOMeta';
 import { MeshGradientBackground } from '@/components/marketing/MeshGradientBackground';
-import { AuroraSection } from '@/components/marketing/AuroraSection';
-import { GlassCard } from '@/components/marketing/GlassCard';
+import { BentoCell } from '@/components/marketing/BentoCell';
 import {
   MarketingPageHeader,
   VibrantSectionLabel,
@@ -62,15 +61,11 @@ export function ContactPage() {
         </div>
       </MeshGradientBackground>
 
-      {/* ── Multi-step form on aurora background ── */}
-      <AuroraSection
-        blobs={[
-          { color: 'fiesta', size: 'w-[480px] h-[400px]', position: '-top-20 -left-24', opacity: 0.45 },
-          { color: 'sol',    size: 'w-[400px] h-[360px]', position: '-bottom-10 -right-20', opacity: 0.4 },
-        ]}
-        scrim="dark"
+      {/* ── Form + contact info on noche mesh ── */}
+      <MeshGradientBackground
+        variant="noche"
         as="section"
-        className="bg-[hsl(var(--mkt-noche))] py-20"
+        className="py-20"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-3 gap-12 items-start">
@@ -78,35 +73,34 @@ export function ContactPage() {
             {/* ── Form card ── */}
             <div className="lg:col-span-2">
               <VibrantFadeUp>
-                <GlassCard tone="dark" className="p-8">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
                   <MultiStepConsultationForm preselectedService={interest} />
-                </GlassCard>
+                </div>
               </VibrantFadeUp>
             </div>
 
             {/* ── Contact info ── */}
             <div className="space-y-8">
               <VibrantFadeUp delay={0.15}>
-                <GlassCard tone="dark" className="p-6 space-y-5">
+                <BentoCell tone="mediterraneo" className="p-6 space-y-5">
                   <VibrantSectionLabel tone="sol">{t('contact.info_title')}</VibrantSectionLabel>
                   <SolRule />
 
                   {/* Email */}
                   <div className="flex items-start gap-4">
                     <span
-                      className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl"
-                      style={{ background: 'linear-gradient(135deg, hsl(var(--mkt-mediterraneo)), hsl(var(--mkt-sol)))' }}
+                      className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl bg-white/15"
                       aria-hidden="true"
                     >
-                      <Mail className="w-5 h-5 text-white" />
+                      <Mail className="w-5 h-5 text-mkt-azahar" />
                     </span>
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--mkt-sol))]">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-mkt-sol">
                         {t('contact.info_email_label')}
                       </p>
                       <a
                         href="mailto:professor@spanishclass.com"
-                        className="text-sm text-[hsl(var(--mkt-azahar)/0.85)] hover:text-[hsl(var(--mkt-sol))] transition-colors break-all"
+                        className="text-sm text-mkt-azahar/85 hover:text-mkt-sol transition-colors break-all"
                       >
                         professor@spanishclass.com
                       </a>
@@ -116,17 +110,16 @@ export function ContactPage() {
                   {/* Location */}
                   <div className="flex items-start gap-4">
                     <span
-                      className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl"
-                      style={{ background: 'linear-gradient(135deg, hsl(var(--mkt-fiesta)), hsl(var(--mkt-sol)))' }}
+                      className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl bg-white/15"
                       aria-hidden="true"
                     >
-                      <MapPin className="w-5 h-5 text-white" />
+                      <MapPin className="w-5 h-5 text-mkt-azahar" />
                     </span>
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--mkt-sol))]">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-mkt-sol">
                         {t('contact.info_location_label')}
                       </p>
-                      <p className="text-sm text-[hsl(var(--mkt-azahar)/0.85)]">
+                      <p className="text-sm text-mkt-azahar/85">
                         {t('contact.info_location_value')}
                       </p>
                     </div>
@@ -135,32 +128,31 @@ export function ContactPage() {
                   {/* Instagram */}
                   <div className="flex items-start gap-4">
                     <span
-                      className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl"
-                      style={{ background: 'linear-gradient(135deg, #e1306c, #833ab4)' }}
+                      className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl bg-white/15"
                       aria-hidden="true"
                     >
-                      <Instagram className="w-5 h-5 text-white" />
+                      <Instagram className="w-5 h-5 text-mkt-azahar" />
                     </span>
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--mkt-sol))]">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-mkt-sol">
                         {t('contact.info_instagram_label')}
                       </p>
                       <a
                         href="https://www.instagram.com/elite.education.rs/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm text-[hsl(var(--mkt-azahar)/0.85)] hover:text-[hsl(var(--mkt-fiesta))] transition-colors"
+                        className="text-sm text-mkt-azahar/85 hover:text-mkt-fiesta transition-colors"
                       >
                         @elite.education.rs
                       </a>
                     </div>
                   </div>
-                </GlassCard>
+                </BentoCell>
               </VibrantFadeUp>
             </div>
           </div>
         </div>
-      </AuroraSection>
+      </MeshGradientBackground>
     </>
   );
 }

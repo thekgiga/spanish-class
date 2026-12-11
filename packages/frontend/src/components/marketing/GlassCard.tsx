@@ -42,8 +42,6 @@ export function GlassCard({ children, tone = 'dark', interactive = false, classN
             ? 'hover:bg-[hsl(var(--mkt-glass-bg)/0.14)] hover:border-[hsl(var(--mkt-glass-border)/0.25)]'
             : 'hover:bg-[hsl(0_0%_100%/0.9)] hover:border-[hsl(var(--mkt-glass-border)/0.3)]',
         ],
-        // @supports fallback via CSS — solid background when no backdrop-filter
-        '[&:not([supports-backdrop-filter])]:bg-[hsl(var(--mkt-noche)/0.92)]',
         className,
       )}
     >

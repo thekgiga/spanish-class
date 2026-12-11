@@ -14,7 +14,6 @@ import {
   Tent,
   Lightbulb,
   Eye,
-  type LucideIcon,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
@@ -25,8 +24,6 @@ import {
   SpineNode,
 } from "@/components/shared/editorial-helpers";
 import { MeshGradientBackground } from '@/components/marketing/MeshGradientBackground';
-import { AuroraSection } from '@/components/marketing/AuroraSection';
-import { GlassCard } from '@/components/marketing/GlassCard';
 import { BentoCell } from '@/components/marketing/BentoCell';
 import { SolRule, VibrantSectionLabel } from '@/components/marketing/vibrant-helpers';
 import { magneticCta } from '@/lib/motion';
@@ -61,10 +58,10 @@ function HeroSection() {
     <MeshGradientBackground
       variant="noche"
       animate
-      className="relative flex min-h-screen items-center overflow-hidden py-16 sm:py-24"
+      className="relative flex min-h-screen items-center overflow-hidden"
     >
       <section
-        className="relative flex min-h-screen items-center overflow-hidden bg-transparent py-16 sm:py-24 w-full"
+        className="relative flex min-h-screen items-center overflow-hidden bg-transparent w-full"
         aria-label={t("hero.title")}
       >
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
@@ -88,14 +85,13 @@ function HeroSection() {
               loading="eager"
             />
           )}
-          {/* Duotone scrim — noche tint + mediterráneo overlay */}
-          <div className="absolute inset-0 bg-mkt-noche/55 mix-blend-multiply" aria-hidden="true" />
-          <div className="absolute inset-0 bg-mkt-mediterraneo/30 mix-blend-multiply" aria-hidden="true" />
-          <div className="absolute inset-0 bg-gradient-to-r from-mkt-noche/80 via-mkt-noche/30 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-mkt-noche/50 to-transparent" />
+          {/* Light scrim — just enough for text legibility, video stays visible */}
+          <div className="absolute inset-0 bg-mkt-noche/30" aria-hidden="true" />
+          <div className="absolute inset-0 bg-gradient-to-r from-mkt-noche/60 via-mkt-noche/20 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-mkt-noche/40 to-transparent" />
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-screen-xl px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto w-full max-w-screen-xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
           <motion.div
             variants={container}
             initial="hidden"
@@ -183,15 +179,7 @@ function HeroSection() {
 function FounderSection() {
   const { t } = useTranslation("home");
   return (
-    <AuroraSection
-      blobs={[
-        { color: 'violeta', size: 'w-[400px] h-[320px]', position: '-top-20 -left-16' },
-        { color: 'sol',     size: 'w-[360px] h-[280px]', position: '-bottom-16 -right-12' },
-      ]}
-      scrim="none"
-      as="section"
-      className="border-t border-line"
-    >
+    <section className="border-t border-line">
       <div id="founder" className="grid md:grid-cols-5 gap-0">
 
         {/* Left (3 cols): text on azahar */}
@@ -251,7 +239,7 @@ function FounderSection() {
         </FadeUp>
 
       </div>
-    </AuroraSection>
+    </section>
   );
 }
 
@@ -350,15 +338,7 @@ function BentoServicesShowcase() {
   }) as string[];
 
   return (
-    <AuroraSection
-      blobs={[
-        { color: 'fiesta',       size: 'w-[400px] h-[320px]', position: '-top-20 -left-16' },
-        { color: 'mediterraneo', size: 'w-[360px] h-[280px]', position: '-bottom-16 -right-12' },
-      ]}
-      scrim="none"
-      as="section"
-      className="border-t border-line bg-canvas py-16 sm:py-24"
-    >
+    <section className="border-t border-line bg-canvas py-16 sm:py-24">
       <div id="services-preview" className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
         <FadeUp className="mb-10 max-w-2xl">
           <SectionLabel>{t("services.label")}</SectionLabel>
@@ -373,9 +353,9 @@ function BentoServicesShowcase() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
 
-          {/* Lead tile s02 — colSpan=2, glass-dark */}
+          {/* Lead tile s02 — colSpan=2, noche (solid — avoids backdrop-filter inside AuroraSection blur) */}
           <FadeUp className="md:col-span-2">
-            <BentoCell colSpan={2} tone="glass-dark" className="h-full">
+            <BentoCell colSpan={2} tone="noche" className="h-full">
               <Link to="/services#s02" className="group flex flex-col h-full min-h-[280px]">
                 <div className="flex items-center justify-between gap-4">
                   <span className="inline-flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-ui-md bg-white/10">
@@ -517,53 +497,52 @@ function BentoServicesShowcase() {
 
         </div>
       </div>
-    </AuroraSection>
+    </section>
   );
 }
 
 // ── Standout — four differentiators ──────────────────────────────────────────
 
-const STANDOUT_ICONS: LucideIcon[] = [Compass, GraduationCap, Eye, HeartHandshake];
+const STANDOUT_ITEMS = [
+  { key: "i01" as const, Icon: Compass,        tone: "noche"        as const },
+  { key: "i02" as const, Icon: GraduationCap,  tone: "fiesta"       as const },
+  { key: "i03" as const, Icon: Eye,            tone: "mediterraneo" as const },
+  { key: "i04" as const, Icon: HeartHandshake, tone: "noche"        as const },
+] as const;
 
 function StandoutSection() {
   const { t } = useTranslation("home");
-  const items = (["i01", "i02", "i03", "i04"] as const).map((key, i) => ({
-    key,
-    Icon: STANDOUT_ICONS[i],
-    title: t(`standout.${key}_title`),
-    body: t(`standout.${key}_body`),
-  }));
 
   return (
-    <section id="why-us" className="bg-canvas-subtle border-t border-line py-14 sm:py-20">
-      <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
+    <MeshGradientBackground variant="noche" animate as="section" className="border-t border-line py-14 sm:py-20">
+      <div id="why-us" className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
         <FadeUp className="mb-10 max-w-2xl">
           <SectionLabel>{t("standout.label")}</SectionLabel>
           <SolRule className="mb-6" />
-          <h2 className="font-display text-3xl font-semibold text-ink sm:text-4xl">
+          <h2 className="font-display text-3xl font-semibold text-mkt-azahar sm:text-4xl">
             {t("standout.title")}
           </h2>
         </FadeUp>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {items.map(({ key, Icon, title, body }, i) => (
-            <FadeUp key={key} delay={i * 0.08}>
-              <div className="flex h-full flex-col rounded-ui-lg border border-line bg-canvas p-6 shadow-ui-1">
-                <span className="mb-5 inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-ui-md bg-accent-soft">
-                  <Icon className="h-5 w-5 text-accent" aria-hidden />
+          {STANDOUT_ITEMS.map(({ key, Icon, tone }, i) => (
+            <FadeUp key={key} delay={i * 0.08} className="h-full">
+              <BentoCell tone={tone} className="h-full flex flex-col">
+                <span className="mb-5 inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-ui-md bg-white/15">
+                  <Icon className="h-5 w-5 text-mkt-sol" aria-hidden />
                 </span>
-                <h3 className="font-display text-base font-semibold text-ink">
-                  {title}
+                <h3 className="font-display text-base font-semibold text-mkt-azahar">
+                  {t(`standout.${key}_title`)}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
-                  {body}
+                <p className="mt-2 text-sm leading-relaxed text-mkt-azahar/75">
+                  {t(`standout.${key}_body`)}
                 </p>
-              </div>
+              </BentoCell>
             </FadeUp>
           ))}
         </div>
       </div>
-    </section>
+    </MeshGradientBackground>
   );
 }
 
@@ -784,9 +763,9 @@ function FaqTeaserSection() {
 function FinalCTASection() {
   const { t } = useTranslation("home");
   return (
-    <MeshGradientBackground as="section" variant="noche" className="py-14 sm:py-20">
+    <MeshGradientBackground as="section" variant="noche" animate className="py-14 sm:py-20">
       <FadeUp className="px-4 sm:px-6">
-        <GlassCard tone="dark" className="mx-auto max-w-2xl p-8 sm:p-12">
+        <div className="mx-auto max-w-2xl p-8 sm:p-12">
           <div className="text-center">
             <VibrantSectionLabel className="mb-4">{t("hero.eyebrow")}</VibrantSectionLabel>
             <h2 className="font-mktdisplay mkt-display text-mkt-azahar">
@@ -817,7 +796,7 @@ function FinalCTASection() {
               </motion.div>
             </div>
           </div>
-        </GlassCard>
+        </div>
       </FadeUp>
     </MeshGradientBackground>
   );

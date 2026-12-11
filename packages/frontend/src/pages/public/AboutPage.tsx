@@ -9,8 +9,6 @@ import {
   AccordionContent,
 } from "@/components/ui/accordion";
 import { MeshGradientBackground } from "@/components/marketing/MeshGradientBackground";
-import { AuroraSection } from "@/components/marketing/AuroraSection";
-import { GlassCard } from "@/components/marketing/GlassCard";
 import { BentoCell } from "@/components/marketing/BentoCell";
 import {
   SolRule,
@@ -20,10 +18,10 @@ import {
 } from "@/components/marketing/vibrant-helpers";
 
 const STANDOUT_ITEMS = [
-  { key: "i01" as const, Icon: User },
-  { key: "i02" as const, Icon: BookOpen },
-  { key: "i03" as const, Icon: Eye },
-  { key: "i04" as const, Icon: HeartHandshake },
+  { key: "i01" as const, Icon: User,         tone: "noche"       as const },
+  { key: "i02" as const, Icon: BookOpen,     tone: "mediterraneo" as const },
+  { key: "i03" as const, Icon: Eye,          tone: "fiesta"      as const },
+  { key: "i04" as const, Icon: HeartHandshake, tone: "noche"     as const },
 ] as const;
 
 export function AboutPage() {
@@ -49,48 +47,31 @@ export function AboutPage() {
 
       <SolRule />
 
-      {/* ── About intro + Founder portrait — AuroraSection ── */}
-      <AuroraSection
-        blobs={[
-          {
-            color: "violeta",
-            size: "w-[520px] h-[400px]",
-            position: "-top-32 -left-24",
-            opacity: 0.45,
-          },
-          {
-            color: "sol",
-            size: "w-[400px] h-[300px]",
-            position: "-bottom-20 -right-20",
-            opacity: 0.4,
-          },
-        ]}
-        scrim="dark"
-        className="bg-mkt-noche py-14 sm:py-20"
-      >
+      {/* ── About intro + Founder portrait — light canvas ── */}
+      <section className="bg-canvas py-14 sm:py-20">
         <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
           {/* Intro text + mission accordion */}
-          <VibrantFadeUp className="max-w-3xl">
-            <GlassCard tone="dark" className="p-8">
-              <p className="text-base leading-relaxed text-mkt-azahar/85">
+          <VibrantFadeUp>
+            <div className="rounded-2xl border border-mkt-noche/10 bg-surface p-8">
+              <p className="text-base leading-relaxed text-mkt-noche/80">
                 {t("about.body1")}
               </p>
               <Accordion type="single" collapsible className="mt-6">
                 <AccordionItem value="mission" className="border-0">
-                  <AccordionTrigger className="py-2 text-xs font-semibold uppercase tracking-widest text-mkt-sol hover:text-mkt-sol/80">
+                  <AccordionTrigger className="py-2 text-xs font-semibold uppercase tracking-widest text-mkt-fiesta hover:text-mkt-fiesta/80">
                     {t("about.mission_label")}
                   </AccordionTrigger>
                   <AccordionContent className="pt-1">
-                    <p className="text-base leading-relaxed text-mkt-azahar/80">
+                    <p className="text-base leading-relaxed text-mkt-noche/75">
                       {t("about.body2")}
                     </p>
-                    <p className="mt-4 text-base leading-relaxed text-mkt-azahar/80">
+                    <p className="mt-4 text-base leading-relaxed text-mkt-noche/75">
                       {t("about.mission_text")}
                     </p>
                   </AccordionContent>
                 </AccordionItem>
               </Accordion>
-            </GlassCard>
+            </div>
           </VibrantFadeUp>
 
           {/* Founder — 60/40 asymmetric editorial grid */}
@@ -101,29 +82,29 @@ export function AboutPage() {
                 {t("founder.label")}
               </VibrantSectionLabel>
               <SolRule className="mb-6 mt-3" />
-              <GlassCard tone="dark" className="p-6">
-                <p className="text-base leading-relaxed text-mkt-azahar/85">
+              <div className="rounded-2xl border border-mkt-noche/10 bg-surface p-6">
+                <p className="text-base leading-relaxed text-mkt-noche/80">
                   {t("founder.bio1")}
                 </p>
                 <Accordion type="single" collapsible className="mt-4">
                   <AccordionItem value="bio" className="border-0">
-                    <AccordionTrigger className="py-2 text-sm font-medium text-mkt-azahar/70 hover:text-mkt-sol">
+                    <AccordionTrigger className="py-2 text-sm font-medium text-mkt-noche/60 hover:text-mkt-fiesta">
                       {t("founder.read_more")}
                     </AccordionTrigger>
                     <AccordionContent>
-                      <p className="mt-2 text-base leading-relaxed text-mkt-azahar/80">
+                      <p className="mt-2 text-base leading-relaxed text-mkt-noche/75">
                         {t("founder.bio2")}
                       </p>
-                      <p className="mt-4 text-base leading-relaxed text-mkt-azahar/80">
+                      <p className="mt-4 text-base leading-relaxed text-mkt-noche/75">
                         {t("founder.bio3")}
                       </p>
-                      <p className="mt-4 text-base leading-relaxed text-mkt-azahar/80">
+                      <p className="mt-4 text-base leading-relaxed text-mkt-noche/75">
                         {t("founder.bio4")}
                       </p>
                     </AccordionContent>
                   </AccordionItem>
                 </Accordion>
-              </GlassCard>
+              </div>
             </VibrantFadeUp>
 
             {/* Right: portrait — 2 cols, visual tension offset */}
@@ -159,7 +140,7 @@ export function AboutPage() {
             </VibrantFadeUp>
           </div>
         </div>
-      </AuroraSection>
+      </section>
 
       <SolRule />
 
@@ -181,12 +162,12 @@ export function AboutPage() {
           </VibrantFadeUp>
 
           <div className="grid items-stretch gap-4 sm:grid-cols-2">
-            {STANDOUT_ITEMS.map(({ key, Icon }, i) => (
+            {STANDOUT_ITEMS.map(({ key, Icon, tone }, i) => (
               <VibrantFadeUp key={key} delay={i * 0.07} className="h-full">
-                <BentoCell tone="glass-dark" className="h-full">
+                <BentoCell tone={tone} className="h-full">
                   <div className="flex gap-5">
                     <div className="mt-0.5 flex-shrink-0">
-                      <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-mkt-fiesta/20">
+                      <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/15">
                         <Icon
                           className="h-5 w-5 text-mkt-sol"
                           aria-hidden
@@ -212,52 +193,37 @@ export function AboutPage() {
       <SolRule />
 
       {/* ── Partner promise — closing CTA ── */}
-      <AuroraSection
-        blobs={[
-          {
-            color: "fiesta",
-            size: "w-[400px] h-[300px]",
-            position: "-top-16 -right-20",
-            opacity: 0.5,
-          },
-          {
-            color: "mediterraneo",
-            size: "w-[360px] h-[280px]",
-            position: "-bottom-16 -left-20",
-            opacity: 0.45,
-          },
-        ]}
-        scrim="dark"
-        className="bg-mkt-noche py-20 sm:py-28"
+      <MeshGradientBackground
+        variant="fiesta"
+        as="section"
+        className="py-20 sm:py-28"
       >
-        <VibrantFadeUp className="mx-auto max-w-2xl px-8">
-          <GlassCard tone="dark" className="p-10 text-center">
-            <p
-              className="font-mktdisplay text-5xl leading-none text-mkt-sol"
-              aria-hidden="true"
+        <VibrantFadeUp className="mx-auto max-w-2xl px-8 text-center">
+          <p
+            className="font-mktdisplay text-5xl leading-none text-mkt-sol"
+            aria-hidden="true"
+          >
+            {'"'}
+          </p>
+          <SolRule className="mx-auto my-6 max-w-xs" />
+          <blockquote className="font-mktdisplay text-xl font-semibold leading-snug text-mkt-azahar sm:text-2xl">
+            {t("approach.subtitle")}
+          </blockquote>
+          <div className="mt-10 flex justify-center">
+            <Button
+              variant="primary"
+              size="lg"
+              className="bg-hero-ctaBg text-hero-ctaFg hover:bg-hero-ctaHover"
+              asChild
             >
-              {'"'}
-            </p>
-            <SolRule className="mx-auto my-6 max-w-xs" />
-            <blockquote className="font-mktdisplay text-xl font-semibold leading-snug text-mkt-azahar sm:text-2xl">
-              {t("approach.subtitle")}
-            </blockquote>
-            <div className="mt-10 flex justify-center">
-              <Button
-                variant="primary"
-                size="lg"
-                className="bg-hero-ctaBg text-hero-ctaFg hover:bg-hero-ctaHover"
-                asChild
-              >
-                <Link to="/contact">
-                  {t("cta.button")}
-                  <ArrowRight className="ml-2 h-4 w-4" aria-hidden />
-                </Link>
-              </Button>
-            </div>
-          </GlassCard>
+              <Link to="/contact">
+                {t("cta.button")}
+                <ArrowRight className="ml-2 h-4 w-4" aria-hidden />
+              </Link>
+            </Button>
+          </div>
         </VibrantFadeUp>
-      </AuroraSection>
+      </MeshGradientBackground>
     </div>
   );
 }
