@@ -81,51 +81,91 @@
   "articles": {
     "upis-fakulteta": {
       "title": "Kako upisati fakultet u Španiji?",
-      "excerpt": "Proces uključuje izbor programa, proveru uslova prijave, pripremu dokumentacije i praćenje rokova. Evo odakle da počnete."
+      "excerpt": "Proces upisa uključuje izbor studijskog programa, proveru uslova za prijem, pripremu dokumentacije i praćenje rokova. U nastavku donosimo pregled najvažnijih koraka koji će vam pomoći da se upoznate sa procedurom."
     },
     "unedasiss": {
       "title": "Šta je UNEDasiss i kome je potreban?",
-      "excerpt": "UNEDasiss nije isti za svakoga. Da li vam je potreban zavisi od vašeg obrazovnog sistema i konkretnog univerziteta na koji aplicirate."
+      "excerpt": "UNEDasiss ima važnu ulogu u procesu upisa međunarodnih kandidata na španske univerzitete. Ipak, nije svakom kandidatu potrebna ista vrsta akreditacije ili usluga. Njihova primena zavisi od prethodnog obrazovanja i uslova koje postavlja izabrani univerzitet."
     },
     "pce-priprema": {
       "title": "Šta je PCE i kako se pripremiti?",
-      "excerpt": "Pravo pitanje nije 'kako da položim PCE?' već 'koji PCE predmeti meni zapravo trebaju?' Počnite od pravog pitanja."
+      "excerpt": "PCE ispiti predstavljaju važan deo procesa upisa na određene španske univerzitete. Međutim, pre nego što započnete pripremu, potrebno je utvrditi koje predmete treba da polažete i na koji način se njihovi rezultati vrednuju prilikom upisa."
     },
     "troskovi-studija": {
       "title": "Koliko koštaju studije i život studenta u Španiji?",
-      "excerpt": "Nacionalni prosek je oko 15,37 € po ECTS kreditu na javnim fakultetima, ali izbor grada i načina života jednako je važan kao i školarina."
+      "excerpt": "Školarina na univerzitetu i troškovi svakodnevnog života čine najveći deo studentskog budžeta. Ipak, konačan iznos zavisi od izabranog studijskog programa, grada i načina stanovanja."
     },
     "dele-ili-siele": {
       "title": "DELE ili SIELE — koji ispit izabrati?",
-      "excerpt": "DELE je trajna diploma bez roka važenja. SIELE je digitalni, višenivojski sistem koji važi pet godina. Izbor zavisi od toga čemu vam sertifikat služi."
+      "excerpt": "DELE i SIELE su međunarodno priznati ispiti za procenu znanja španskog jezika, ali se razlikuju po formatu, načinu polaganja i roku važenja. Pravi izbor zavisi od vaših ciljeva i institucije kojoj sertifikat nameravate da predate."
     },
     "nivo-spanskog": {
       "title": "Kako da odredite svoj nivo španskog?",
-      "excerpt": "Nivo je polazna tačka za plan, a ne etiketa. Dobra procena obuhvata čitanje, slušanje, gramatiku, pisanje i govor — ne samo filmove koje razumete."
+      "excerpt": "Poznavanje nivoa jezika predstavlja polaznu tačku za dalji napredak. Pouzdana procena ne zasniva se samo na tome koliko razumete španski, već obuhvata čitanje, slušanje, gramatiku, pisanje i govor."
     },
     "koji-grad": {
-      "title": "Madrid, Barselona, Valensija ili Malaga — koji grad je za vas?",
-      "excerpt": "Ne postoji jedan „najbolji“ grad za svakog studenta. Zavisi od budžeta, studija, načina života i prioriteta."
+      "title": "Madrid, Barselona, Valensija ili Malaga — koji grad je za Vas?",
+      "excerpt": "Ne postoji jedan idealan grad za svakog studenta. Pravi izbor zavisi od studijskog programa, budžeta, načina života i okruženja u kojem želite da provedete studentske dane."
     },
     "smestaj": {
       "title": "Kako pronaći smeštaj u Španiji?",
-      "excerpt": "Lokacija treba da bude deo odluke, a ne samo cena. Soba koja je 100 € jeftinija možda nije jeftinija ako dodaje dva sata svakodnevnog putovanja."
+      "excerpt": "Cena nije jedini kriterijum pri izboru studentskog smeštaja. Lokacija, uslovi stanovanja i udaljenost od fakulteta jednako su važni za kvalitet svakodnevnog života."
     },
     "prvi-jezicki-kamp": {
       "title": "Šta treba da znate pre prvog odlaska na jezički kamp?",
-      "excerpt": "Ne birajte kamp samo prema gradu ili fotografijama. Evo šta prvo treba proveriti — i šta dete treba da zna pre puta."
+      "excerpt": "Prvi odlazak na jezički kamp u inostranstvu donosi nova iskustva, ali i određenu odgovornost u organizaciji. Pre izbora programa, važno je proveriti nekoliko stvari koje će boravak učiniti kvalitetnim i sigurnim za dete."
     },
     "pet-stvari-spanija": {
       "title": "Pet stvari koje ćete primetiti tek kada provedete više vremena u Španiji",
-      "excerpt": "Prva poseta ostane u sećanju zbog znamenitosti i hrane. Duži boravak donosi potpuno drugačiji pogled. Uvek postoji nova verzija Španije koju još niste upoznali."
+      "excerpt": "Duži boravak donosi priliku da razumete svakodnevicu, ljude i različitosti koje Španiju čine toliko zanimljivom. Jer uvek postoji nova verzija Španije koju još niste upoznali."
     },
     "prvi-boravak-madrid": {
-      "title": "Moj prvi boravak u Madridu — šta bih danas uradila drugačije?",
-      "excerpt": "Najviše sam naučila onda kada sam morala sama da se snađem. To iskustvo mi je postalo važno u radu sa studentima koji žele da odu u inostranstvo."
+      "title": "Šta me je Madrid naučio o životu u inostranstvu",
+      "excerpt": "Najviše sam naučila onda kada sam morala sama da se snađem. To iskustvo mi je vremenom postalo važno i u radu sa učenicima i studentima koji razmišljaju o odlasku u inostranstvo."
     },
     "zasto-elite-education": {
       "title": "Zašto sam pokrenula Elite Education?",
       "excerpt": "Ne da obrađujemo prijave, već da budemo mesto gde neko može da dođe sa 'Želim u Španiju, ali ne znam odakle da počnem' i ode sa jasnim sledećim korakom."
     }
+  },
+  "ee": {
+    "seo": {
+      "title": "Elite Guide — Španija, iz prve ruke",
+      "description": "Inspiracija, pouzdane informacije i stručni saveti za sve koji žele da uče, studiraju ili započnu novo poglavlje života u Španiji."
+    },
+    "hub": {
+      "eyebrow": "Elite Guide",
+      "title": "Španija, iz prve ruke.",
+      "lead": "Inspiracija, pouzdane informacije i stručni saveti za sve koji žele da uče, studiraju ili započnu novo poglavlje života u Španiji.",
+      "imageAlt": "Ulice Madrida pri zalasku sunca"
+    },
+    "idea": {
+      "title": "Sve počinje idejom.",
+      "body": "Iz ličnog iskustva, ljubavi prema Španiji i uverenja da pravi izbori počinju dobrim informacijama nastao je Elite Education. Istražite ideju koja nas je inspirisala i vrednosti koje su danas temelj našeg rada.",
+      "button": "Zašto Elite Education?"
+    },
+    "paths": {
+      "heading": "Odakle biste želeli da počnete?",
+      "study": {
+        "title": "Želim da studiram u Španiji",
+        "description": "Fakulteti, upis i prijemni ispiti."
+      },
+      "language": {
+        "title": "Želim da učim španski",
+        "description": "Nivoi, sertifikati i odakle krenuti."
+      },
+      "camps": {
+        "title": "Roditelj sam i istražujem jezičke kampove",
+        "description": "Sve o programima, uzrastu, smeštaju i organizaciji."
+      }
+    },
+    "qa": {
+      "title": "Q&A"
+    },
+    "stories": {
+      "title": "Priče i iskustva",
+      "lead": "Stvarna iskustva iz Španije — i šta treba znati pre prvog jezičkog kampa."
+    },
+    "readArticle": "Pročitajte članak"
   }
 }

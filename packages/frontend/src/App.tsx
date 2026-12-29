@@ -42,6 +42,12 @@ const EliteGuideArticlePage = lazy(() =>
     default: m.EliteGuideArticlePage,
   })),
 );
+// Dev-only Elite section catalog (plan §13.6) — not registered in production builds.
+const DesignPreviewPage = import.meta.env.DEV
+  ? lazy(() =>
+      import("@/pages/public/DesignPreviewPage").then((m) => ({ default: m.DesignPreviewPage })),
+    )
+  : null;
 const AuthPage = lazy(() =>
   import("@/pages/auth/AuthPage").then((m) => ({ default: m.AuthPage })),
 );
@@ -251,6 +257,7 @@ function AppRoutes() {
             <Route path="/elite-guide/:slug" element={<EliteGuideArticlePage />} />
             <Route path="/design-showcase" element={<DesignShowcase />} />
             <Route path="/design-system" element={<DesignSystemPage />} />
+            {DesignPreviewPage ? <Route path="/design-preview" element={<DesignPreviewPage />} /> : null}
             <Route
               path="/auth"
               element={

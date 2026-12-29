@@ -56,8 +56,49 @@ for (const [theme, fg, bg, min] of checks) {
   const value=ratio(tokens.color[theme][fg], tokens.color[theme][bg]);
   if (value < min) failures.push(`${theme}.${fg} on ${theme}.${bg}: ${value.toFixed(2)} < ${min}`);
 }
+
+// ── Elite Education public-site pairs (plan §1.3) ──────────────────────────
+// Tokens live in packages/frontend/src/styles/elite.tokens.css as "R G B"
+// triplets (raw values are legal only there). The app pairs above are untouched.
+const eliteFile = path.join(root, 'packages/frontend/src/styles/elite.tokens.css');
+const notes = [];
+let eliteCount = 0;
+if (fs.existsSync(eliteFile)) {
+  const css = fs.readFileSync(eliteFile, 'utf8');
+  const ee = Object.fromEntries([...css.matchAll(/--(ee-[\w-]+):\s*(\d+)\s+(\d+)\s+(\d+)\s*;/g)]
+    .map(m => [m[1], [m[2], m[3], m[4]].map(Number)]));
+  const lum = rgb => rgb.map(v => v / 255).map(c => c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
+    .reduce((sum, c, i) => sum + c * [0.2126, 0.7152, 0.0722][i], 0);
+  const rgbRatio = (a, b) => { const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x); return (hi + 0.05) / (lo + 0.05); };
+  // [fg, bg, min, note]. min 3 = WCAG large-text only (>=24px, or >=18.7px bold).
+  const eliteChecks = [
+    ['ee-ink', 'ee-cream', 4.5],
+    ['ee-ink', 'ee-white', 4.5],
+    ['ee-ink-muted', 'ee-cream', 4.5],
+    ['ee-bordo', 'ee-cream', 4.5],
+    ['ee-bordo', 'ee-white', 4.5],
+    ['ee-cream', 'ee-bordo', 4.5],
+    ['ee-cream', 'ee-bordo-deep', 4.5],
+    ['ee-champagne', 'ee-bordo', 4.5],
+    ['ee-champagne', 'ee-bordo-deep', 4.5],
+    ['ee-bordo-deep', 'ee-champagne', 4.5],
+    ['ee-bordo-deep', 'ee-champagne-hover', 4.5],
+    ['ee-terracotta', 'ee-cream', 3, 'LARGE TEXT ONLY (>=24px or >=18.7px bold); never body text or small links'],
+  ];
+  for (const [fg, bg, min, note] of eliteChecks) {
+    eliteCount++;
+    if (!ee[fg] || !ee[bg]) { failures.push(`elite: missing token --${fg} or --${bg} in elite.tokens.css`); continue; }
+    const value = rgbRatio(ee[fg], ee[bg]);
+    if (value < min) failures.push(`elite ${fg} on ${bg}: ${value.toFixed(2)} < ${min}`);
+    else if (note) notes.push(`elite ${fg} on ${bg}: ${value.toFixed(2)}:1 — ${note}`);
+  }
+  // Champagne on light is decoration only; report it so nobody mistakes it for a text pair.
+  if (ee['ee-champagne'] && ee['ee-cream']) notes.push(`elite ee-champagne on ee-cream: ${rgbRatio(ee['ee-champagne'], ee['ee-cream']).toFixed(2)}:1 — NEVER as text on light (decoration only)`);
+}
+
 if (failures.length) {
   console.error('Token contrast failures:\n' + failures.map(x => `  - ${x}`).join('\n'));
   process.exit(1);
 }
-console.log(`Token contrast passed (${checks.length} canonical pairs).`);
+if (notes.length) console.log('Contrast restrictions:\n' + notes.map(x => `  - ${x}`).join('\n'));
+console.log(`Token contrast passed (${checks.length} canonical pairs, ${eliteCount} elite pairs).`);

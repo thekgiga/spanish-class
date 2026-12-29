@@ -253,5 +253,159 @@
     "meeting_open": "La reunión está abierta",
     "meeting_window_hint": "El enlace de la reunión se abre 5 minutos antes de la clase.",
     "join_lesson": "Unirse a la clase"
+  },
+  "ee": {
+    "seo": {
+      "title": "Elite Education — Estudios, español y programas educativos en España",
+      "description": "Elite Education une educación, perfeccionamiento lingüístico y oportunidades internacionales, con asesoramiento personalizado y acompañamiento para alcanzar sus metas académicas en España."
+    },
+    "hero": {
+      "titleLine1": "El conocimiento abre puertas.",
+      "titleLine2": "Nosotros le mostramos el camino.",
+      "lead": "Elite Education une educación, perfeccionamiento lingüístico y oportunidades internacionales, y le ofrece asesoramiento personalizado y acompañamiento para alcanzar sus metas académicas en España.",
+      "ctaPrimary": "Reserve una consulta",
+      "ctaSecondary": "Descubra nuestros servicios",
+      "imageAlt": "El edificio Metrópolis de Madrid al atardecer"
+    },
+    "services": {
+      "eyebrow": "Nuestros servicios",
+      "title": "Desde <em>el primer paso</em> hasta nuevas oportunidades — con conocimiento, orientación y apoyo.",
+      "cardLink": "Más información",
+      "cardLinkAria": "Más información: {{title}}",
+      "cards": {
+        "studije": {
+          "title": "Estudiar en España",
+          "tagline": "De la primera idea a la matrícula.",
+          "body": "La elección de unos estudios acordes con sus intereses, objetivos y posibilidades.",
+          "checklist": [
+            "Elección de universidad",
+            "Preparación de la documentación",
+            "Solicitud de admisión"
+          ]
+        },
+        "spanski": {
+          "title": "Lengua española",
+          "tagline": "Un español que se aprende con un propósito.",
+          "body": "Programas adaptados a su nivel, necesidades y planes.",
+          "checklist": [
+            "Niveles A1–C1",
+            "Clases individuales y en grupo",
+            "Preparación DELE y SIELE"
+          ]
+        },
+        "kampovi": {
+          "title": "Campamentos de idiomas y programas educativos",
+          "tagline": "Un conocimiento que se vive.",
+          "body": "Aprender español a través de la vida cotidiana, la cultura y nuevas experiencias.",
+          "checklist": [
+            "Programa y destino",
+            "Elección del alojamiento",
+            "Inscripción y documentación"
+          ]
+        }
+      }
+    },
+    "intro": {
+      "title": "Las oportunidades empiezan con una buena elección.",
+      "body": "Creemos que la educación abre puertas y que la elección acertada da forma al futuro. Elite Education ofrece formación lingüística y asesoramiento personalizado, y ayuda a alumnos, estudiantes y familias a convertir sus metas académicas en pasos concretos.",
+      "button": "Sobre nosotros"
+    },
+    "banner": {
+      "eyebrow": "España de primera mano",
+      "title": "¿Planea venir a España? Pregúntenos todo lo que quiera saber.",
+      "body": "Una conversación sobre la vida en España desde la experiencia personal — de la vida cotidiana, la vivienda y los gastos a los estudios, la cultura, las costumbres y todo aquello que hace que vivir en España sea diferente.",
+      "button": "Más información"
+    },
+    "why": {
+      "eyebrow": "¿Por qué Elite Education?",
+      "title": "Nuestro enfoque marca la diferencia.",
+      "items": {
+        "individual": {
+          "title": "Atención personalizada",
+          "text": "Cada trayectoria educativa es distinta. Por eso adaptamos nuestras recomendaciones a sus objetivos, intereses, posibilidades y planes."
+        },
+        "expertise": {
+          "title": "Conocimiento y experiencia",
+          "text": "La combinación de formación lingüística, experiencia internacional y conocimiento de las opciones educativas nos permite ofrecer una orientación fiable y práctica."
+        },
+        "transparency": {
+          "title": "Claridad y transparencia",
+          "text": "Todas las opciones, los pasos, los requisitos y los costes se presentan de forma clara y abierta, para que usted tome decisiones informadas y con seguridad."
+        },
+        "support": {
+          "title": "Un apoyo que perdura",
+          "text": "Desde la primera conversación hasta la realización de sus planes, le acompañamos, respondemos a sus preguntas y le ayudamos a que cada paso sea más claro."
+        }
+      }
+    },
+    "process": {
+      "title": "Su objetivo. Nuestro plan.",
+      "button": "Cómo es nuestra colaboración",
+      "steps": {
+        "talk": {
+          "title": "Conversamos",
+          "text": "Hablamos de sus intereses, planes, posibilidades y expectativas para entender bien lo que busca."
+        },
+        "guide": {
+          "title": "Orientamos",
+          "text": "Juntos revisamos las opciones disponibles y encontramos las que mejor se ajustan a usted."
+        },
+        "prepare": {
+          "title": "Preparamos",
+          "text": "Le ayudamos a preparar la documentación y las solicitudes, y a planificar todos los plazos importantes."
+        },
+        "support": {
+          "title": "Acompañamos",
+          "text": "Permanecemos a su lado durante todo el proceso, con orientación y apoyo para hacer realidad sus planes."
+        }
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "readArticle": "Leer el artículo completo",
+      "items": {
+        "unedasiss": {
+          "q": "¿Qué es UNEDasiss y quién lo necesita?",
+          "a": "UNEDasiss es el sistema que evalúa las titulaciones académicas de los candidatos extranjeros que desean acceder a una universidad española. Según el sistema educativo de origen y los requisitos de la universidad, puede incluir la conversión de calificaciones y requisitos de admisión adicionales."
+        },
+        "dele": {
+          "q": "DELE o SIELE: ¿qué examen elegir?",
+          "a": "El DELE es un diploma del Instituto Cervantes sin fecha de caducidad, mientras que el SIELE es un examen digital cuyo resultado tiene una validez de cinco años. La elección depende de sus necesidades y objetivos."
+        },
+        "costs": {
+          "q": "¿Cuánto cuestan los estudios y la vida de estudiante en España?",
+          "a": "Las matrículas y el coste de vida varían según la ciudad y la universidad. Los gastos mensuales pueden ir desde unos 900 € en ciudades más pequeñas hasta 1.700 € en Madrid, según el estilo de vida y el alojamiento."
+        },
+        "level": {
+          "q": "¿Cómo puedo saber mi nivel de español?",
+          "a": "La evaluación del nivel de español abarca la comprensión, la expresión oral, la expresión escrita y el dominio de la gramática y el vocabulario. A partir de los resultados, determinamos el nivel adecuado y la orientación de su aprendizaje."
+        },
+        "city": {
+          "q": "Madrid, Barcelona, Valencia o Málaga: ¿qué ciudad es la adecuada para mí?",
+          "a": "La elección de la ciudad depende de su presupuesto, de sus estudios y de sus prioridades personales. Cada ciudad ofrece un ritmo, un ambiente y unas oportunidades académicas distintas."
+        }
+      }
+    },
+    "faqPage": {
+      "hero": {
+        "eyebrow": "Elite Guide",
+        "title": "Preguntas frecuentes"
+      },
+      "listTitle": "Respuestas a las preguntas que más nos hacen",
+      "banner": {
+        "eyebrow": "¿No ha encontrado su respuesta?",
+        "title": "Pregúntenos directamente: le ayudaremos con mucho gusto.",
+        "body": "Reserve una consulta y hablaremos de sus planes, sus preguntas y los próximos pasos."
+      },
+      "seo": {
+        "title": "Preguntas frecuentes — Elite Education",
+        "description": "Respuestas a las preguntas más habituales sobre el acceso a la universidad en España, UNEDasiss, los exámenes DELE y SIELE, el coste de los estudios y la elección de ciudad."
+      }
+    },
+    "aboutTeaser": {
+      "eyebrow": "Sobre nosotros",
+      "quote": "No queremos ser solo el lugar al que acude en busca de información. Queremos acompañarle durante todo el proceso — ser alguien a quien pueda recurrir para pedir un consejo, una respuesta o ayuda cuando no esté seguro de cuál es el siguiente paso.",
+      "link": "Sobre nosotros"
+    }
   }
 }

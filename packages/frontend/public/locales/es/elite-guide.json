@@ -81,51 +81,91 @@
   "articles": {
     "upis-fakulteta": {
       "title": "¿Cómo matricularse en una universidad en España?",
-      "excerpt": "El proceso implica elegir un programa, verificar los requisitos de admisión, preparar la documentación y hacer seguimiento de los plazos. Por aquí puedes empezar."
+      "excerpt": "El proceso de admisión incluye la elección del programa de estudios, la comprobación de los requisitos de acceso, la preparación de la documentación y el seguimiento de los plazos. A continuación, le presentamos los pasos más importantes para que conozca el procedimiento."
     },
     "unedasiss": {
       "title": "¿Qué es UNEDasiss y quién lo necesita?",
-      "excerpt": "UNEDasiss no es igual para todos. Si lo necesitas depende de tu sistema educativo de origen y de la universidad específica a la que solicitas."
+      "excerpt": "UNEDasiss desempeña un papel importante en la admisión de candidatos internacionales en las universidades españolas. Sin embargo, no todos los candidatos necesitan el mismo tipo de acreditación ni los mismos servicios: depende de su formación previa y de los requisitos de la universidad elegida."
     },
     "pce-priprema": {
       "title": "¿Qué es PCE y cómo prepararse?",
-      "excerpt": "La pregunta correcta no es '¿cómo apruebo PCE?' sino '¿qué materias de PCE necesito realmente?' Empieza por la pregunta correcta."
+      "excerpt": "Las PCE son una parte importante del proceso de admisión en determinadas universidades españolas. Sin embargo, antes de empezar a prepararse, es necesario determinar de qué materias debe examinarse y cómo se valoran sus resultados en la admisión."
     },
     "troskovi-studija": {
       "title": "¿Cuánto cuestan los estudios y la vida estudiantil en España?",
-      "excerpt": "La media nacional es de unos 15,37 € por crédito ECTS en universidades públicas, pero la elección de ciudad y estilo de vida importa tanto como la matrícula."
+      "excerpt": "La matrícula universitaria y los gastos de la vida diaria constituyen la mayor parte del presupuesto de un estudiante. Sin embargo, el importe final depende del programa elegido, la ciudad y el tipo de alojamiento."
     },
     "dele-ili-siele": {
       "title": "DELE o SIELE — ¿qué examen elegir?",
-      "excerpt": "El DELE es un diploma permanente sin caducidad. El SIELE es un sistema digital multinivel válido cinco años. La elección depende del uso que vayas a darle al certificado."
+      "excerpt": "El DELE y el SIELE son exámenes de español reconocidos internacionalmente, pero se diferencian en el formato, la forma de realización y la validez. La elección adecuada depende de sus objetivos y de la institución ante la que vaya a presentar el certificado."
     },
     "nivo-spanskog": {
       "title": "¿Cómo evaluar tu nivel de español?",
-      "excerpt": "El nivel es un punto de partida para un plan, no una etiqueta. Una evaluación adecuada cubre lectura, escucha, gramática, escritura y expresión oral."
+      "excerpt": "Conocer su nivel de idioma es el punto de partida para seguir avanzando. Una evaluación fiable no se basa solo en cuánto español entiende, sino que abarca la lectura, la comprensión auditiva, la gramática, la escritura y la expresión oral."
     },
     "koji-grad": {
       "title": "Madrid, Barcelona, Valencia o Málaga — ¿qué ciudad es la adecuada para ti?",
-      "excerpt": "No existe la mejor ciudad para todos los estudiantes. Depende de tu presupuesto, tus estudios, tu estilo de vida y tus prioridades."
+      "excerpt": "No existe una ciudad ideal para todos los estudiantes. La elección adecuada depende del programa de estudios, el presupuesto, el estilo de vida y el entorno en el que desee pasar sus años de estudiante."
     },
     "smestaj": {
       "title": "¿Cómo encontrar alojamiento en España?",
-      "excerpt": "La ubicación debe ser parte de la decisión, no solo el precio. Una habitación 100 € más barata puede no serlo si añade dos horas de desplazamiento al día."
+      "excerpt": "El precio no es el único criterio al elegir alojamiento para estudiantes. La ubicación, las condiciones de la vivienda y la distancia a la universidad son igual de importantes para la calidad de la vida diaria."
     },
     "prvi-jezicki-kamp": {
       "title": "¿Qué saber antes del primer campamento de idiomas de tu hijo?",
-      "excerpt": "No elijas un campamento solo por la ciudad o las fotos. Aquí tienes qué comprobar primero y qué debe saber tu hijo antes de partir."
+      "excerpt": "El primer campamento de idiomas en el extranjero trae nuevas experiencias, pero también cierta responsabilidad en su organización. Antes de elegir un programa, conviene comprobar varios aspectos que harán que la estancia sea enriquecedora y segura para su hijo."
     },
     "pet-stvari-spanija": {
       "title": "Cinco cosas que solo notas cuando pasas tiempo de verdad en España",
-      "excerpt": "La primera visita se recuerda por los monumentos y la comida. Una estancia más larga trae una perspectiva completamente diferente."
+      "excerpt": "Una estancia más larga brinda la oportunidad de comprender la vida cotidiana, a la gente y la diversidad que hacen de España un país tan interesante. Porque siempre hay una versión de España que aún no conoce."
     },
     "prvi-boravak-madrid": {
-      "title": "Mi primera estancia en Madrid — qué haría diferente hoy",
-      "excerpt": "Lo más que aprendí fue cuando tuve que apañármelas sola. Esa experiencia se convirtió después en algo central en cómo trabajo con los estudiantes."
+      "title": "Lo que Madrid me enseñó sobre vivir en el extranjero",
+      "excerpt": "Lo que más aprendí fue cuando tuve que arreglármelas sola. Con el tiempo, esa experiencia se volvió importante también en mi trabajo con alumnos y estudiantes que piensan en irse al extranjero."
     },
     "zasto-elite-education": {
       "title": "Por qué creé Elite Education",
       "excerpt": "No para tramitar solicitudes, sino para ser el lugar donde alguien puede llegar con 'quiero ir a España pero no sé por dónde empezar' y marcharse con un siguiente paso claro."
     }
+  },
+  "ee": {
+    "seo": {
+      "title": "Elite Guide — España de primera mano",
+      "description": "Inspiración, información fiable y consejos expertos para quienes desean aprender, estudiar o empezar un nuevo capítulo de su vida en España."
+    },
+    "hub": {
+      "eyebrow": "Elite Guide",
+      "title": "España, de primera mano.",
+      "lead": "Inspiración, información fiable y consejos expertos para quienes desean aprender, estudiar o empezar un nuevo capítulo de su vida en España.",
+      "imageAlt": "Calles de Madrid al atardecer"
+    },
+    "idea": {
+      "title": "Todo empieza con una idea.",
+      "body": "Elite Education nació de la experiencia personal, del amor por España y de la convicción de que las buenas decisiones empiezan con buena información. Descubra la idea que nos inspiró y los valores en los que hoy se basa nuestro trabajo.",
+      "button": "¿Por qué Elite Education?"
+    },
+    "paths": {
+      "heading": "¿Por dónde le gustaría empezar?",
+      "study": {
+        "title": "Quiero estudiar en España",
+        "description": "Universidades, admisión y pruebas de acceso."
+      },
+      "language": {
+        "title": "Quiero aprender español",
+        "description": "Niveles, certificados y por dónde empezar."
+      },
+      "camps": {
+        "title": "Soy madre o padre y busco campamentos de idiomas",
+        "description": "Todo sobre programas, edades, alojamiento y organización."
+      }
+    },
+    "qa": {
+      "title": "Preguntas y respuestas"
+    },
+    "stories": {
+      "title": "Historias y experiencias",
+      "lead": "Experiencias reales desde España — y lo que conviene saber antes del primer campamento de idiomas."
+    },
+    "readArticle": "Leer el artículo"
   }
 }

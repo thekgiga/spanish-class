@@ -113,5 +113,74 @@
     "info_location_label": "Ubicación",
     "info_location_value": "Belgrado, Serbia",
     "info_instagram_label": "Instagram"
+  },
+  "ee": {
+    "contact": {
+      "seo": {
+        "title": "Contacto — Reserve una consulta | Elite Education",
+        "description": "Reserve una consulta con Elite Education. Cuéntenos sus planes de estudios, de aprendizaje de español o de campamentos de idiomas en España y le responderemos."
+      },
+      "hero": {
+        "eyebrow": "Contacto",
+        "title": "Reserve una consulta",
+        "lead": "Cuéntenos algo sobre sus objetivos y planes: le responderemos con una propuesta de próximos pasos."
+      },
+      "sectionLabel": "Solicitud de consulta y datos de contacto",
+      "form": {
+        "ariaLabel": "Solicitud de consulta",
+        "progressLabel": "Progreso",
+        "stepCounter": "Paso {{current}} de {{total}}",
+        "steps": {
+          "goals": "Objetivos",
+          "service": "Servicio",
+          "contact": "Contacto"
+        },
+        "paceLabel": "Ritmo",
+        "requiredNote": "Los campos marcados con un asterisco (*) son obligatorios.",
+        "messageHint": "Máximo {{max}} caracteres.",
+        "error": {
+          "title": "Su solicitud no se ha enviado",
+          "body": "Se ha producido un error durante el envío. Compruebe su conexión a internet e inténtelo de nuevo."
+        }
+      },
+      "aside": {
+        "reassuranceTitle": "Qué puede esperar",
+        "reassurance": [
+          "Leemos cada consulta con atención y respondemos personalmente.",
+          "Juntos definimos su objetivo y los próximos pasos.",
+          "Utilizamos sus datos únicamente para responderle."
+        ]
+      },
+      "faqBanner": {
+        "eyebrow": "¿Tiene alguna pregunta?",
+        "title": "Encontrará las respuestas a las preguntas más frecuentes en un solo lugar.",
+        "button": "Preguntas frecuentes"
+      }
+    },
+    "seo": {
+      "title": "Sobre nosotros — Elite Education",
+      "description": "Elite Education nació de una trayectoria educativa personal y del deseo de ofrecer a otros información clara, opciones reales y apoyo para tomar decisiones importantes."
+    },
+    "hero": {
+      "eyebrow": "Sobre nosotros",
+      "title": "Desde la experiencia personal, hacia nuevas oportunidades.",
+      "paragraphs": [
+        "Elite Education nació de mi propia trayectoria educativa y del deseo de ofrecer a otros lo que a mí me faltó tantas veces — información clara, opciones reales y apoyo para tomar decisiones importantes.",
+        "Mi formación académica, mi experiencia como profesora de español, mi participación en programas internacionales y mis estancias en distintos entornos culturales han dado forma a mi visión de la educación y al enfoque que hoy construyo a través de Elite Education. Todo ello me enseñó lo importante que es contar con la información adecuada, comprender las opciones disponibles y tener un apoyo que ayude a convertir las ideas en pasos concretos."
+      ],
+      "imageAlt": "Una calle de Madrid con la cálida luz de la tarde"
+    },
+    "founder": {
+      "eyebrow": "Sobre la fundadora",
+      "paragraphs": [
+        "Mi interés por el español nació cuando era muy joven y, con el tiempo, se convirtió en el deseo de conocer el mundo que hasta entonces solo había descubierto a través del idioma. Los estudios de lengua española y literaturas hispánicas y, más tarde, mis estancias en Madrid gracias a intercambios culturales fueron el comienzo de un camino que me llevó mucho más allá de aquel primer interés.",
+        "Aunque el español sigue siendo una parte importante de mi identidad profesional y personal, las experiencias que vinieron después me abrieron nuevas perspectivas e intereses. El trabajo con jóvenes, mi papel como delegada juvenil de Serbia ante las Naciones Unidas y mi formación académica en Estados Unidos reforzaron mi interés por las relaciones internacionales, que más tarde completé con un máster en este ámbito.",
+        "Hoy, Elite Education es la continuación natural de todo lo que he aprendido, investigado y vivido a lo largo de los años — una unión de idioma, educación y experiencia internacional, con la convicción de que el conocimiento y la experiencia pueden ser el comienzo de caminos completamente nuevos."
+      ],
+      "portraitAlt": "La fundadora de Elite Education"
+    },
+    "collaboration": {
+      "eyebrow": "Cómo es nuestra colaboración"
+    }
   }
 }

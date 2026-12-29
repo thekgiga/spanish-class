@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PLACEHOLDER — replace with the client's licensed hero photo (plan §5, §12). Golden-hour sky + abstract skyline, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1000" width="2400" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8E4A5A"/>
+      <stop offset="0.32" stop-color="#C9776F"/>
+      <stop offset="0.62" stop-color="#E9A27C"/>
+      <stop offset="0.86" stop-color="#F1C48E"/>
+      <stop offset="1" stop-color="#F6DDB4"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.62" cy="0.78" r="0.42">
+      <stop offset="0" stop-color="#FBE6BF" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#F3C38E" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F3C38E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D65B45" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#D65B45" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="city" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A3A3A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4A1A22" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="cityFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B0625C" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8A4446" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="2400" height="1000" fill="url(#sky)"/>
+  <rect width="2400" height="1000" fill="url(#sun)"/>
+  <rect width="2400" height="1000" fill="url(#haze)"/>
+  <!-- soft cloud bands -->
+  <g fill="#FCE3C4" opacity="0.08">
+    <ellipse cx="1500" cy="300" rx="700" ry="38"/>
+    <ellipse cx="1900" cy="410" rx="520" ry="26"/>
+    <ellipse cx="1100" cy="470" rx="460" ry="20"/>
+  </g>
+  <!-- far skyline -->
+  <path fill="url(#cityFar)" d="M0 860 L0 800 L120 800 L120 770 L260 770 L260 790 L420 790 L420 750 L470 750 L470 720 L520 720 L520 750 L640 750 L640 780 L780 780 L780 740 L900 740 L900 770 L1040 770 L1040 730 L1080 700 L1120 730 L1120 770 L1300 770 L1300 750 L1460 750 L1460 790 L1600 790 L1600 760 L1760 760 L1760 790 L1900 790 L1900 755 L2080 755 L2080 785 L2240 785 L2240 765 L2400 765 L2400 1000 L0 1000 Z"/>
+  <!-- near skyline: domed corner building, bell tower, terraces -->
+  <path fill="url(#city)" d="M600 1000 L600 840 L700 840 L700 800 L860 800 L860 820 L980 820 L980 780 L1100 780 L1100 810 L1220 810
+    L1220 700 L1240 700 L1240 640 L1262 600 L1284 640 L1284 700 L1304 700 L1304 820
+    L1400 820 L1400 760 L1520 760 L1520 700 L1560 700
+    C1560 600 1640 520 1720 500 L1720 470 L1712 470 L1726 430 L1740 470 L1732 470 L1732 500
+    C1812 520 1892 600 1892 700 L1932 700 L1932 760 L2060 760 L2060 720 L2180 720 L2180 780 L2300 780 L2300 740 L2400 740 L2400 1000 Z"/>
+  <!-- trees -->
+  <g fill="#3E2A1C" opacity="0.55">
+    <ellipse cx="900" cy="985" rx="140" ry="60"/>
+    <ellipse cx="1150" cy="995" rx="170" ry="55"/>
+    <ellipse cx="1480" cy="990" rx="150" ry="58"/>
+    <ellipse cx="2000" cy="992" rx="190" ry="60"/>
+  </g>
+</svg>

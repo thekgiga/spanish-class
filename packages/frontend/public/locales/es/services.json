@@ -1,0 +1,93 @@
+{
+  "ee": {
+    "seo": {
+      "title": "Servicios — Elite Education",
+      "description": "Estudios en España, lengua española, campamentos de idiomas y programas educativos, y consultas personalizadas para quienes planean ir a España."
+    },
+    "hero": {
+      "eyebrow": "Servicios",
+      "title": "Encuentre su camino hacia nuevas oportunidades.",
+      "lead": "Estudios, idioma, campamentos y consultas — con atención personalizada, información clara y apoyo en cada paso.",
+      "ctaPrimary": "Reserve una consulta",
+      "imageAlt": "Un edificio universitario en España con luz cálida"
+    },
+    "items": {
+      "studije": {
+        "title": "Estudiar en España",
+        "tagline": "De la primera idea a la matrícula.",
+        "intro": [
+          "Planificar sus estudios en el extranjero no tiene por qué ser complicado. Le ayudamos a encontrar la universidad adecuada y le acompañamos en cada paso de la solicitud."
+        ],
+        "bullets": [
+          "Elección de universidad y programa de estudios",
+          "Análisis de los requisitos de admisión",
+          "Información sobre costes y plazos",
+          "Procedimiento de PCE y UNEDasiss",
+          "Preparación de la documentación y la solicitud"
+        ],
+        "closing": "No existe un único camino para todos. Por eso buscamos el que mejor se adapta a usted.",
+        "cta": "Reserve una consulta",
+        "imageAlt": "Estudiantes frente a un edificio universitario en España"
+      },
+      "spanski": {
+        "title": "Lengua española",
+        "tagline": "Un español que se aprende con un propósito.",
+        "intro": [
+          "Programas de aprendizaje adaptados a su nivel, ritmo y necesidades — desde las primeras palabras hasta la comunicación avanzada."
+        ],
+        "bullets": [
+          "Niveles A1–C1",
+          "Clases individuales y en grupo",
+          "Clases de conversación",
+          "Preparación de los exámenes DELE y SIELE"
+        ],
+        "closing": "Dominar el idioma abre la puerta a nuevas experiencias.",
+        "cta": "Solicite una prueba de nivel",
+        "imageAlt": "Un libro abierto y apuntes de una clase de español"
+      },
+      "kampovi": {
+        "title": "Campamentos de idiomas y programas educativos",
+        "tagline": "Aprender el idioma. Vivir nuevas experiencias. Ampliar horizontes.",
+        "intro": [
+          "Los campamentos de idiomas y los programas educativos ofrecen la oportunidad de aprender en un entorno auténtico, conocer la cultura y desarrollar la autonomía.",
+          "Le informamos sobre los programas disponibles, le ayudamos a elegir el campamento adecuado y le explicamos los detalles importantes — la edad, el nivel de idioma, el contenido del programa y las condiciones."
+        ],
+        "bullets": [
+          "Elección del programa y del destino",
+          "Selección del alojamiento adecuado",
+          "Inscripción y preparación de la documentación",
+          "Comunicación con los organizadores"
+        ],
+        "closing": "Tranquilidad para los padres, una experiencia inolvidable para los jóvenes.",
+        "cta": "Ver los programas",
+        "imageAlt": "Jóvenes participantes de un campamento de idiomas en una ciudad española"
+      },
+      "konsultacije": {
+        "title": "Consultas sobre España",
+        "tagline": "¿España está en sus planes? Exploremos juntos las posibilidades.",
+        "intro": [
+          "Tanto si piensa en estudiar, mudarse o vivir una nueva experiencia en España, le ofrecemos consultas personalizadas e información contrastada que le ayudarán a trazar el plan adecuado."
+        ],
+        "bullets": [
+          "Elección de ciudad y región",
+          "Opciones de estudio",
+          "Coste de vida y de la educación",
+          "Alojamiento y vida cotidiana",
+          "Preparación lingüística"
+        ],
+        "closing": "España está más cerca cuando sabe por dónde empezar.",
+        "cta": "Reserve una consulta",
+        "imageAlt": "Una plaza de una ciudad española por la tarde"
+      }
+    },
+    "index": {
+      "ariaLabel": "Servicios en esta página"
+    },
+    "banner": {
+      "eyebrow": "El primer paso",
+      "title": "¿No sabe por dónde empezar?",
+      "body": "Cuéntenos qué está planeando: juntos encontraremos el camino que mejor se adapta a usted, con información clara y apoyo en cada paso.",
+      "cta": "Reserve una consulta"
+    }
+  }
+}

@@ -253,5 +253,159 @@
     "meeting_open": "Meeting is open",
     "meeting_window_hint": "Meeting link opens 5 minutes before the lesson.",
     "join_lesson": "Join lesson"
+  },
+  "ee": {
+    "seo": {
+      "title": "Elite Education — Study, Spanish and educational programmes in Spain",
+      "description": "Elite Education brings together education, language training and international opportunities, with one-to-one guidance and support as you pursue your academic goals in Spain."
+    },
+    "hero": {
+      "titleLine1": "Knowledge opens doors.",
+      "titleLine2": "We show you the way.",
+      "lead": "Elite Education brings together education, language training and international opportunities, offering one-to-one guidance and support as you pursue your academic goals in Spain.",
+      "ctaPrimary": "Book a consultation",
+      "ctaSecondary": "Explore our services",
+      "imageAlt": "The Metropolis building in Madrid at sunset"
+    },
+    "services": {
+      "eyebrow": "Our services",
+      "title": "From <em>the very first step</em> to new opportunities — with knowledge, guidance and support.",
+      "cardLink": "Learn more",
+      "cardLinkAria": "Learn more: {{title}}",
+      "cards": {
+        "studije": {
+          "title": "Study in Spain",
+          "tagline": "From first idea to enrolment.",
+          "body": "Choosing a degree that suits your interests, goals and circumstances.",
+          "checklist": [
+            "Choosing a university",
+            "Preparing your documents",
+            "Submitting your application"
+          ]
+        },
+        "spanski": {
+          "title": "Spanish language",
+          "tagline": "Spanish learned with purpose.",
+          "body": "Programmes tailored to your level, needs and plans.",
+          "checklist": [
+            "Levels A1–C1",
+            "Private and group lessons",
+            "DELE and SIELE preparation"
+          ]
+        },
+        "kampovi": {
+          "title": "Language camps & educational programmes",
+          "tagline": "Knowledge you live.",
+          "body": "Learning Spanish through everyday life, culture and new experiences.",
+          "checklist": [
+            "Programme and destination",
+            "The right accommodation",
+            "Application and paperwork"
+          ]
+        }
+      }
+    },
+    "intro": {
+      "title": "Opportunity begins with a good choice.",
+      "body": "We believe education opens doors, and the right choice shapes the future. Elite Education offers language education and one-to-one guidance, helping pupils, students and families turn their academic goals into concrete steps.",
+      "button": "About us"
+    },
+    "banner": {
+      "eyebrow": "Spain, first-hand",
+      "title": "Planning for Spain? Ask us anything.",
+      "body": "A conversation about life in Spain drawn from personal experience — from everyday life, housing and costs to studying, culture, customs and everything that makes life in Spain different.",
+      "button": "Learn more"
+    },
+    "why": {
+      "eyebrow": "Why Elite Education?",
+      "title": "Our approach makes the difference.",
+      "items": {
+        "individual": {
+          "title": "A personal approach",
+          "text": "Every educational path is different. That is why we tailor our recommendations to your goals, interests, circumstances and plans."
+        },
+        "expertise": {
+          "title": "Knowledge and experience",
+          "text": "A blend of language teaching, international experience and a close knowledge of educational options lets us offer guidance that is reliable and practical."
+        },
+        "transparency": {
+          "title": "Clear and transparent",
+          "text": "Every option, step, requirement and cost is set out clearly and openly, so you can make informed decisions with confidence."
+        },
+        "support": {
+          "title": "Support that lasts",
+          "text": "From our first conversation to the moment your plans come to life, we are here to support you, answer your questions and make every next step clearer."
+        }
+      }
+    },
+    "process": {
+      "title": "Your goal. Our plan.",
+      "button": "How we work together",
+      "steps": {
+        "talk": {
+          "title": "We listen",
+          "text": "We talk about your interests, plans, possibilities and expectations so we understand exactly what you are looking for."
+        },
+        "guide": {
+          "title": "We guide",
+          "text": "Together we review the options available and find the ones that suit you best."
+        },
+        "prepare": {
+          "title": "We prepare",
+          "text": "We help you prepare your documents and applications, and plan around every important deadline."
+        },
+        "support": {
+          "title": "We support",
+          "text": "We stay by your side throughout the process, offering guidance and support as your plans take shape."
+        }
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "readArticle": "Read the full article",
+      "items": {
+        "unedasiss": {
+          "q": "What is UNEDasiss and who needs it?",
+          "a": "UNEDasiss is the system that evaluates the academic qualifications of international applicants who wish to enrol at a Spanish university. Depending on your education system and the university’s requirements, it may involve converting your grades and meeting additional admission criteria."
+        },
+        "dele": {
+          "q": "DELE or SIELE — which exam should I choose?",
+          "a": "DELE is an Instituto Cervantes diploma that never expires, while SIELE is a digital exam whose result is valid for five years. The right choice depends on your needs and goals."
+        },
+        "costs": {
+          "q": "How much do studying and student life in Spain cost?",
+          "a": "Tuition and living costs vary by city and university. Monthly expenses can range from around 900 € in smaller cities to 1,700 € in Madrid, depending on your lifestyle and accommodation."
+        },
+        "level": {
+          "q": "How do I find out my level of Spanish?",
+          "a": "A Spanish level assessment covers comprehension, speaking, writing, grammar and vocabulary. Based on the results, we determine the right level and the best direction for your studies."
+        },
+        "city": {
+          "q": "Madrid, Barcelona, Valencia or Málaga — which city is right for me?",
+          "a": "The right city depends on your budget, your studies and your priorities in life. Each one offers a different pace, atmosphere and set of academic opportunities."
+        }
+      }
+    },
+    "faqPage": {
+      "hero": {
+        "eyebrow": "Elite Guide",
+        "title": "Frequently asked questions"
+      },
+      "listTitle": "Answers to the questions we are asked most often",
+      "banner": {
+        "eyebrow": "Didn't find your answer?",
+        "title": "Ask us directly — we will be glad to help.",
+        "body": "Book a consultation and we will talk through your plans, your questions and the next steps."
+      },
+      "seo": {
+        "title": "Frequently asked questions — Elite Education",
+        "description": "Answers to the most common questions about university admission in Spain, UNEDasiss, the DELE and SIELE exams, the cost of studying and choosing a city."
+      }
+    },
+    "aboutTeaser": {
+      "eyebrow": "About us",
+      "quote": "We don’t want to be just a place you come to for information. We want to support you throughout the whole process — someone you can turn to for advice, an answer or a helping hand whenever you’re unsure what the next step should be.",
+      "link": "About us"
+    }
   }
 }

@@ -1,43 +1,43 @@
-# Šta je PCE i kako se pripremiti?
+PCE je skraćenica za Pruebas de Competencias Específicas — ispite iz specifičnih predmeta koje međunarodni kandidati mogu polagati kako bi ispunili uslove za pristup određenim studijskim programima u Španiji.
 
-PCE je skraćenica za **Pruebas de Competencias Específicas** — ispite kojima međunarodni kandidati mogu dokazivati znanje iz konkretnih predmeta potrebnih za pristup određenim studijama.
+Važno je znati da ne polažu svi kandidati iste predmete. Njihov izbor zavisi od obrazovnog sistema iz kojeg kandidat dolazi, univerziteta na koji aplicira i studijskog programa koji želi da upiše. UNEDasiss za 2026. godinu predviđa mogućnost polaganja do šest predmeta, ali to ne znači da je svakom kandidatu potrebno da polaže maksimalan broj ispita.
 
-Ne polaže svaki kandidat iste predmete. Izbor zavisi od obrazovnog sistema iz kojeg kandidat dolazi, univerziteta i željenog studijskog programa. UNEDasiss za 2026. navodi mogućnost polaganja do šest predmeta.
+Zbog toga priprema za PCE ne bi trebalo da počne pitanjem:
 
-To znači da se priprema za PCE ne započinje pitanjem:
+„Kako da položim PCE?“
 
-„Kako da položim PCE?"
+Već mnogo važnijim pitanjem:
 
-nego:
+## „Koji PCE predmeti su mi zaista potrebni za upis željenog fakulteta?“
 
-## „Koji PCE predmeti meni zapravo trebaju?"
+Razlika je značajna. Odabir predmeta utiče na strategiju pripreme, raspored učenja i mogućnost ostvarivanja dodatnih bodova prilikom rangiranja kandidata.
 
-To je velika razlika.
+Pojedini univerziteti preporučuju polaganje više predmeta kako bi kandidati mogli da ostvare veći broj bodova i poboljšaju svoje šanse za upis. Ipak, konačnu odluku o izboru predmeta treba doneti na osnovu kriterijuma konkretnog univerziteta i ponderacije za željeni studijski program.
 
-Za određene kandidate, UNEDasiss preporučuje više predmeta kako bi se ispunili uslovi i iskoristile mogućnosti za dodatne bodove, ali konačan izbor treba praviti prema kriterijumima željenog fakulteta.
+## Kako organizovati pripremu za PCE?
 
-## Kako se pripremiti?
+Kada utvrdite koje predmete treba da polažete, sledeći korak je izrada plana pripreme. Dobar rezultat ne zavisi samo od količine vremena provedenog u učenju, već i od načina na koji je priprema organizovana.
 
-Najbolji pristup je da pripremu podelite u četiri faze.
+Preporučljivo je da proces podelite u četiri faze:
 
-### Prva faza — izbor predmeta
+### 1. Izbor predmeta
 
-Proverite kriterijume željenih fakulteta i tabele ponderacije.
+Najpre proverite uslove za upis na odabranim univerzitetima i tabele ponderacije. Na osnovu njih utvrdite koji predmeti su relevantni za željeni studijski program.
 
-### Druga faza — procena trenutnog znanja
+### 2. Procena trenutnog znanja
 
-Nije isto pripremati predmet koji poznajete odlično i predmet koji dugo niste učili.
+Pre početka intenzivnog učenja procenite koliko već poznajete gradivo iz svakog predmeta. Na taj način možete realnije rasporediti vreme i odrediti oblasti kojima je potrebno posvetiti više pažnje.
 
-### Treća faza — rad po programu PCE
+### 3. Priprema prema zvaničnom programu
 
-Ne pripremajte se samo „iz knjige". Radite prema zvaničnom programu i modelima ispita.
+Učenje treba organizovati prema zvaničnom programu za PCE ispite. Pored udžbenika i dodatnih materijala, korisno je raditi sa modelima prethodnih ispita kako biste se upoznali sa tipom pitanja i očekivanim načinom odgovaranja.
 
-### Četvrta faza — simulacije
+### 4. Simulacija ispita
 
-Vreme i način odgovaranja deo su pripreme jednako kao i samo gradivo.
-
-UNEDasiss za 2026. predviđa PCE sesiju u maju/junu i drugu u septembru.
+U završnoj fazi pripreme važno je vežbati rešavanje zadataka u vremenskim okvirima predviđenim za ispit. Simulacije pomažu u razvijanju sigurnosti, boljoj organizaciji vremena i prepoznavanju oblasti koje zahtevaju dodatni rad.
 
 ---
 
-**PCE nije samo još jedan ispit.** Za kandidata koji dolazi iz drugog obrazovnog sistema, on je deo šire strategije upisa. Zato je mnogo bolje prvo napraviti plan, a tek onda krenuti sa učenjem.
+## Priprema počinje dobrim planom
+
+U okviru savetovanja za studije u Španiji, Elite Education pruža podršku pri odabiru odgovarajućih studijskih programa, upoznavanju sa uslovima za PCE i planiranju narednih koraka u procesu upisa.

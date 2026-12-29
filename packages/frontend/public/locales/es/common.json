@@ -242,5 +242,92 @@
     "toggle_sidebar": "Alternar navegación",
     "open_menu": "Abrir menú",
     "skip_to_main": "Saltar al contenido principal"
+  },
+  "ee": {
+    "logoAlt": "Elite Education — inicio",
+    "wordmark": "Elite Education",
+    "tagline": "Idioma, educación, oportunidades",
+    "skipToContent": "Saltar al contenido principal",
+    "readingTime_one": "{{count}} min de lectura",
+    "readingTime_many": "{{count}} min de lectura",
+    "readingTime_other": "{{count}} min de lectura",
+    "nav": {
+      "ariaLabel": "Navegación principal",
+      "home": "Inicio",
+      "about": "Sobre nosotros",
+      "services": "Servicios",
+      "guide": "Elite Guide",
+      "contact": "Contacto",
+      "cta": "Reserve una consulta",
+      "login": "Acceder",
+        "dashboard": "Panel",
+      "submenuToggle": "Mostrar submenú: {{label}}",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú",
+      "mobileMenuLabel": "Menú",
+      "servicesItems": {
+        "studije": "Estudiar en España",
+        "spanski": "Lengua española",
+        "kampovi": "Campamentos de idiomas y programas educativos",
+        "konsultacije": "Consultas sobre España"
+      },
+      "guideItems": {
+        "blog": "Blog",
+        "firstHand": "España de primera mano",
+        "faq": "Preguntas frecuentes"
+      }
+    },
+    "lang": {
+      "label": "Idioma",
+      "switcherAria": "Elija un idioma",
+      "sr": {
+        "short": "SR",
+        "name": "Srpski",
+        "aria": "Cambiar a serbio"
+      },
+      "en": {
+        "short": "EN",
+        "name": "English",
+        "aria": "Cambiar a inglés"
+      },
+      "es": {
+        "short": "ES",
+        "name": "Español",
+        "aria": "Cambiar a español"
+      }
+    },
+    "footer": {
+      "ariaLabel": "Pie de página",
+      "tagline": "Idioma, educación, oportunidades",
+      "blurb": "Formación lingüística y asesoramiento personalizado para alumnos, estudiantes y familias que desean convertir sus metas académicas en España en pasos concretos.",
+      "columns": {
+        "services": "Servicios",
+        "guide": "Elite Guide",
+        "company": "Elite Education",
+        "contact": "Contacto"
+      },
+      "contact": {
+        "emailLabel": "Correo electrónico",
+        "email": "PLACEHOLDER_EMAIL",
+        "phoneLabel": "Teléfono",
+        "phone": "PLACEHOLDER_PHONE",
+        "locationLabel": "Ubicación",
+        "location": "PLACEHOLDER_LOCATION",
+        "hoursLabel": "Horario",
+        "hours": "PLACEHOLDER_HOURS"
+      },
+      "social": {
+        "label": "Redes sociales",
+        "instagram": "Elite Education en Instagram",
+        "facebook": "Elite Education en Facebook",
+        "linkedin": "Elite Education en LinkedIn"
+      },
+      "cta": "Reserve una consulta",
+      "legal": "© {{year}} Elite Education. Todos los derechos reservados.",
+      "privacy": "Política de privacidad",
+      "cookies": "Política de cookies",
+      "terms": "Condiciones de uso",
+      "backToTop": "Volver arriba"
+    }
   }
 }

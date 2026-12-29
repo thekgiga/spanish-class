@@ -41,7 +41,7 @@ export function SEOMeta({
   ].join(', ');
 
   // Construct canonical URL
-  const siteUrl = import.meta.env.VITE_SITE_URL || 'https://spanishclass.com';
+  const siteUrl = import.meta.env.VITE_SITE_URL || 'https://elite-education.rs';
   const canonicalUrl = canonical
     ? `${siteUrl}${canonical}`
     : typeof window !== 'undefined'

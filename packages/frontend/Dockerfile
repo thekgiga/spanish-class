@@ -20,7 +20,7 @@ COPY packages/frontend  packages/frontend
 
 # Pull in the API URL at build time so axios uses /api in prod
 ARG VITE_API_URL=/api
-ARG VITE_SITE_URL=https://spanishclass.com
+ARG VITE_SITE_URL=https://elite-education.rs
 ENV VITE_API_URL=${VITE_API_URL}
 ENV VITE_SITE_URL=${VITE_SITE_URL}
 

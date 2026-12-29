@@ -113,5 +113,74 @@
     "info_location_label": "Location",
     "info_location_value": "Belgrade, Serbia",
     "info_instagram_label": "Instagram"
+  },
+  "ee": {
+    "contact": {
+      "seo": {
+        "title": "Contact — Book a consultation | Elite Education",
+        "description": "Book a consultation with Elite Education. Tell us about your plans for studying, learning Spanish or language camps in Spain, and we will get back to you."
+      },
+      "hero": {
+        "eyebrow": "Contact",
+        "title": "Book a consultation",
+        "lead": "Tell us a little about your goals and plans — we will get back to you with a proposal for the next steps."
+      },
+      "sectionLabel": "Consultation request and contact details",
+      "form": {
+        "ariaLabel": "Consultation request",
+        "progressLabel": "Progress",
+        "stepCounter": "Step {{current}} of {{total}}",
+        "steps": {
+          "goals": "Goals",
+          "service": "Service",
+          "contact": "Contact"
+        },
+        "paceLabel": "Pace",
+        "requiredNote": "Fields marked with an asterisk (*) are required.",
+        "messageHint": "Up to {{max}} characters.",
+        "error": {
+          "title": "Your request was not sent",
+          "body": "Something went wrong while sending. Please check your internet connection and try again."
+        }
+      },
+      "aside": {
+        "reassuranceTitle": "What to expect",
+        "reassurance": [
+          "We read every enquiry carefully and reply personally.",
+          "Together we define your goal and the next steps.",
+          "We use your details only to reply to you."
+        ]
+      },
+      "faqBanner": {
+        "eyebrow": "Have a question?",
+        "title": "You will find answers to the most common questions in one place.",
+        "button": "Frequently asked questions"
+      }
+    },
+    "seo": {
+      "title": "About us — Elite Education",
+      "description": "Elite Education grew out of a personal educational journey and a wish to give others clear information, real options and support when making important decisions."
+    },
+    "hero": {
+      "eyebrow": "About us",
+      "title": "Born of personal experience, built for new opportunities.",
+      "paragraphs": [
+        "Elite Education grew out of my own educational journey and a wish to give others what I so often lacked — clear information, real options and support when making important decisions.",
+        "My academic background, my experience teaching Spanish, my involvement in international programmes and the time I have spent in different cultural settings have all shaped how I see education and the approach I am building through Elite Education today. They showed me how much it matters to have the right information, to understand the options available, and to have support that helps turn ideas into concrete steps."
+      ],
+      "imageAlt": "A Madrid street in warm afternoon light"
+    },
+    "founder": {
+      "eyebrow": "About the founder",
+      "paragraphs": [
+        "My interest in Spanish began when I was young and, over time, grew into a desire to discover the world I had until then known only through the language. Studying Spanish language and Hispanic literatures, and later spending time in Madrid on cultural exchanges, marked the start of a journey that took me far beyond that first interest.",
+        "Although Spanish has remained an important part of my professional and personal identity, the experiences that followed opened up new perspectives and interests. Working with young people, serving as Serbia’s Youth Delegate to the United Nations and pursuing further academic training in the United States deepened my interest in international relations — a path I later completed with a master’s degree in the field.",
+        "Today, Elite Education is the natural continuation of everything I have learned, explored and lived through over the years — a meeting of language, education and international experience, built on the idea that knowledge and experience can be the beginning of entirely new paths."
+      ],
+      "portraitAlt": "The founder of Elite Education"
+    },
+    "collaboration": {
+      "eyebrow": "How we work together"
+    }
   }
 }

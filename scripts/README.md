@@ -10,6 +10,7 @@ scripts/
 ├── database/    - Database migration and initialization
 ├── server/      - Server bootstrap and maintenance
 ├── backup/      - Encrypted off-box backup and restore
+├── uiux/        - UI/UX guardrails, Elite Education public-site guards, mock pixel diff
 └── README.md    - This file
 ```
 
@@ -150,6 +151,22 @@ bash <(curl -fsSL https://raw.githubusercontent.com/.../bootstrap.sh)
 ## Backup Scripts
 
 See [`backup/`](backup/) directory for encrypted off-box backup and restore scripts targeting Backblaze B2.
+
+---
+
+## UI/UX Scripts
+
+Full docs: [`uiux/README.md`](uiux/README.md). All are read-only checks (safety: **safe**); run from the repo root.
+
+| Script | Purpose |
+|---|---|
+| `uiux/check-ui-system.mjs` | Aggregate: token contrast, changed-line guardrails, story coverage, Elite token + page guards |
+| `uiux/frontend-verify.mjs` | `check-ui-system` + typecheck + lint + build + matrix/evidence gate |
+| `uiux/check-elite-tokens.mjs` | No raw hex/rgb/hsl in `src/components/elite/**` or `src/pages/public/**`; brand palette intact in `elite.tokens.css` |
+| `uiux/check-elite-pages.mjs` | Pages in `uiux/elite-migrated-pages.json` use layout-only classNames |
+| `uiux/compare-homepage-mock.mjs` | Playwright + pixelmatch diff of `/` vs `docs/redesign/reference/homepage-mock.jpg` at 1536×1024 (needs a running site; writes only to `docs/redesign/reference/diff/`) |
+
+Usage: `node scripts/uiux/<script>`; `compare-homepage-mock.mjs` accepts `--url=`, `--state=dropdown-usluge|dropdown-guide`, `--max=`.
 
 ---
 

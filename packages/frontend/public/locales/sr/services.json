@@ -1,0 +1,93 @@
+{
+  "ee": {
+    "seo": {
+      "title": "Usluge — Elite Education",
+      "description": "Studije u Španiji, španski jezik, jezički kampovi i obrazovni programi i individualne konsultacije za sve koji planiraju Španiju."
+    },
+    "hero": {
+      "eyebrow": "Usluge",
+      "title": "Pronađite svoj put do novih prilika.",
+      "lead": "Studije, jezik, kampovi i konsultacije — uz individualan pristup, jasne informacije i podršku u svakom koraku.",
+      "ctaPrimary": "Zakažite konsultaciju",
+      "imageAlt": "Univerzitetska zgrada u Španiji u toplom svetlu"
+    },
+    "items": {
+      "studije": {
+        "title": "Studije u Španiji",
+        "tagline": "Od prve ideje do upisa.",
+        "intro": [
+          "Planiranje studija u inostranstvu ne mora biti komplikovano. Pomažemo Vam da pronađete odgovarajući fakultet i prođete kroz svaki korak prijave."
+        ],
+        "bullets": [
+          "Izbor univerziteta i studijskog programa",
+          "Analiza uslova upisa",
+          "Informacije o troškovima i rokovima",
+          "PCE i UNEDasiss procedura",
+          "Priprema dokumentacije i prijava"
+        ],
+        "closing": "Ne postoji jedan put za sve. Zato tražimo onaj koji odgovara Vama.",
+        "cta": "Zakažite konsultaciju",
+        "imageAlt": "Studenti ispred univerzitetske zgrade u Španiji"
+      },
+      "spanski": {
+        "title": "Španski jezik",
+        "tagline": "Španski koji učite sa ciljem.",
+        "intro": [
+          "Programi učenja prilagođeni Vašem nivou, tempu i potrebama — od prvih reči do napredne komunikacije."
+        ],
+        "bullets": [
+          "Nivoi A1–C1",
+          "Individualni i grupni časovi",
+          "Konverzacijska nastava",
+          "Priprema za DELE i SIELE ispite"
+        ],
+        "closing": "Znanje jezika otvara vrata novim iskustvima.",
+        "cta": "Zakažite procenu nivoa",
+        "imageAlt": "Otvorena knjiga i beleške sa časa španskog jezika"
+      },
+      "kampovi": {
+        "title": "Jezički kampovi i obrazovni programi",
+        "tagline": "Učenje jezika. Nova iskustva. Širi pogledi.",
+        "intro": [
+          "Jezički kampovi i obrazovni programi pružaju priliku za učenje u autentičnom okruženju, upoznavanje kulture i razvoj samostalnosti.",
+          "Pružamo informacije o dostupnim programima, pomažemo pri izboru odgovarajućeg kampa i upoznajemo Vas sa važnim detaljima — uzrastom, jezičkim nivoom, sadržajem programa i uslovima."
+        ],
+        "bullets": [
+          "Izbor programa i destinacije",
+          "Odabir odgovarajućeg smeštaja",
+          "Prijava i priprema dokumentacije",
+          "Komunikacija sa organizatorima"
+        ],
+        "closing": "Roditeljima sigurnost u izbor, mladima prilika za nezaboravno iskustvo.",
+        "cta": "Pogledajte programe",
+        "imageAlt": "Mladi polaznici jezičkog kampa u španskom gradu"
+      },
+      "konsultacije": {
+        "title": "Konsultacije za Španiju",
+        "tagline": "Španija je u Vašim planovima? Hajde da istražimo mogućnosti.",
+        "intro": [
+          "Bilo da razmišljate o studiranju, preseljenju ili novom iskustvu u Španiji, pružamo individualne konsultacije i proverene informacije koje Vam pomažu da napravite pravi plan."
+        ],
+        "bullets": [
+          "Izbor grada i regije",
+          "Mogućnosti studiranja",
+          "Troškovi života i obrazovanja",
+          "Smeštaj i svakodnevni život",
+          "Jezička priprema"
+        ],
+        "closing": "Španija je bliža kada znate odakle da počnete.",
+        "cta": "Zakažite konsultaciju",
+        "imageAlt": "Trg u španskom gradu u popodnevnim satima"
+      }
+    },
+    "index": {
+      "ariaLabel": "Usluge na ovoj stranici"
+    },
+    "banner": {
+      "eyebrow": "Prvi korak",
+      "title": "Niste sigurni odakle da počnete?",
+      "body": "Recite nam šta planirate — zajedno ćemo pronaći put koji odgovara Vama, uz jasne informacije i podršku u svakom koraku.",
+      "cta": "Zakažite konsultaciju"
+    }
+  }
+}

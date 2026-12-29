@@ -9,8 +9,14 @@ const required = [
   'packages/frontend/src/styles/ui-system.tokens.css',
   'packages/frontend/ui-system.tailwind.extend.cjs',
   'packages/frontend/src/lib/ui-system/status.ts',
-  '.claude/skills/spanish-class-ui-system/SKILL.md',
+  // Elite Education public-site token source (raw values legal only here)
+  'packages/frontend/src/styles/elite.tokens.css',
 ];
+// Documentation-only file removed in commit 2deccad ("cleanup legacy ... skills before
+// redesign"); reported as a warning so the token/guardrail checks below still run.
+const advisory = ['.claude/skills/spanish-class-ui-system/SKILL.md'];
+advisory.filter(file => !fs.existsSync(path.join(root, file)))
+  .forEach(file => console.warn(`Warning: advisory UI-system file missing: ${file}`));
 
 const missing = required.filter(file => !fs.existsSync(path.join(root, file)));
 if (missing.length) {
@@ -41,4 +47,10 @@ process.stdout.write(output);
 try {
   execFileSync(process.execPath, [path.join(root, 'scripts/uiux/check-canonical-stories.mjs')], { cwd: root, stdio: 'inherit' });
 } catch { process.exit(1); }
+// Elite Education public site (root CLAUDE.md § Elite Education — Public Site Rules)
+for (const script of ['check-elite-tokens.mjs', 'check-elite-pages.mjs']) {
+  try {
+    execFileSync(process.execPath, [path.join(root, 'scripts/uiux', script)], { cwd: root, stdio: 'inherit' });
+  } catch { process.exit(1); }
+}
 console.log('Complete UI-system integrity check passed.');

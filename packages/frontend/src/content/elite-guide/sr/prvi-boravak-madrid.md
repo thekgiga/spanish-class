@@ -1,29 +1,23 @@
-# Moj prvi boravak u Madridu — šta bih danas uradila drugačije?
+Prvi boravak u drugoj zemlji često pamtimo po mestima koja smo posetili, ljudima koje smo upoznali i iskustvima koja smo stekli. Međutim, kada pogledamo unazad, možda još više pamtimo ono što tada nismo umeli da prepoznamo.
 
-Prvi boravak u drugoj zemlji često pamtimo po onome što se dogodilo.
+Moj prvi odlazak u Madrid dogodio se kada sam imala samo 19 godina. Bio je to jedan od prvih trenutaka kada sam izašla iz poznatog okruženja i dobila priliku da svakodnevicu upoznam iz potpuno drugačije perspektive.
 
-Ali kada pogledamo unazad, možda još više pamtimo ono što tada još nismo umeli da prepoznamo.
-
-Moj prvi odlazak u Madrid nije bio samo putovanje. Bio je jedno od prvih iskustava u kojima sam videla kako izgleda kada izađete iz poznatog okruženja i na neko vreme postanete deo potpuno novog.
-
-Kasnije sam se u Madrid vratila i ponovo imala priliku da Španiju upoznam kroz kulturne razmene i međunarodne programe.
+Četiri godine kasnije, sa 23 godine, ponovo sam se vratila u Madrid. Ovog puta, kroz kulturne razmene i međunarodne programe, imala sam priliku da Španiju upoznam iz nešto drugačijeg ugla. Isti grad, ali drugačije životno iskustvo i mnogo više samostalnosti.
 
 Danas bih, naravno, neke stvari uradila drugačije.
 
-Više bih pitala. Više bih istraživala unapred. Više bih se fokusirala na iskustvo, a manje na to da sve mora da bude savršeno organizovano.
+Više bih pitala, detaljnije istražila određene stvari unapred i bolje se pripremila za praktične izazove svakodnevnog života. Verovatno bih manje brinula o tome da sve bude savršeno organizovano, a više pažnje posvetila samom iskustvu i ljudima koje ću upoznati.
 
-Ali upravo je jedna stvar ostala ista:
+Ipak, jednu stvar ne bih menjala: spremnost da izađem iz zone komfora i naučim da se snađem u novom okruženju.
 
-## Najviše sam naučila onda kada sam morala sama da se snađem.
+Upravo su takve situacije često bile najvrednije. Kada ne poznajete dovoljno grad, ne govorite jezik tečno ili prvi put morate samostalno da rešite neku svakodnevnu situaciju, učite mnogo više od onoga što ste mogli da pripremite unapred.
 
-To iskustvo mi je kasnije postalo važno u radu sa učenicima i studentima koji žele da odu u inostranstvo.
+To iskustvo kasnije je postalo važno i u mom radu sa učenicima i studentima koji žele da nastave školovanje ili usavrše jezik u inostranstvu.
 
-Jer kada prvi put odlazite negde sami, nije dovoljno samo znati gde se nalazi fakultet, škola ili smeštaj.
+Jer kada prvi put odlazite u drugu zemlju, nije dovoljno samo znati gde se nalaze fakultet, škola ili smeštaj. Važno je razumeti kako izgleda svakodnevica, koje informacije treba proveriti pre polaska, koja pitanja postaviti i kome se obratiti kada niste sigurni šta je sledeći korak.
 
-Potrebno je znati i **šta vas čeka, šta da pitate, šta da proverite i kome da se obratite kada niste sigurni šta je sledeći korak.**
-
-Upravo iz tog iskustva nastala je i ideja za Elite Education.
+Zato podrška ne bi trebalo da se završi onog trenutka kada je prijava poslata ili kada je smeštaj pronađen. Dobra priprema podrazumeva i razumevanje svega što dolazi nakon toga.
 
 ---
 
-*Pogledajte i: [Zašto sam pokrenula Elite Education?](/elite-guide/zasto-elite-education) · [Pet stvari koje ćete primetiti u Španiji](/elite-guide/pet-stvari-spanija)*
+Upravo iz ličnog iskustva, ali i želje da drugima olakšam prve korake, nastala je ideja za Elite Education — mesto na kojem učenici i studenti, uz podršku i jasne informacije, mogu sigurnije da planiraju svoje obrazovne prilike u Španiji.

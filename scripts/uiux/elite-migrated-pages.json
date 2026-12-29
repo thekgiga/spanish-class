@@ -1,0 +1,13 @@
+{
+  "$comment": "Single source of truth for public pages that have been migrated to the Elite Education library. Read by packages/frontend/eslint.config.js (import restrictions) and scripts/uiux/check-elite-pages.mjs (layout-only className guard). Wave agents APPEND the page path (relative to packages/frontend) when a page is rebuilt from @/components/elite. P8 replaces this list with the glob src/pages/public/**.",
+  "pages": [
+    "src/pages/public/HomePage.tsx",
+    "src/pages/public/DesignPreviewPage.tsx",
+    "src/pages/public/ServicesPage.tsx",
+    "src/pages/public/AboutPage.tsx",
+    "src/pages/public/FAQPage.tsx",
+    "src/pages/public/ContactPage.tsx",
+    "src/pages/public/EliteGuideHubPage.tsx",
+    "src/pages/public/EliteGuideArticlePage.tsx"
+  ]
+}

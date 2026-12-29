@@ -1,6 +1,78 @@
 /** @type {import('tailwindcss').Config} */
 import uiSystemExtend from './ui-system.tailwind.extend.cjs';
 
+// ── Elite Education public-site Tailwind entries (tokens: src/styles/elite.tokens.css)
+// Declared once here and spread into the live theme.extend blocks below —
+// theme.extend has duplicate keys (fontSize, boxShadow, maxWidth, …), and in a
+// JS object literal only the LAST duplicate survives.
+const eeFontSize = {   // fluid: mobile → 1536 desktop
+        'ee-display-xl': ['clamp(2.375rem, 1.5rem + 2.4vw, 3.75rem)', { lineHeight: '1.1', letterSpacing: '-0.01em' }], // 38→60 (mock cap height 41px)
+        'ee-display-lg': ['clamp(1.75rem, 1.45rem + 0.85vw, 2.25rem)', { lineHeight: '1.22' }], // 28→36
+        'ee-display-md': ['clamp(1.625rem, 1.43rem + 0.55vw, 2rem)', { lineHeight: '1.25' }], // 26→32
+        'ee-title': ['clamp(1.375rem, 1.24rem + 0.5vw, 1.75rem)', { lineHeight: '1.2' }], // 22→28 (mock card title)
+        'ee-subtitle': ['clamp(1.125rem, 1.08rem + 0.15vw, 1.25rem)', { lineHeight: '1.4' }], // 18→20
+        'ee-lead': ['clamp(1.125rem, 1.08rem + 0.15vw, 1.25rem)', { lineHeight: '1.4' }], // 18→20 (mock hero lead 28px lines)
+        'ee-body': ['1rem', { lineHeight: '1.625' }],
+        'ee-compact': ['0.9375rem', { lineHeight: '1.45' }], // 15/22 service-card body (mock)
+        'ee-small': ['0.875rem', { lineHeight: '1.5' }],
+        'ee-eyebrow': ['clamp(0.875rem, 0.84rem + 0.12vw, 1.0625rem)', { lineHeight: '1.2', letterSpacing: '0.3em' }], // 14→17 (mock tracking ≈0.3em)
+        'ee-nav': ['1.1875rem', { lineHeight: '1.5rem' }], // 19
+        'ee-button': ['1.0625rem', { lineHeight: '1.25rem' }], // 17
+        'ee-button-lg': ['1.25rem', { lineHeight: '1.5rem' }], // 20 hero CTAs (Button size lg)
+        'ee-numeral': ['clamp(2.5rem, 2.2rem + 1.6vw, 3.75rem)', { lineHeight: '1' }], // 40→60 (mock digits 37px tall)
+        // P3 navigation (mock @1536)
+        'ee-wordmark': ['2rem', { lineHeight: '1.1', letterSpacing: '0.04em' }], // 32 logo wordmark
+        'ee-wordmark-sm': ['1.0625rem', { lineHeight: '1.15', letterSpacing: '0.06em' }], // 17 mobile wordmark
+        'ee-tagline': ['0.9375rem', { lineHeight: '1.2', letterSpacing: '0.12em' }], // 15 logo tagline
+        'ee-menu': ['1.0625rem', { lineHeight: '1.3' }], // 17 dropdown rows
+        'ee-utility': ['0.875rem', { lineHeight: '1.25rem', letterSpacing: '0.06em' }], // 14 lang / login
+        'ee-prose': ['clamp(1.0625rem, 1.04rem + 0.1vw, 1.125rem)', { lineHeight: '1.75' }], // 17→18 Elite Guide article body (MarkdownProse)
+};
+const eeBoxShadow = {
+  'ee-card': 'var(--ee-shadow-card)',
+  'ee-card-hover': 'var(--ee-shadow-card-hover)',
+  'ee-pop': 'var(--ee-shadow-pop)',
+  'ee-cta': 'var(--ee-shadow-cta)',
+};
+const eeMaxWidth = {
+  'ee-container': 'var(--ee-container)',
+  'ee-narrow': 'var(--ee-container-narrow)',
+  'ee-wide': 'var(--ee-container-wide)',
+  'ee-hero-copy': 'var(--ee-hero-copy)',   // 600px hero lead line length
+  'ee-prose': 'var(--ee-prose)',           // 68ch article reading column (ArticleLayout)
+};
+const eeTransitionTimingFunction = {
+  ee: 'var(--ee-ease)',
+};
+const eeSpacing = {
+  'ee-sticky': 'var(--ee-sticky-top)',     // compact header + 24px (ArticleLayout aside)
+  'ee-aside': 'var(--ee-aside-w)',         // 288px article aside column
+  'ee-edge': 'var(--ee-edge)',             // 88px container side padding (≥1280)
+  'ee-rule': 'var(--ee-rule)',             // 70px eyebrow hairline
+  'ee-nudge': 'var(--ee-nudge)',           // 3px arrow hover nudge
+  'ee-control-md': 'var(--ee-control-md)', // 48px button
+  'ee-control-lg': 'var(--ee-control-lg)', // 54px button
+  // P4 sections
+  'ee-hero': 'var(--ee-hero-h)',                 // 406px home hero band (min-h)
+  'ee-hero-compact': 'var(--ee-hero-h-compact)', // 320px inner-page hero
+  'ee-hero-inset': 'var(--ee-hero-inset)',       // 52px hero copy inset (≥1280)
+  'ee-banner-art': 'var(--ee-banner-art)',       // 421px FeatureBanner illustration column
+  // P3 navigation
+  'ee-header': 'var(--ee-header-h)',                    // 88px header bar
+  'ee-header-compact': 'var(--ee-header-h-compact)',    // 72px header after scrolling
+  'ee-header-end': 'var(--ee-header-end)',              // 66px header right inset ≥1280 (CTA ends at x1470)
+  'ee-monogram': 'var(--ee-monogram-h)',                // 62px header monogram
+  'ee-monogram-compact': 'var(--ee-monogram-h-compact)',// 50px compact header monogram
+  'ee-monogram-sm': 'var(--ee-monogram-h-sm)',          // 40px mobile monogram
+  'ee-monogram-lg': 'var(--ee-monogram-h-lg)',          // 88px footer monogram
+  'ee-dropdown-label': 'var(--ee-dropdown-label)',      // 150px dropdown label max width (2-line wrap)
+  'ee-dropdown-gap': 'var(--ee-dropdown-gap)',          // 6px trigger → panel gap
+  'ee-drawer': 'var(--ee-drawer-w)',                    // 420px mobile drawer max width
+};
+const eeBorderWidth = {
+  ee: 'var(--ee-border-strong)',           // 1.5px outline buttons
+};
+
 export default {
   darkMode: ["class"],
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
@@ -15,6 +87,21 @@ export default {
         // References CSS vars from marketing.tokens.css; available only inside
         // .mkt-theme (applied by PublicLayout.tsx). Safe to reference in any
         // component — if .mkt-theme is absent the var falls back to transparent.
+        // ── Elite Education public site (src/styles/elite.tokens.css) ─────────
+        // Only resolve inside .ee-theme (PublicLayout.tsx).
+        ee: {
+          bordo:             'rgb(var(--ee-bordo) / <alpha-value>)',
+          'bordo-deep':      'rgb(var(--ee-bordo-deep) / <alpha-value>)',
+          'bordo-tint':      'rgb(var(--ee-bordo-tint) / <alpha-value>)',
+          terracotta:        'rgb(var(--ee-terracotta) / <alpha-value>)',
+          champagne:         'rgb(var(--ee-champagne) / <alpha-value>)',
+          'champagne-hover': 'rgb(var(--ee-champagne-hover) / <alpha-value>)',
+          cream:             'rgb(var(--ee-cream) / <alpha-value>)',
+          white:             'rgb(var(--ee-white) / <alpha-value>)',
+          ink:               'rgb(var(--ee-ink) / <alpha-value>)',
+          'ink-muted':       'rgb(var(--ee-ink-muted) / <alpha-value>)',
+          line:              'rgb(var(--ee-line) / <alpha-value>)',
+        },
         mkt: {
           fiesta:       'hsl(var(--mkt-fiesta) / <alpha-value>)',
           sol:          'hsl(var(--mkt-sol) / <alpha-value>)',
@@ -404,6 +491,10 @@ export default {
       },
       borderRadius: {
         ...uiSystemExtend.borderRadius,
+        'ee-sm': 'var(--ee-radius-sm)',
+        'ee-md': 'var(--ee-radius-md)',
+        'ee-lg': 'var(--ee-radius-lg)',
+        'ee-pill': 'var(--ee-radius-pill)',
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
@@ -414,7 +505,16 @@ export default {
       fontFamily: {
         ...uiSystemExtend.fontFamily,
         mktdisplay: ['Bricolage Grotesque Variable', 'system-ui', 'sans-serif'],
+        // Elite Education public site (tokens: src/styles/elite.tokens.css)
+        'ee-serif': ['var(--ee-font-serif)'],
+        'ee-sans': ['var(--ee-font-sans)'],
       },
+      // Elite `ee-*` fontSize / boxShadow / maxWidth / transitionTimingFunction /
+      // spacing / borderWidth entries live in the `ee*` consts at the top of this
+      // file and are spread into the (single, live) blocks below. They were
+      // previously declared in duplicate keys here, which JS silently discarded
+      // (the later key of the same name wins), so no `text-ee-*`, `shadow-ee-*`,
+      // `max-w-ee-*` or `ease-ee` utilities were generated.
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
 
@@ -450,6 +550,7 @@ export default {
       },
       boxShadow: {
         ...uiSystemExtend.boxShadow,
+        ...eeBoxShadow,
         // ========================================
         // PREMIUM EDUCATION SHADOWS
         // ========================================
@@ -560,6 +661,13 @@ export default {
       // ── Editorial Teaching Studio additional semantic entries ─────────────
       fontSize: {
         ...uiSystemExtend.fontSize,
+        ...eeFontSize,
+      },
+      spacing: {
+        ...eeSpacing,
+      },
+      borderWidth: {
+        ...eeBorderWidth,
       },
       height: {
         'control-compact':     'var(--ui-control-compact)',
@@ -604,12 +712,14 @@ export default {
         'drawer-wide': 'var(--ui-drawer-wide)',
         'settings':  'var(--ui-settings-max)',
         'marketing': 'var(--ui-marketing-max)',
+        ...eeMaxWidth,
       },
       transitionDuration: {
         ...uiSystemExtend.transitionDuration,
       },
       transitionTimingFunction: {
         ...uiSystemExtend.transitionTimingFunction,
+        ...eeTransitionTimingFunction,
       },
     },
   },

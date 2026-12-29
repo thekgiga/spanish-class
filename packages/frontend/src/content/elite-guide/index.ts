@@ -21,6 +21,11 @@ export interface GuideArticleMeta {
   titleKey: string;
   /** i18n key for the excerpt shown on hub cards */
   excerptKey: string;
+  /**
+   * Editorial reading time in minutes, as given in the client's final copy
+   * ("X min čitanja"). When absent, the UI should fall back to a word-count estimate.
+   */
+  readingMinutes?: number;
   heroImage?: string;
   /** Which service page this article's CTA should link to */
   ctaTarget: 'studies' | 'language' | 'camps' | 'consultation';
@@ -38,6 +43,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 1,
     titleKey: 'articles.upis-fakulteta.title',
     excerptKey: 'articles.upis-fakulteta.excerpt',
+    readingMinutes: 2,
     heroImage: '/imgs/brand/service-card-02.webp',
     ctaTarget: 'studies',
     related: ['unedasiss', 'pce-priprema', 'troskovi-studija'],
@@ -50,6 +56,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 2,
     titleKey: 'articles.unedasiss.title',
     excerptKey: 'articles.unedasiss.excerpt',
+    readingMinutes: 1,
     heroImage: '/imgs/brand/service-card-02.webp',
     ctaTarget: 'studies',
     related: ['upis-fakulteta', 'pce-priprema'],
@@ -62,6 +69,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 3,
     titleKey: 'articles.pce-priprema.title',
     excerptKey: 'articles.pce-priprema.excerpt',
+    readingMinutes: 1,
     heroImage: '/imgs/brand/service-card-02.webp',
     ctaTarget: 'studies',
     related: ['unedasiss', 'upis-fakulteta'],
@@ -74,6 +82,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 4,
     titleKey: 'articles.troskovi-studija.title',
     excerptKey: 'articles.troskovi-studija.excerpt',
+    readingMinutes: 2,
     heroImage: '/imgs/brand/service-card-04.webp',
     ctaTarget: 'consultation',
     related: ['koji-grad', 'smestaj', 'upis-fakulteta'],
@@ -86,6 +95,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 5,
     titleKey: 'articles.dele-ili-siele.title',
     excerptKey: 'articles.dele-ili-siele.excerpt',
+    readingMinutes: 2,
     heroImage: '/imgs/brand/service-card-01.webp',
     ctaTarget: 'language',
     related: ['nivo-spanskog'],
@@ -98,6 +108,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 6,
     titleKey: 'articles.nivo-spanskog.title',
     excerptKey: 'articles.nivo-spanskog.excerpt',
+    readingMinutes: 1,
     heroImage: '/imgs/brand/service-card-01.webp',
     ctaTarget: 'language',
     related: ['dele-ili-siele'],
@@ -110,6 +121,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 7,
     titleKey: 'articles.koji-grad.title',
     excerptKey: 'articles.koji-grad.excerpt',
+    readingMinutes: 2,
     heroImage: '/imgs/brand/spain-decorative-outline.webp',
     ctaTarget: 'consultation',
     related: ['troskovi-studija', 'smestaj'],
@@ -122,6 +134,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 8,
     titleKey: 'articles.smestaj.title',
     excerptKey: 'articles.smestaj.excerpt',
+    readingMinutes: 2,
     heroImage: '/imgs/brand/service-card-04.webp',
     ctaTarget: 'consultation',
     related: ['koji-grad', 'troskovi-studija'],
@@ -134,6 +147,7 @@ export const GUIDE_ARTICLES: GuideArticleMeta[] = [
     order: 9,
     titleKey: 'articles.prvi-jezicki-kamp.title',
     excerptKey: 'articles.prvi-jezicki-kamp.excerpt',
+    readingMinutes: 2,
     heroImage: '/imgs/brand/service-card-03.webp',
     ctaTarget: 'camps',
     related: [],

@@ -1,45 +1,53 @@
-# Kako da odredite svoj nivo španskog?
+„Razumem španski, ali ne znam na kom sam nivou.“
 
-„Razumem španski, ali ne znam koji sam nivo."
+Ovo je jedno od čestih pitanja među onima koji uče španski jezik.
 
-Ovo je jedno od najčešćih pitanja koje čujemo.
+Nivoi A1, A2, B1, B2, C1 i C2 nisu samo oznake, već predstavljaju različite stepene jezičke kompetencije prema Zajedničkom evropskom referentnom okviru za jezike (CEFR).
 
-Nivoi A1, A2, B1, B2, C1 i C2 nisu samo oznake. Oni predstavljaju različite nivoe jezičke kompetencije prema Zajedničkom evropskom referentnom okviru.
+Jedna od najčešćih grešaka jeste procenjivanje znanja isključivo na osnovu razumevanja filmova, serija ili broja poznatih reči.
 
-Najveća greška je procenjivati nivo samo na osnovu toga koliko razumete filmove ili koliko poznatih reči imate.
+Možete, na primer, dobro razumeti sagovornike, a istovremeno imati poteškoće sa pisanjem. Možda lako vodite razgovor o svakodnevnim temama, ali vam je razumevanje formalnih tekstova i dalje izazovno.
 
-Možete, na primer, imati dobro slušanje, a mnogo slabije pisanje. Možete lako razgovarati o svakodnevnim temama, a imati problem sa formalnim tekstom.
+Zato je za realnu procenu važno uzeti u obzir više jezičkih veština:
 
-Zato procena treba da obuhvati najmanje:
+- razumevanje pročitanog teksta;
+- razumevanje slušanjem;
+- poznavanje gramatike i vokabulara;
+- pisano izražavanje;
+- usmenu komunikaciju.
 
-- razumevanje pročitanog,
-- slušanje,
-- gramatiku i vokabular,
-- pisanje,
-- usmeni izraz.
+## Kako se razlikuju nivoi znanja?
 
-## Kako okvirno izgleda napredovanje?
+### A1 — Početni nivo
 
-**A1** — osnovna komunikacija i predstavljanje.
+Razumevanje i korišćenje osnovnih izraza, predstavljanje i jednostavna komunikacija.
 
-**A2** — svakodnevne situacije i jednostavni razgovori.
+### A2 — Osnovni nivo
 
-**B1** — samostalnije funkcionisanje u većini poznatih situacija.
+Snalaženje u svakodnevnim situacijama i vođenje jednostavnih razgovora o poznatim temama.
 
-**B2** — sigurnija komunikacija i razumevanje složenijih sadržaja.
+### B1 — Srednji nivo
 
-**C1** — napredno i fleksibilno korišćenje jezika.
+Samostalnija komunikacija u većini poznatih situacija i razumevanje osnovnih informacija o različitim temama.
 
-**C2** — veoma visok nivo jezičke kompetencije.
+### B2 — Viši srednji nivo
 
-DELE sertifikacija prati upravo skalu A1–C2.
+Sigurnija komunikacija, razumevanje složenijih sadržaja i izražavanje mišljenja uz obrazlaganje stavova.
+
+### C1 — Napredni nivo
+
+Fleksibilno i samostalno korišćenje jezika u akademskim, profesionalnim i društvenim situacijama.
+
+### C2 — Najviši nivo
+
+Razumevanje gotovo svih oblika govornog i pisanog izražavanja i precizno korišćenje jezika u različitim kontekstima.
+
+Ovu skalu prati i DELE sertifikacija, koja omogućava zvaničnu potvrdu znanja na nivoima od A1 do C2.
 
 ---
 
-Ali nivo nije identitet.
+## Nivo je polazna tačka, a ne ograničenje
 
-Ako ste danas B1, to ne znači da „niste dobri u španskom". To znači da trenutno imate određeni skup veština na kojima možete dalje da gradite.
+Važno je razumeti da trenutni nivo ne definiše Vaše sposobnosti niti potencijal za dalje učenje. Ako ste trenutno na nivou B1, to ne znači da ne poznajete dovoljno španski, već da već imate razvijene određene jezičke veštine na kojima možete dalje da radite.
 
-**Najbolje je da nivo bude polazna tačka za plan, a ne etiketa.**
-
-*Pogledajte i: [DELE ili SIELE — koji ispit izabrati?](/elite-guide/dele-ili-siele)*
+U okviru nastave španskog jezika, Elite Education pomaže polaznicima da procene svoje znanje, odrede odgovarajući nivo i naprave plan daljeg usavršavanja.

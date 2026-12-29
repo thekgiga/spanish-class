@@ -1,27 +1,27 @@
-# Kako upisati fakultet u Španiji?
+Studiranje u Španiji pruža brojne akademske i profesionalne mogućnosti, ali sam proces upisa zahteva pažljivo planiranje i poznavanje administrativnih procedura. Izbor univerziteta, uslovi za prijem i potrebna dokumentacija mogu se razlikovati u zavisnosti od studijskog programa i obrazovnog sistema iz kojeg kandidat dolazi.
 
-Razmišljate o studijama u Španiji, ali ne znate odakle da počnete? Proces može delovati komplikovano jer uključuje izbor univerziteta i programa, proveru uslova, dokumentaciju, moguće ispite i prijavu u rokovima koje određuje univerzitet.
+Prvi korak nije prijava — već **izbor odgovarajućeg studijskog programa**. Važno je proveriti na kojim univerzitetima se određeni smer nudi, na kom jeziku se nastava odvija, koliki su troškovi studiranja, kakvi su uslovi za prijem i na koji način se prethodno obrazovanje priznaje za potrebe upisa.
 
-Prvi korak nije prijava — već **izbor odgovarajućeg programa**. Važno je proveriti gde se određeni smer nudi, na kom jeziku se nastava odvija, koliko košta, kakvi su uslovi za prijem i da li se vaše prethodno obrazovanje priznaje na način potreban za taj program.
+Za međunarodne kandidate, UNEDasiss predstavlja važan deo procesa na mnogim univerzitetima. Ova institucija omogućava kandidatima da dobiju akreditaciju i koriste određene usluge relevantne za upis. Ipak, uslovi se razlikuju u zavisnosti od obrazovnog sistema iz kojeg dolazite i kriterijuma konkretnog univerziteta. Zbog toga je važno unapred proveriti koje su procedure i dokumenti potrebni upravo za željeni studijski program.
 
-Za međunarodne kandidate, UNEDasiss je važan deo procesa na mnogim univerzitetima. UNEDasiss omogućava kandidatima da dobiju akreditaciju i određene usluge relevantne za upis, ali se uslovi razlikuju u zavisnosti od obrazovnog sistema iz kog dolazite i samog univerziteta. UNEDasiss zato posebno savetuje kandidatima da provere kriterijume konkretnog univerziteta.
+Još jedan važan aspekt procesa jeste **blagovremena priprema dokumentacije**. Prikupljanje potrebnih potvrda, svedočanstava, diploma i prevoda može zahtevati određeno vreme, zbog čega je preporučljivo početi sa pripremama dovoljno rano.
 
-U nekim slučajevima potrebno je polagati PCE — Specific Competency Tests. Za 2026. UNEDasiss je predvideo dve ispitne sesije, u maju/junu i septembru. Kandidat može polagati do šest predmeta, a izbor zavisi od željenog studijskog programa i pravila univerziteta.
+## Šta je važno uraditi pre prijave?
 
-Još jedna važna stvar: **nemojte čekati poslednji trenutak za dokumentaciju**. UNEDasiss navodi da se za akreditaciju može aplicirati od 4. februara do 1. decembra, ali preporučuje slanje dokumentacije najmanje šest nedelja pre roka univerziteta. Za 2026. rok za prijavu međunarodnih kandidata na univerzitete bio je do 7. jula, uz mogućnost dopune dokumentacije do 31. jula.
+1. Odabrati oblast interesovanja i odgovarajući studijski program.
 
-## Šta je zato važno uraditi?
+2. Napraviti uži izbor univerziteta koji nude željeni smer.
 
-1. Odabrati oblast i studijski program.
-2. Napraviti uži izbor univerziteta.
-3. Proveriti uslove za međunarodne kandidate.
-4. Utvrditi da li je potreban UNEDasiss i koji servisi.
-5. Proveriti da li su potrebni PCE ispiti.
-6. Pripremiti dokumentaciju i prevode.
-7. Pratiti rokove univerziteta.
+3. Proveriti uslove za prijem međunarodnih kandidata.
 
-**Najvažnije:** ne postoji jedan univerzalni „put do španskog fakulteta". Proces treba planirati prema konkretnoj osobi, obrazovnom sistemu i programu koji želi da upiše.
+4. Utvrditi da li je potrebna UNEDasiss akreditacija i koje usluge treba odabrati.
+
+5. Proveriti da li su potrebni PCE ispiti i koji predmeti se polažu.
+
+6. Pripremiti potrebnu dokumentaciju i obezbediti odgovarajuće prevode.
+
+7. Pratiti prijavne rokove i posebne procedure svakog univerziteta.
 
 ---
 
-**Planirate studije u Španiji?** Elite Education može vam pomoći da od prvog izbora programa napravite jasan plan koraka.
+Kroz uslugu **savetovanja i podrške pri upisu na studije u Španiji**, Elite Education pomaže kandidatima da sagledaju dostupne mogućnosti, odaberu odgovarajući akademski put i organizuju neophodne korake prijave.

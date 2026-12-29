@@ -242,5 +242,91 @@
     "toggle_sidebar": "Toggle navigation",
     "open_menu": "Open menu",
     "skip_to_main": "Skip to main content"
+  },
+  "ee": {
+    "logoAlt": "Elite Education — home",
+    "wordmark": "Elite Education",
+    "tagline": "Language, education, opportunity",
+    "skipToContent": "Skip to main content",
+    "readingTime_one": "{{count}} min read",
+    "readingTime_other": "{{count}} min read",
+    "nav": {
+      "ariaLabel": "Main navigation",
+      "home": "Home",
+      "about": "About us",
+      "services": "Services",
+      "guide": "Elite Guide",
+      "contact": "Contact",
+      "cta": "Book a consultation",
+      "login": "Log in",
+        "dashboard": "Dashboard",
+      "submenuToggle": "Show submenu: {{label}}",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "mobileMenuLabel": "Menu",
+      "servicesItems": {
+        "studije": "Study in Spain",
+        "spanski": "Spanish language",
+        "kampovi": "Language camps & educational programmes",
+        "konsultacije": "Spain consultations"
+      },
+      "guideItems": {
+        "blog": "Blog",
+        "firstHand": "Spain, first-hand",
+        "faq": "Frequently asked questions"
+      }
+    },
+    "lang": {
+      "label": "Language",
+      "switcherAria": "Choose a language",
+      "sr": {
+        "short": "SR",
+        "name": "Srpski",
+        "aria": "Switch to Serbian"
+      },
+      "en": {
+        "short": "EN",
+        "name": "English",
+        "aria": "Switch to English"
+      },
+      "es": {
+        "short": "ES",
+        "name": "Español",
+        "aria": "Switch to Spanish"
+      }
+    },
+    "footer": {
+      "ariaLabel": "Site footer",
+      "tagline": "Language, education, opportunity",
+      "blurb": "Language education and one-to-one guidance for pupils, students and families who want to turn their academic goals in Spain into concrete steps.",
+      "columns": {
+        "services": "Services",
+        "guide": "Elite Guide",
+        "company": "Elite Education",
+        "contact": "Contact"
+      },
+      "contact": {
+        "emailLabel": "Email",
+        "email": "PLACEHOLDER_EMAIL",
+        "phoneLabel": "Phone",
+        "phone": "PLACEHOLDER_PHONE",
+        "locationLabel": "Location",
+        "location": "PLACEHOLDER_LOCATION",
+        "hoursLabel": "Opening hours",
+        "hours": "PLACEHOLDER_HOURS"
+      },
+      "social": {
+        "label": "Social media",
+        "instagram": "Elite Education on Instagram",
+        "facebook": "Elite Education on Facebook",
+        "linkedin": "Elite Education on LinkedIn"
+      },
+      "cta": "Book a consultation",
+      "legal": "© {{year}} Elite Education. All rights reserved.",
+      "privacy": "Privacy policy",
+      "cookies": "Cookie policy",
+      "terms": "Terms of use",
+      "backToTop": "Back to top"
+    }
   }
 }

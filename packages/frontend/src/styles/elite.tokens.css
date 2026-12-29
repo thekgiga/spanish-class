@@ -1,0 +1,212 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   elite.tokens.css — Elite Education public-site design tokens
+   Scoped entirely to .ee-theme (applied to the root div of PublicLayout.tsx).
+   The authenticated app never renders inside .ee-theme, so tokens cannot leak.
+
+   RULE: raw color values are legal ONLY in this file. Components use the
+   Tailwind `ee-*` namespace (tailwind.config.js) or var(--ee-*) here.
+   Plan: docs/redesign/elite-education-redesign-plan.md
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.ee-theme {
+  /* ── Brand palette (RGB triplets → Tailwind `rgb(var(--x) / <alpha>)`) ── */
+  --ee-bordo:          137 21 38;   /* #891526 Glavna bordo        */
+  --ee-bordo-deep:     101 13 28;   /* #650D1C Tamnija bordo       */
+  --ee-terracotta:     214 91 69;   /* #D65B45 Terakota — large text only on light (3.5:1) */
+  --ee-champagne:      213 177 109; /* #D5B16D Šampanj zlatna — NEVER text on light */
+  --ee-cream:          248 245 240; /* #F8F5F0 Krem pozadina      */
+  --ee-white:          255 255 255; /* #FFFFFF                    */
+  --ee-ink:            41 38 41;    /* #292629 Tamna boja teksta  */
+
+  /* ── Derived ── */
+  --ee-champagne-hover: 200 163 94; /* champagne ~6% darker (button hover) */
+  --ee-ink-muted:       99 96 97;   /* ink @72% over cream — 5.8:1 on cream */
+  --ee-line:            230 222 210;/* warm hairline / card border  */
+  --ee-bordo-tint:      243 232 230;/* bordo @6% over cream — hover rows */
+
+  /* ── Typography ── */
+  --ee-font-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --ee-font-sans:  'Source Sans 3 Variable', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* ── Radii ── */
+  --ee-radius-sm:   8px;
+  --ee-radius-md:   10px;
+  --ee-radius-lg:   14px;
+  --ee-radius-pill: 999px;
+
+  /* ── Elevation ── */
+  --ee-shadow-card: 0 1px 2px rgb(41 38 41 / 0.04), 0 12px 32px -12px rgb(101 13 28 / 0.12);
+  --ee-shadow-card-hover: 0 2px 4px rgb(41 38 41 / 0.05), 0 20px 40px -14px rgb(101 13 28 / 0.18);
+  --ee-shadow-pop:  0 18px 40px -12px rgb(41 38 41 / 0.25);
+  --ee-shadow-cta:  0 6px 18px -6px rgb(41 38 41 / 0.35);
+
+  /* ── Hero overlay (bordo → terracotta haze → transparent) ── */
+  /* Tuned against the mock (P4): opaque deep bordo over the photo's left edge
+     (HeroSplit image fills the band, object-right), fading through a terracotta haze to clear ~72%. */
+  --ee-hero-overlay: linear-gradient(
+    90deg,
+    rgb(88 10 24 / 1) 0%,
+    rgb(101 13 28 / 0.98) 24%,
+    rgb(110 18 32 / 0.85) 32%,
+    rgb(122 24 36 / 0.68) 40%,
+    rgb(150 44 46 / 0.38) 50%,
+    rgb(214 91 69 / 0.1) 62%,
+    rgb(214 91 69 / 0) 72%
+  );
+  /* Split layout (HeroSplit imageLayout="split"): photo starts at 40%. Solid bordo
+     over the copy column, melting into the photo's left edge, clear from ~60%. */
+  --ee-hero-overlay-split: linear-gradient(
+    90deg,
+    rgb(88 10 24 / 1) 0%,
+    rgb(101 13 28 / 1) 40%,
+    rgb(106 15 30 / 0.92) 43%,
+    rgb(118 22 35 / 0.66) 48%,
+    rgb(150 44 46 / 0.32) 54%,
+    rgb(214 91 69 / 0.08) 61%,
+    rgb(214 91 69 / 0) 67%
+  );
+  /* Mobile: photo stays visible, melting into the bordo copy panel below (P4 tuned). */
+  --ee-hero-overlay-mobile: linear-gradient(
+    180deg,
+    rgb(101 13 28 / 0) 0%,
+    rgb(101 13 28 / 0.2) 50%,
+    rgb(101 13 28 / 1) 100%
+  );
+  --ee-header-bg: linear-gradient(180deg, rgb(101 13 28) 0%, rgb(118 16 32) 100%);
+
+  /* ── Motion ── */
+  --ee-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ee-duration-fast: 160ms;
+  --ee-duration-base: 200ms;
+
+  /* ── Layout ── */
+  --ee-container: 1360px;
+  --ee-header-h: 88px;
+
+  /* Base canvas + text for everything inside the public site */
+  background-color: rgb(var(--ee-cream));
+  color: rgb(var(--ee-ink));
+  font-family: var(--ee-font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus ring: bordo on light, champagne on dark tones */
+.ee-theme :focus-visible {
+  outline: 2px solid rgb(var(--ee-bordo));
+  outline-offset: 2px;
+}
+.ee-theme [data-tone='bordo'] :focus-visible,
+.ee-theme [data-tone='bordo-deep'] :focus-visible,
+.ee-theme .ee-on-dark :focus-visible {
+  outline-color: rgb(var(--ee-champagne));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ee-theme *,
+  .ee-theme *::before,
+  .ee-theme *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Additions (P2 primitives, 2026-12-29) ─────────────────────────────────── */
+.ee-theme {
+  /* Layout */
+  --ee-container-narrow: 960px;
+  --ee-container-wide:   1440px;
+  --ee-edge:             88px;   /* container side padding ≥1280 (1536 − 2×88 = 1360) */
+  /* Ornament + controls (mock measurements @1536) */
+  --ee-rule:             70px;   /* eyebrow side hairline length */
+  --ee-nudge:            3px;    /* arrow hover nudge */
+  --ee-control-md:       48px;   /* Button size md (header CTA, banner pill) */
+  --ee-control-lg:       54px;   /* Button size lg (hero CTAs) */
+  --ee-border-strong:    1.5px;  /* outline buttons */
+}
+
+/* Italic emphasis inside headings — <em> from i18n strings via <TransEm>.
+   Heading/DisplayTitle pick the class; champagne is only applied on dark tones
+   (components coerce gold → bordo on light, see primitives/Heading.tsx). */
+.ee-theme .ee-em-gold em,
+.ee-theme .ee-em-bordo em,
+.ee-theme .ee-em-inherit em {
+  font-style: italic;
+}
+.ee-theme .ee-em-gold em   { color: rgb(var(--ee-champagne)); }
+.ee-theme .ee-em-bordo em  { color: rgb(var(--ee-bordo)); }
+.ee-theme .ee-em-inherit em { color: inherit; }
+
+/* ── Additions (P4 homepage sections, 2026-12-29) ──────────────────────────── */
+.ee-theme {
+  /* HeroSplit (mock @1536: hero band 406px under the 88px header, copy inset 52px) */
+  --ee-hero-h:          406px;
+  --ee-hero-h-compact:  320px;
+  --ee-hero-inset:      52px;
+  --ee-hero-copy:       600px;   /* lead max line length */
+  /* FeatureBanner illustration column (mock: divider at x≈509 → 421px from container edge) */
+  --ee-banner-art:      421px;
+  /* Subtle centre glow on bordo bands (mock banner is lighter in the middle) */
+  --ee-band-glow: radial-gradient(ellipse 60% 120% at 50% 40%, rgb(137 21 38 / 0.35) 0%, rgb(137 21 38 / 0) 70%);
+}
+
+/* Hero overlay layers (tokens above). Applied by sections/HeroSplit.tsx. */
+.ee-theme .ee-hero-overlay        { background-image: var(--ee-hero-overlay); }
+.ee-theme .ee-hero-overlay-split  { background-image: var(--ee-hero-overlay-split); }
+.ee-theme .ee-hero-overlay-mobile { background-image: var(--ee-hero-overlay-mobile); }
+.ee-theme .ee-band-glow           { background-image: var(--ee-band-glow); }
+
+/* FAQ accordion height animation (Radix exposes --radix-accordion-content-height).
+   Reduced motion: the global rule above makes it instant. */
+@keyframes ee-accordion-down { from { height: 0; } to { height: var(--radix-accordion-content-height); } }
+@keyframes ee-accordion-up   { from { height: var(--radix-accordion-content-height); } to { height: 0; } }
+.ee-theme .ee-accordion-content { overflow: hidden; }
+.ee-theme .ee-accordion-content[data-state='open']   { animation: ee-accordion-down var(--ee-duration-base) var(--ee-ease); }
+.ee-theme .ee-accordion-content[data-state='closed'] { animation: ee-accordion-up var(--ee-duration-fast) var(--ee-ease); }
+
+/* ── Additions (P3 navigation + footer, 2026-12-29) ─────────────────────────── */
+.ee-theme {
+  --ee-header-h-compact: 72px;   /* header after scrolling past ~80px */
+  --ee-header-end:       66px;   /* header right inset ≥1280 (mock CTA ends at x1470) */
+  --ee-monogram-h:       62px;   /* header monogram (mock y14→76) */
+  --ee-monogram-h-compact: 50px;
+  --ee-monogram-h-sm:    40px;   /* mobile header */
+  --ee-monogram-h-lg:    88px;   /* footer */
+  --ee-dropdown-label:   150px;  /* label max width → "Jezički kampovi / i obrazovni programi" */
+  --ee-dropdown-gap:     6px;    /* trigger bottom → panel top (panel overlaps the bar, as in the mock) */
+  --ee-drawer-w:         420px;
+  --ee-header-hairline:  rgb(213 177 109 / 0.38);
+  /* Header paint sampled from the mock: near-flat bordo-deep, darker at the edges. */
+  --ee-header-surface: linear-gradient(90deg, rgb(94 11 23) 0%, rgb(104 16 29) 38%, rgb(102 14 27) 100%);
+}
+
+/* Anchor targets clear the sticky header (PublicLayout scrolls to location.hash). */
+.ee-theme [id] { scroll-margin-top: calc(var(--ee-header-h) + 16px); }
+
+/* Header bar paint (gradient token) + champagne hairline. */
+.ee-theme .ee-header-bar {
+  background-image: var(--ee-header-surface);
+  box-shadow: 0 1px 0 var(--ee-header-hairline);
+}
+.ee-theme .ee-header-bar[data-compact] {
+  box-shadow: 0 1px 0 var(--ee-header-hairline), var(--ee-shadow-pop);
+}
+
+/* Dropdown panel: fade + 4px rise, 160ms. Uses the independent `translate`
+   property so it composes with the panel's centering transform.
+   Reduced motion: the global rule above makes it instant. */
+@keyframes ee-dropdown-in { from { opacity: 0; translate: 0 4px; } to { opacity: 1; translate: 0 0; } }
+.ee-theme .ee-dropdown[data-state='open'] { animation: ee-dropdown-in var(--ee-duration-fast) var(--ee-ease) both; }
+
+/* Mobile drawer: slide in from the right (static under reduced motion). */
+@keyframes ee-drawer-in { from { opacity: 0; translate: 16px 0; } to { opacity: 1; translate: 0 0; } }
+.ee-theme .ee-drawer { animation: ee-drawer-in var(--ee-duration-base) var(--ee-ease) both; }
+
+/* Elite Guide article (ArticleLayout / MarkdownProse). */
+.ee-theme {
+  --ee-prose:      68ch;                                       /* reading column */
+  --ee-aside-w:    288px;                                      /* sticky service aside (≥1024) */
+  --ee-sticky-top: calc(var(--ee-header-h-compact) + 24px);    /* below the compact header */
+}

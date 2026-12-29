@@ -242,5 +242,92 @@
     "toggle_sidebar": "Preklopi navigaciju",
     "open_menu": "Otvori meni",
     "skip_to_main": "Preskoči na glavni sadržaj"
+  },
+  "ee": {
+    "logoAlt": "Elite Education — početna stranica",
+    "wordmark": "Elite Education",
+    "tagline": "Jezik, obrazovanje, mogućnosti",
+    "skipToContent": "Preskočite na glavni sadržaj",
+    "readingTime_one": "{{count}} min čitanja",
+    "readingTime_few": "{{count}} min čitanja",
+    "readingTime_other": "{{count}} min čitanja",
+    "nav": {
+      "ariaLabel": "Glavna navigacija",
+      "home": "Početna",
+      "about": "O nama",
+      "services": "Usluge",
+      "guide": "Elite Guide",
+      "contact": "Kontakt",
+      "cta": "Zakažite konsultaciju",
+      "login": "Prijava",
+        "dashboard": "Kontrolna tabla",
+      "submenuToggle": "Prikažite podmeni: {{label}}",
+      "openMenu": "Otvorite meni",
+      "closeMenu": "Zatvorite meni",
+      "mobileMenuLabel": "Meni",
+      "servicesItems": {
+        "studije": "Studije u Španiji",
+        "spanski": "Španski jezik",
+        "kampovi": "Jezički kampovi i\u00a0obrazovni programi",
+        "konsultacije": "Konsultacije za Španiju"
+      },
+      "guideItems": {
+        "blog": "Blog",
+        "firstHand": "Španija iz prve ruke",
+        "faq": "Često postavljana pitanja"
+      }
+    },
+    "lang": {
+      "label": "Jezik",
+      "switcherAria": "Izaberite jezik",
+      "sr": {
+        "short": "SR",
+        "name": "Srpski",
+        "aria": "Prebacite na srpski"
+      },
+      "en": {
+        "short": "EN",
+        "name": "English",
+        "aria": "Prebacite na engleski"
+      },
+      "es": {
+        "short": "ES",
+        "name": "Español",
+        "aria": "Prebacite na španski"
+      }
+    },
+    "footer": {
+      "ariaLabel": "Podnožje stranice",
+      "tagline": "Jezik, obrazovanje, mogućnosti",
+      "blurb": "Jezičko obrazovanje i individualno savetovanje za učenike, studente i porodice koji svoje akademske ciljeve u Španiji žele da pretvore u konkretne korake.",
+      "columns": {
+        "services": "Usluge",
+        "guide": "Elite Guide",
+        "company": "Elite Education",
+        "contact": "Kontakt"
+      },
+      "contact": {
+        "emailLabel": "Imejl",
+        "email": "PLACEHOLDER_EMAIL",
+        "phoneLabel": "Telefon",
+        "phone": "PLACEHOLDER_PHONE",
+        "locationLabel": "Lokacija",
+        "location": "PLACEHOLDER_LOCATION",
+        "hoursLabel": "Radno vreme",
+        "hours": "PLACEHOLDER_HOURS"
+      },
+      "social": {
+        "label": "Društvene mreže",
+        "instagram": "Elite Education na Instagramu",
+        "facebook": "Elite Education na Fejsbuku",
+        "linkedin": "Elite Education na LinkedInu"
+      },
+      "cta": "Zakažite konsultaciju",
+      "legal": "© {{year}} Elite Education. Sva prava zadržana.",
+      "privacy": "Politika privatnosti",
+      "cookies": "Politika kolačića",
+      "terms": "Uslovi korišćenja",
+      "backToTop": "Nazad na vrh"
+    }
   }
 }

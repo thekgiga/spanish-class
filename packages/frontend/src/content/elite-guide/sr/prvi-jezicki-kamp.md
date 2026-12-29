@@ -1,49 +1,55 @@
-# Šta treba da znate pre prvog odlaska na jezički kamp?
+Prvi odlazak na jezički kamp u inostranstvu veliki je događaj — kako za dete, tako i za roditelje. Za dete je to prilika da upozna novu sredinu, stekne prijatelje iz različitih zemalja i koristi strani jezik van učionice. Za roditelje, to je odluka koja podrazumeva poverenje u organizaciju programa i brigu o bezbednosti deteta.
 
-Prvi odlazak na kamp u inostranstvu za dete je veliki događaj — i za dete i za roditelje.
-
-Važno je zato da ne birate kamp samo prema gradu ili fotografijama.
+Zato izbor kampa ne bi trebalo zasnivati samo na gradu, fotografijama ili atraktivnosti aktivnosti. Važno je razumeti kako je program organizovan i šta sve obuhvata.
 
 ## Šta prvo proveriti?
 
-### Uzrast
+### 1. Uzrast i struktura programa
 
-Program treba da odgovara detetu, ne samo da ima slobodno mesto.
+Proverite za koji uzrast je kamp namenjen i da li su učesnici raspoređeni u grupe prema godinama i nivou znanja jezika. Program treba da odgovara uzrastu, interesovanjima i iskustvu deteta.
 
-### Program nastave
+### 2. Program nastave
 
-Koliko časova jezika ima? Kako izgledaju aktivnosti? Koliko je program strukturiran?
+Informišite se o broju časova nedeljno, veličini grupa, načinu izvođenja nastave i proceni početnog nivoa znanja. Važno je da nastava bude prilagođena uzrastu i da dete ima dovoljno prilika da koristi jezik kroz komunikaciju.
 
-### Smeštaj
+### 3. Smeštaj
 
-Host family i rezidencija pružaju različita iskustva.
+Najčešće opcije su boravak u porodici domaćinu (host family) ili studentskoj rezidenciji. Ove mogućnosti pružaju različita iskustva: boravak u porodici omogućava bliži kontakt sa svakodnevnim životom u Španiji, dok rezidencija pruža više prilika za druženje sa drugim polaznicima.
 
-### Nadzor
+### 4. Nadzor i bezbednost
 
-Kako je organizovana briga o maloletnim učesnicima?
+Posebno je važno proveriti kako je organizovan nadzor maloletnih učesnika, ko su odgovorne osobe, kakva pravila važe tokom slobodnog vremena i kome dete može da se obrati u slučaju problema.
 
-### Međunarodna struktura grupe
+### 5. Međunarodna struktura grupe
 
-Dobar kamp može biti mnogo više od učionice — to je prilika da dete koristi jezik u stvarnim situacijama.
+Jedna od velikih prednosti jezičkih kampova jeste upoznavanje vršnjaka iz različitih zemalja. Međunarodno okruženje pruža priliku da dete svakodnevno koristi španski jezik i razvija komunikacione veštine i van nastave.
 
-### Transfer i putovanje
+### 6. Putovanje i transfer
 
-Ko preuzima dete na aerodromu? Ko je kontakt osoba? Šta se dešava ako let kasni?
+Pre polaska proverite kako je organizovan dolazak do smeštaja, ko dočekuje dete na aerodromu i ko je kontakt osoba tokom putovanja. Važno je znati i kakva je procedura u slučaju kašnjenja ili promene leta.
+
+### 7. Dokumentacija i osiguranje
+
+Proverite koja dokumenta su potrebna za putovanje maloletnika, da li je potrebna saglasnost roditelja i šta obuhvata zdravstveno osiguranje. Pre polaska pripremite i kontakte organizatora, smeštaja i odgovornih osoba.
 
 ## Šta dete treba da zna pre puta?
 
-Ne mora unapred da zna savršen španski.
+Dete ne mora unapred da govori savršeno španski niti da bude potpuno samostalno u svim situacijama. Mnogo je važnije da zna kako da komunicira svoje potrebe i potraži pomoć kada mu je potrebna.
 
-Mnogo je važnije da zna:
+Pre puta razgovarajte o tome kako da:
 
-- kako da kaže da nešto ne razume,
-- kako da traži pomoć,
-- kome da se obrati,
-- šta da radi ako se izgubi,
-- kako da sačuva dokumenta i telefon.
+- kaže da nešto ne razume;
+- zatraži pomoć i objasni šta mu je potrebno;
+- prepozna odgovornu osobu kojoj može da se obrati;
+- postupi ako se odvoji od grupe ili izgubi;
+- čuva pasoš, novac, telefon i druge lične stvari.
+
+Takođe je korisno da dete unapred zna kako će izgledati njegov dan, kada može da kontaktira roditelje i kome može da se obrati ako se ne oseća dobro ili mu nešto ne odgovara.
 
 ---
 
-Prvi odlazak ne treba da bude test samostalnosti.
+## Priprema koja donosi sigurnost
 
-Treba da bude **iskustvo koje je dovoljno izazovno da dete raste, ali dovoljno dobro organizovano da se oseća sigurno.**
+Prvi odlazak na jezički kamp ne treba da bude test samostalnosti, već prilika da dete postepeno razvija samopouzdanje, odgovornost i sposobnost snalaženja u novom okruženju.
+
+Najbolji kamp je onaj koji pruža dovoljno prostora za nova iskustva i osamostaljivanje, uz dobru organizaciju, odgovarajući nadzor i podršku tokom celog boravka.

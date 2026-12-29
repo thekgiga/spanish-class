@@ -13,7 +13,7 @@ const singleFile = argValue('--file');
 const base = argValue('--base') || process.env.UIUX_BASE_REF;
 
 function git(args, fallback = '') {
-  try { return execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim(); }
+  try { return execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim(); }
   catch { return fallback; }
 }
 
@@ -48,6 +48,8 @@ const warnings = [];
 const tokenFiles = [
   'packages/frontend/src/styles/tokens.css',
   'packages/frontend/src/styles/ui-system.tokens.css',
+  // Elite Education public site: raw values legal ONLY here (root CLAUDE.md § Elite Education rules)
+  'packages/frontend/src/styles/elite.tokens.css',
   'docs/ui-system/design-tokens.json',
   'packages/frontend/tailwind.config.js',
   'packages/frontend/tailwind.config.ts'
@@ -56,7 +58,8 @@ const tokenFiles = [
 const paletteClass = /\b(?:bg|text|border|ring|from|via|to)-(?:slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d{2,3}\b/;
 const arbitraryUtility = /\b[a-z][a-z0-9-]*-\[[^\]]+\]/i;
 const rawColor = /#[0-9a-fA-F]{3,8}\b|\b(?:rgb|rgba|hsl|hsla)\s*\(/;
-const legacyVisualToken = /\b(?:edu-(?:blue|emerald|orange|slate|amber|red)|spanish-(?:red|gold)|terracotta|clay)-(?:50|100|200|300|400|500|600|700|800|900|950)\b/;
+// `ee-*` (Elite Education semantic namespace, e.g. text-ee-terracotta) is never legacy.
+const legacyVisualToken = /(?<!ee-)\b(?:edu-(?:blue|emerald|orange|slate|amber|red)|spanish-(?:red|gold)|terracotta|clay)-(?:50|100|200|300|400|500|600|700|800|900|950)\b/;
 const nativeDialog = /\b(?:window\.)?(?:alert|confirm|prompt)\s*\(/;
 const rawStatus = /\b(?:PENDING_CONFIRMATION|FULLY_BOOKED|CANCELLED_BY_STUDENT|CANCELLED_BY_PROFESSOR)\b/;
 const leakedKey = /\b(?:spanish_levels|class_types|booking_status|notifications)\.[A-Za-z0-9_.-]+\b/;

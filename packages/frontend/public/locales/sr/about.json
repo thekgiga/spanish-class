@@ -113,5 +113,74 @@
     "info_location_label": "Lokacija",
     "info_location_value": "Beograd, Srbija",
     "info_instagram_label": "Instagram"
+  },
+  "ee": {
+    "contact": {
+      "seo": {
+        "title": "Kontakt — Zakažite konsultaciju | Elite Education",
+        "description": "Zakažite konsultaciju sa Elite Education. Recite nam nešto o svojim planovima za studije, učenje španskog ili jezičke kampove u Španiji, a mi ćemo Vam se javiti."
+      },
+      "hero": {
+        "eyebrow": "Kontakt",
+        "title": "Zakažite konsultaciju",
+        "lead": "Recite nam nešto o svojim ciljevima i planovima — javićemo Vam se sa predlogom sledećih koraka."
+      },
+      "sectionLabel": "Zahtev za konsultaciju i kontakt informacije",
+      "form": {
+        "ariaLabel": "Zahtev za konsultaciju",
+        "progressLabel": "Napredak",
+        "stepCounter": "Korak {{current}} od {{total}}",
+        "steps": {
+          "goals": "Ciljevi",
+          "service": "Usluga",
+          "contact": "Kontakt"
+        },
+        "paceLabel": "Tempo",
+        "requiredNote": "Polja označena zvezdicom (*) su obavezna.",
+        "messageHint": "Najviše {{max}} karaktera.",
+        "error": {
+          "title": "Upit nije poslat",
+          "body": "Došlo je do greške pri slanju. Proverite internet vezu i pokušajte ponovo."
+        }
+      },
+      "aside": {
+        "reassuranceTitle": "Šta možete da očekujete",
+        "reassurance": [
+          "Pažljivo čitamo svaki upit i odgovaramo lično.",
+          "Zajedno definišemo Vaš cilj i sledeće korake.",
+          "Vaše podatke koristimo isključivo da bismo Vam odgovorili."
+        ]
+      },
+      "faqBanner": {
+        "eyebrow": "Imate pitanje?",
+        "title": "Odgovore na najčešća pitanja pronaći ćete na jednom mestu.",
+        "button": "Često postavljana pitanja"
+      }
+    },
+    "seo": {
+      "title": "O nama — Elite Education",
+      "description": "Elite Education je nastao iz ličnog obrazovnog puta i želje da drugima pruži jasne informacije, dostupne mogućnosti i podršku u donošenju važnih odluka."
+    },
+    "hero": {
+      "eyebrow": "O nama",
+      "title": "Iz ličnog iskustva, za nove mogućnosti.",
+      "paragraphs": [
+        "Elite Education nastao je iz mog ličnog obrazovnog puta i želje da drugima pružim ono što je meni često nedostajalo — jasne informacije, dostupne mogućnosti i podršku u donošenju važnih odluka.",
+        "Moje akademsko obrazovanje, iskustvo u podučavanju španskog jezika, učešće u međunarodnim programima i boravak u različitim kulturnim okruženjima oblikovali su moj pogled na obrazovanje i pristup koji danas gradim kroz Elite Education. Sve to pokazalo mi je koliko je važno imati prave informacije, razumeti dostupne mogućnosti i podršku koja pomaže da se ideje pretvore u konkretne korake."
+      ],
+      "imageAlt": "Ulica u Madridu u toplom popodnevnom svetlu"
+    },
+    "founder": {
+      "eyebrow": "O osnivačici",
+      "paragraphs": [
+        "Moje interesovanje za španski rodilo se još u mlađim danima i vremenom preraslo u želju da upoznam svet koji sam dotad otkrivala kroz jezik. Studije španskog jezika i hispanskih književnosti, a potom i boravak u Madridu kroz kulturne razmene, bili su početak jednog puta koji me je odveo mnogo dalje od prvobitnog interesovanja.",
+        "Iako je španski jezik ostao važan deo mog profesionalnog i ličnog identiteta, iskustva koja su usledila otvorila su mi nove perspektive i interesovanja. Rad sa mladima, uloga omladinskog delegata Srbije pri Ujedinjenim nacijama i akademsko usavršavanje u Sjedinjenim Američkim Državama dodatno su oblikovali moje interesovanje za međunarodne odnose, koje sam kasnije zaokružila master studijama iz ove oblasti.",
+        "Danas, Elite Education predstavlja prirodan nastavak svega što sam tokom godina učila, istraživala i doživela — spoj jezika, obrazovanja i međunarodnih iskustava, sa idejom da znanje i iskustvo mogu biti početak nekih sasvim novih puteva."
+      ],
+      "portraitAlt": "Osnivačica Elite Education"
+    },
+    "collaboration": {
+      "eyebrow": "Kako izgleda saradnja"
+    }
   }
 }

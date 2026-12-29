@@ -280,6 +280,7 @@ function MyComponent() {
 - Use Prettier for formatting (if configured)
 
 ## Recent Changes
+- 2026-12-29: Elite Education public-site redesign — "Elite Education — Public Site Rules" replace the Vibrant España rules; `.ee-theme` + `elite.tokens.css`; reuse guards (`eslint.config.js` import rules, `check-elite-pages.mjs`, `check-elite-tokens.mjs`) and `compare-homepage-mock.mjs`.
 - 2026-06-24: 012-cloud-deployment-docker — containerized stack (Docker Compose), Hetzner CX33 target, Cloudflare front, Backblaze B2 backups, CI/CD via GitHub Actions. cPanel deployment deprecated.
 - 2026-03-02: Added i18n requirements - all new text must include en/sr/es translations
 - 011-premium-education-ui-redesign: Added TypeScript 5.4+ (ES2020), React 18
@@ -288,65 +289,36 @@ function MyComponent() {
 
 <!-- MANUAL ADDITIONS START -->
 
-## Vibrant España 2026 — Marketing Redesign Rules
+## Elite Education — Public Site Rules
 
-Non-negotiables every agent MUST follow. Added 2026-10-22 after Phase 0 guardrail cleanup.
+Non-negotiables for every agent touching public pages. Added 2026-12-29; replaces the retired Vibrant España 2026 rules. Master plan: [docs/redesign/elite-education-redesign-plan.md](docs/redesign/elite-education-redesign-plan.md) (§13 = reuse governance).
 
-### 1. Scope isolation
-All new visual work lives under the `.mkt-theme` class (applied to the root div of `PublicLayout.tsx`).
-- **NEVER** edit `--ui-*` values in `ui-system.tokens.css` or `ui-system.tailwind.extend.cjs`
-- The authenticated app (Editorial Teaching Studio) must remain pixel-identical
-- The `.mkt-theme` scope makes leakage structurally impossible
+1. **Scope.** All public-site visuals live under `.ee-theme` (root div of `PublicLayout.tsx`). **NEVER** edit `--ui-*` values, `ui-system.tokens.css` or `ui-system.tailwind.extend.cjs`; the authenticated app stays pixel-identical. Radix overlays render inline (portals escape `.ee-theme`); any portal container must carry `.ee-theme` explicitly.
+2. **Tokens.** Raw hex/rgb/hsl values are legal **only** in `packages/frontend/src/styles/elite.tokens.css`. Everywhere else use `ee-*` Tailwind classes (`bg-ee-bordo`, `text-ee-ink`, `font-ee-serif`, `rounded-ee-lg`, `shadow-ee-card`…) or `rgb(var(--ee-*))`. No arbitrary values (`[17px]`, `[#…]`): add a token.
+3. **Palette.**
 
-### 2. Tokens
-- Use `--mkt-*` CSS tokens and `mkt-*` Tailwind classes from `src/styles/marketing.tokens.css`
-- Raw hex/HSL values are legal **only** inside that token file
-- Status / booking / alert tokens are **never** overridden
+   | Token | Hex | Role |
+   |---|---|---|
+   | `ee-bordo` | #891526 | Primary brand: hero gradient, bands, headings/links on cream, numerals, icons |
+   | `ee-bordo-deep` | #650D1C | Header bar, gradient dark stop, text on gold buttons, bordo hover |
+   | `ee-terracotta` | #D65B45 | Hero haze, hover/active accents, small decorative highlights |
+   | `ee-champagne` | #D5B16D | Primary CTA fill, italic accent on dark, hairlines, active nav underline |
+   | `ee-cream` | #F8F5F0 | Page canvas, dropdown panels, text on dark |
+   | `ee-white` | #FFFFFF | Card surfaces |
+   | `ee-ink` | #292629 | Body and heading text on light |
 
-### 3. Palette
-| Name | Hex | Use |
-|---|---|---|
-| fiesta | #E63946 | Primary brand, CTA backgrounds |
-| sol | #FFB703 | Accent, progress, highlights |
-| mediterráneo | #219EBC | Focus ring, info accents |
-| azahar | #FDF8F0 | Light canvas, text-on-dark |
-| noche | #14213D | Dark backgrounds, text-on-light |
-| naranja | (bridge) | fiesta→sol gradients |
-| violeta | (bridge) | noche→fiesta aurora depth |
-
-### 4. Readability
-- Body text **never** directly on mesh/aurora — always on scrim or `GlassCard`
-- Display text on gradient: ≥32px bold + text-shadow, contrast vs worst gradient stop
-- Sol **never** as text on light grounds
-- Fiesta as text only ≥24px bold on azahar
-- Focus ring = mediterráneo, 2px offset
-- 44px touch targets
-
-### 5. Motion
-- Every animation has a `useReducedMotion()` static fallback
-- No infinite looping attention effects (vestibular safety)
-- Page transitions: AnimatePresence 250ms fade/8px rise on public routes only
-
-### 6. Perf budget
-- ≤2 `blur()` layers per viewport
-- ≤2 `backdrop-filter` surfaces per viewport
-- Gradient drift animation off `<768px`
-- `@supports not (backdrop-filter)` → solid scrim fallback
-
-### 7. Portals
-- Marketing overlays are inline-only (Radix portals escape `.mkt-theme`)
-- MobileNav portal container must have `.mkt-theme` added explicitly
-
-### 8. i18n
-- Every new string in en + sr + es simultaneously (restated for distributed agents)
-
-### 9. Regression
-- 17 baseline E2E tests must stay green throughout
-- Verification: `npm run lint`, `tsc`, optional `scripts/uiux/*.mjs`
-- Playwright screenshots at 390/768/1280/1440px
-
-### 10. Tracking
-- Append `VIB-0xx` rows to `docs/redesign/implementation-matrix.csv` per completed work item
-- Master plan: `docs/redesign/vibrant-espana-2026-plan.md`
+4. **Contrast.** Champagne is **never** text on light grounds (1.9:1, decoration only). Terracotta as text on light only at ≥24px, or ≥18.7px bold (3.5:1). Body text never directly on the hero photo/gradient. Focus ring: 2px bordo on light, 2px champagne on dark, 2px offset, always visible. Touch targets ≥44px. Pairs are enforced by `check-token-contrast.mjs`.
+5. **Compose, don't style.** Public pages import **only** from the barrel `@/components/elite` (no `@/components/marketing/*`, `@/components/ui/*`, old `layout/Header|Footer|MobileNav`, or deep `@/components/elite/*/…` imports). Page `className`s are layout-only (grid/flex/gap/spacing/sizing). Need something new? **Extend the library first**: component or `cva` variant + Storybook story under `Elite/*`, then use it. No page-local UI; if two blocks share ~70% of their structure, it is one component with a variant.
+6. **Content from configs.** Repeated content (services, navigation, values, process steps, FAQ, CTA targets) comes from typed configs in `src/components/elite/config/`; dropdowns, menus, cards, pages and the footer all render from the same entry.
+7. **Motion.** Quiet: dropdowns 160ms fade + 4px rise, card lift 200ms, one hero fade-up. Every animation has a `prefers-reduced-motion` static fallback; nothing loops.
+8. **Performance.** LCP < 2.0s (4G), CLS < 0.05, public-route JS ≤ +25 kB gzip. Fonts self-hosted (Source Serif 4 + Source Sans 3 variable, latin-ext, `font-display: swap`). Images via `<picture>` AVIF/WebP with width/height.
+9. **i18n.** Every string in sr + en + es simultaneously (sr is the source copy from the PDF). Italic emphasis via `<Trans>` + `<em>`.
+10. **Verify and track.**
+    - `node scripts/uiux/check-ui-system.mjs` (contrast incl. elite pairs, changed-line guardrails, stories, `check-elite-tokens.mjs`, `check-elite-pages.mjs`) and `node scripts/uiux/frontend-verify.mjs`
+    - `cd packages/frontend && npm run lint && npx tsc --noEmit`
+    - Homepage vs mock: `node scripts/uiux/compare-homepage-mock.mjs [--state=dropdown-usluge|dropdown-guide]` (target ≤3% outside masks at 1536×1024)
+    - When a page is rebuilt on the library, append it to `scripts/uiux/elite-migrated-pages.json` (one list, read by ESLint and the page guard)
+    - Screenshots at 390/768/1280/1536; 17 baseline E2E tests stay green
+    - Append `EE-0xx` rows to `docs/redesign/implementation-matrix.csv`; current phase in `docs/redesign/current-phase.md`
 
 <!-- MANUAL ADDITIONS END -->

@@ -253,5 +253,159 @@
     "meeting_open": "Sastanak je otvoren",
     "meeting_window_hint": "Link za sastanak se otvara 5 minuta pre časa.",
     "join_lesson": "Priključite se času"
+  },
+  "ee": {
+    "seo": {
+      "title": "Elite Education — Studije, španski jezik i obrazovni programi u Španiji",
+      "description": "Elite Education povezuje obrazovanje, jezičko usavršavanje i međunarodne mogućnosti, uz individualno savetovanje i podršku pri ostvarivanju akademskih ciljeva u Španiji."
+    },
+    "hero": {
+      "titleLine1": "Znanje otvara vrata.",
+      "titleLine2": "Mi Vam pokazujemo put.",
+      "lead": "Elite Education povezuje obrazovanje, jezičko usavršavanje i međunarodne mogućnosti, pružajući individualno savetovanje i podršku pri ostvarivanju akademskih ciljeva u Španiji.",
+      "ctaPrimary": "Zakažite konsultaciju",
+      "ctaSecondary": "Istražite naše usluge",
+      "imageAlt": "Zgrada Metropolis u Madridu pri zalasku sunca"
+    },
+    "services": {
+      "eyebrow": "Naše usluge",
+      "title": "Od <em>prvog koraka</em> do novih mogućnosti — uz znanje, smernice i podršku.",
+      "cardLink": "Saznajte više",
+      "cardLinkAria": "Saznajte više: {{title}}",
+      "cards": {
+        "studije": {
+          "title": "Studije u Španiji",
+          "tagline": "Od prve ideje do upisa.",
+          "body": "Odabir studija koji odgovara Vašim interesovanjima, ciljevima i mogućnostima.",
+          "checklist": [
+            "Izbor fakulteta",
+            "Priprema dokumentacije",
+            "Prijava na fakultet"
+          ]
+        },
+        "spanski": {
+          "title": "Španski jezik",
+          "tagline": "Španski koji učite sa ciljem.",
+          "body": "Programi prilagođeni Vašem nivou, potrebama i planovima.",
+          "checklist": [
+            "Nivoi A1–C1",
+            "Individualni i grupni časovi",
+            "Priprema za DELE i SIELE"
+          ]
+        },
+        "kampovi": {
+          "title": "Jezički kampovi i obrazovni programi",
+          "tagline": "Znanje koje se živi.",
+          "body": "Učenje španskog jezika kroz svakodnevni život, kulturu i nova iskustva.",
+          "checklist": [
+            "Izbor programa i destinacije",
+            "Odabir smeštaja",
+            "Prijava i dokumentacija"
+          ]
+        }
+      }
+    },
+    "intro": {
+      "title": "Mogućnosti počinju dobrim izborom.",
+      "body": "Verujemo da obrazovanje otvara mogućnosti, a pravi izbor oblikuje budućnost. Elite Education pruža jezičko obrazovanje i individualno savetovanje, pomažući učenicima, studentima i porodicama da svoje akademske ciljeve pretvore u konkretne korake.",
+      "button": "O nama"
+    },
+    "banner": {
+      "eyebrow": "Španija iz prve ruke",
+      "title": "Planirate Španiju? Pitajte sve što Vas zanima.",
+      "body": "Razgovor o životu u Španiji iz ličnog iskustva — od svakodnevnog života, stanovanja i troškova, do studiranja, kulture, navika i svega što život u Španiji čini drugačijim.",
+      "button": "Saznajte više"
+    },
+    "why": {
+      "eyebrow": "Zašto Elite Education?",
+      "title": "Naš pristup čini razliku.",
+      "items": {
+        "individual": {
+          "title": "Individualni pristup",
+          "text": "Svaki obrazovni put je drugačiji. Zato naše preporuke prilagođavamo Vašim ciljevima, interesovanjima, mogućnostima i planovima."
+        },
+        "expertise": {
+          "title": "Znanje i iskustvo",
+          "text": "Spoj jezičkog obrazovanja, međunarodnog iskustva i poznavanja obrazovnih mogućnosti omogućava nam da pružimo pouzdane i praktične smernice."
+        },
+        "transparency": {
+          "title": "Jasno i transparentno",
+          "text": "Sve mogućnosti, koraci, uslovi i troškovi predstavljeni su jasno i otvoreno, kako biste odluke donosili informisano i sa sigurnošću."
+        },
+        "support": {
+          "title": "Podrška koja traje",
+          "text": "Od prvog razgovora do realizacije Vaših planova, pružamo podršku, odgovaramo na pitanja i pomažemo da svaki naredni korak bude jasniji."
+        }
+      }
+    },
+    "process": {
+      "title": "Vaš cilj. Naš plan.",
+      "button": "Kako izgleda saradnja",
+      "steps": {
+        "talk": {
+          "title": "Razgovaramo",
+          "text": "Razgovaramo o Vašim interesovanjima, planovima, mogućnostima i očekivanjima kako bismo razumeli šta tražite."
+        },
+        "guide": {
+          "title": "Usmeravamo",
+          "text": "Zajedno gledamo dostupne opcije i pronalazimo one koje Vam najviše odgovaraju."
+        },
+        "prepare": {
+          "title": "Pripremamo",
+          "text": "Pružamo podršku u pripremi dokumentacije, prijavama i planiranju svih važnih rokova."
+        },
+        "support": {
+          "title": "Podržavamo",
+          "text": "Ostajemo uz Vas tokom procesa, pružajući smernice i podršku pri realizaciji Vaših planova."
+        }
+      }
+    },
+    "faq": {
+      "title": "Često postavljana pitanja",
+      "readArticle": "Pročitajte ceo članak",
+      "items": {
+        "unedasiss": {
+          "q": "Šta je UNEDasiss i kome je potreban?",
+          "a": "UNEDasiss je sistem za vrednovanje akademskih kvalifikacija stranih kandidata koji žele da upišu fakultet u Španiji. U zavisnosti od obrazovnog sistema i zahteva fakulteta, može uključivati preračunavanje ocena i dodatne prijemne uslove."
+        },
+        "dele": {
+          "q": "DELE ili SIELE — koji ispit da izaberem?",
+          "a": "DELE je diploma Instituta Cervantes bez roka važenja, dok je SIELE digitalni ispit čiji rezultat važi pet godina. Izbor zavisi od Vaših potreba i ciljeva."
+        },
+        "costs": {
+          "q": "Koliko koštaju studije i studentski život u Španiji?",
+          "a": "Školarine i troškovi života razlikuju se u zavisnosti od grada i fakulteta. Mesečni troškovi mogu iznositi od oko 900 € u manjim gradovima do 1.700 € u Madridu, u zavisnosti od životnog stila i smeštaja."
+        },
+        "level": {
+          "q": "Kako da odredim nivo španskog?",
+          "a": "Procena nivoa španskog obuhvata razumevanje, govor, pisanje i poznavanje gramatike i vokabulara. Na osnovu rezultata, određujemo odgovarajući nivo i smer daljeg učenja."
+        },
+        "city": {
+          "q": "Madrid, Barselona, Valensija ili Malaga — koji grad je pravi za mene?",
+          "a": "Izbor grada zavisi od Vašeg budžeta, studija i životnih prioriteta. Svaki grad nudi drugačiji ritam, atmosferu i akademske mogućnosti."
+        }
+      }
+    },
+    "faqPage": {
+      "hero": {
+        "eyebrow": "Elite Guide",
+        "title": "Često postavljana pitanja"
+      },
+      "listTitle": "Odgovori na pitanja koja nam najčešće postavljate",
+      "banner": {
+        "eyebrow": "Niste pronašli odgovor?",
+        "title": "Pitajte nas direktno — rado ćemo pomoći.",
+        "body": "Zakažite konsultaciju i razgovaraćemo o Vašim planovima, pitanjima i sledećim koracima."
+      },
+      "seo": {
+        "title": "Često postavljana pitanja — Elite Education",
+        "description": "Odgovori na najčešća pitanja o upisu na fakultet u Španiji, UNEDasiss-u, ispitima DELE i SIELE, troškovima studiranja i izboru grada."
+      }
+    },
+    "aboutTeaser": {
+      "eyebrow": "O nama",
+      "quote": "Ne želimo da budemo samo mesto na koje dolazite po informacije. Želimo da budemo Vaša podrška kroz ceo proces — neko kome se možete obratiti za savet, odgovor ili pomoć kada niste sigurni koji je sledeći korak.",
+      "link": "O nama"
+    }
   }
 }

@@ -1,33 +1,31 @@
-# Šta je UNEDasiss i kome je potreban?
+UNEDasiss je sistem Univerziteta za obrazovanje na daljinu u Španiji koji međunarodnim kandidatima pruža različite usluge povezane sa pristupom univerzitetskim studijama. Njegova uloga je da olakša procenu prethodnog obrazovanja i omogući kandidatima da ispune određene uslove za prijavu na španske univerzitete.
 
-UNEDasiss je sistem Univerziteta za obrazovanje na daljinu u Španiji koji međunarodnim kandidatima pruža različite usluge vezane za pristup univerzitetskim studijama.
+Važno je odmah razjasniti jednu stvar: UNEDasiss nije univerzitet, niti podrazumeva jedinstvenu proceduru koja važi za sve strane kandidate. Koje će usluge biti potrebne zavisi od zemlje i obrazovnog sistema iz kojeg kandidat dolazi, kao i od kriterijuma univerziteta na koji želi da se prijavi.
 
-Važno je odmah razjasniti jednu stvar: **UNEDasiss nije isto što i univerzitet i ne znači automatski da je isti postupak potreban svakom stranom učeniku.** Potrebne usluge zavise od zemlje iz koje dolazite, vašeg obrazovnog sistema i kriterijuma konkretnog univerziteta.
+U zavisnosti od konkretnog slučaja, UNEDasiss pruža usluge kao što su:
 
-UNEDasiss može biti relevantan za stvari kao što su:
+- akreditacija pristupnog rezultata;
+- organizacija i vrednovanje PCE ispita;
+- određivanje modaliteta obrazovanja;
+- jezička akreditacija, kada je potrebna;
+- druge usluge koje pojedini univerziteti uzimaju u obzir prilikom prijema kandidata.
 
-- akreditacija pristupnog rezultata,
-- određene PCE ispite,
-- određivanje modaliteta obrazovanja,
-- jezička akreditacija tamo gde je potrebna,
-- druge usluge koje konkretan univerzitet prihvata.
+Zbog toga nije dovoljno postaviti pitanje: „Da li mi je potreban UNEDasiss?“
 
-Zato nije dovoljno pitati: **„Da li mi treba UNEDasiss?"**
+Mnogo važnije je utvrditi:
 
-Mnogo korisnije pitanje je:
+## „Koje uslove postavlja univerzitet koji želim da upišem?“
 
-## „Šta konkretno traži univerzitet i program koji želim da upišem?"
-
-UNEDasiss ima i zvaničan pretraživač sa informacijama po zemljama i univerzitetima. Ipak, sama UNEDasiss stranica upozorava da univerziteti mogu naknadno menjati kriterijume, pa poslednju reč uvek ima institucija na koju se prijavljujete.
-
-Za učenika koji završava srednju školu van Španije, najvažnije je da se proces počne planirati dovoljno rano. Dokumentacija, priznavanje obrazovanja, eventualni PCE ispiti i univerzitetski rokovi nisu stvari koje je dobro ostaviti za poslednjih nekoliko nedelja.
+UNEDasiss na svom zvaničnom sajtu nudi pretraživač sa informacijama o uslovima i kriterijumima za različite zemlje i univerzitete. Ovaj alat predstavlja dobru polaznu tačku za upoznavanje sa procedurom. Ipak, pošto univerziteti mogu menjati svoje kriterijume, konačne informacije uvek treba proveriti direktno kod institucije na koju se prijavljujete.
 
 ## Ukratko
 
-**UNEDasiss je alat koji pomaže međunarodnim kandidatima da ispune određene uslove za pristup španskim univerzitetima, ali način na koji se koristi zavisi od konkretnog slučaja.**
+UNEDasiss je važan deo procesa upisa za mnoge međunarodne kandidate, ali ne postoji univerzalna procedura koja odgovara svima. Izbor potrebnih usluga zavisi od obrazovnog sistema kandidata i uslova konkretnog univerziteta.
 
-Zato pre nego što počnete da prikupljate dokumentaciju, proverite **tačno šta traži vaš univerzitet**.
+Pre pokretanja postupka i prikupljanja dokumentacije, najvažnije je utvrditi koje su akreditacije, ispiti i dodatni uslovi potrebni upravo za željeni studijski program.
 
 ---
 
-*Pogledajte i: [Kako upisati fakultet u Španiji?](/elite-guide/upis-fakulteta) · [Šta je PCE i kako se pripremiti?](/elite-guide/pce-priprema)*
+## Pravi koraci počinju pravim informacijama
+
+Razumevanje procedure i pravilno odabiranje potrebnih usluga mogu značajno olakšati pripremu za studije u Španiji. U okviru savetovanja pri upisu, Elite Education pomaže kandidatima da se upoznaju sa zahtevima univerziteta, sagledaju potrebne korake i organizuju proces prijave u skladu sa svojim prethodnim obrazovanjem i akademskim ciljevima.

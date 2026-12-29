@@ -56,7 +56,7 @@ For every user-facing change:
 
 Never report completion while a blocking check or reviewer issue remains.
 
-**Marketing redesign agents:** also follow all rules in root `CLAUDE.md` § "Vibrant España 2026 — Marketing Redesign Rules".
+**Public-site agents:** also follow all rules in root `CLAUDE.md` § "Elite Education — Public Site Rules" (the Vibrant España 2026 rules are retired).
 
 ## Architecture rules
 

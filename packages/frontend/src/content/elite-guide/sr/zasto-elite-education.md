@@ -1,5 +1,3 @@
-# Zašto sam pokrenula Elite Education?
-
 Elite Education nije nastao preko noći.
 
 Ideja se godinama gradila kroz različita iskustva — od učenja španskog jezika i boravaka u Španiji do kulturnih razmena, međunarodnih programa i rada u međunarodnom okruženju.
@@ -26,11 +24,11 @@ Elite Education zato nije zamišljen samo kao agencija za prijave.
 
 To je prostor u kojem neko može da dođe sa pitanjem:
 
-„Želim u Španiju, ali ne znam odakle da počnem."
+„Želim u Španiju, ali ne znam odakle da počnem.“
 
 i da zajedno dođemo do konkretnog odgovora:
 
-**„Evo šta je moj sledeći korak."**
+**„Evo šta je moj sledeći korak.“**
 
 ---
 
@@ -38,4 +36,4 @@ To je ideja iza Elite Education.
 
 Ne da biramo umesto vas, već da vam pomognemo da **bolje razumete svoje mogućnosti i napravite izbor koji ima smisla za vas.**
 
-*Pogledajte i: [Moj prvi boravak u Madridu](/elite-guide/prvi-boravak-madrid)*
+*Pogledajte i: [Šta me je Madrid naučio o životu u inostranstvu](/elite-guide/prvi-boravak-madrid)*

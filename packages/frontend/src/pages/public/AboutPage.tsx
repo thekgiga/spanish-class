@@ -1,229 +1,73 @@
-import { Link } from "react-router-dom";
-import { ArrowRight, User, BookOpen, Eye, HeartHandshake } from "lucide-react";
-import { useTranslation } from "react-i18next";
-import { Button } from "@/components/ui/button";
+/**
+ * AboutPage — Elite Education "O nama" (/about, plan §4.2).
+ * Composes ONLY from the @/components/elite barrel + configs + i18n (about:ee.*, home:ee.* for reused sections).
+ * Hero (+ 2nd intro paragraph) → O osnivačici → values → #saradnja process → "Španija iz prve ruke" banner.
+ */
+import { useTranslation } from 'react-i18next';
+import { SEOMeta } from '@/components/shared/SEOMeta';
 import {
-  Accordion,
-  AccordionItem,
-  AccordionTrigger,
-  AccordionContent,
-} from "@/components/ui/accordion";
-import { MeshGradientBackground } from "@/components/marketing/MeshGradientBackground";
-import { BentoCell } from "@/components/marketing/BentoCell";
-import {
-  SolRule,
-  VibrantSectionLabel,
-  MarketingPageHeader,
-  VibrantFadeUp,
-} from "@/components/marketing/vibrant-helpers";
-
-const STANDOUT_ITEMS = [
-  { key: "i01" as const, Icon: User,         tone: "noche"       as const },
-  { key: "i02" as const, Icon: BookOpen,     tone: "mediterraneo" as const },
-  { key: "i03" as const, Icon: Eye,          tone: "fiesta"      as const },
-  { key: "i04" as const, Icon: HeartHandshake, tone: "noche"     as const },
-] as const;
+  COLLABORATION_ANCHOR,
+  ELITE_NAMESPACES,
+  FeatureBanner,
+  FounderStory,
+  HeroSplit,
+  LeadStatement,
+  PLACEHOLDER_ASSETS,
+  PROCESS_SECTION_KEYS,
+  PortraitPlaceholder,
+  ProcessSteps,
+  TransEm,
+  VALUES_SECTION_KEYS,
+  ValueGrid,
+  ctaHref,
+} from '@/components/elite';
 
 export function AboutPage() {
-  const { t } = useTranslation("home");
+  const { t } = useTranslation(ELITE_NAMESPACES);
+  const list = (key: string) => t(key, { returnObjects: true }) as string[];
+  const [heroLead, ...heroRest] = list('about:ee.hero.paragraphs');
 
   return (
-    <div>
-      {/* ── Hero — noche mesh canvas ── */}
-      <MeshGradientBackground
-        variant="noche"
-        as="section"
-        className="relative overflow-hidden pb-20 pt-24 sm:pb-28 sm:pt-32"
-      >
-        <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
-          <MarketingPageHeader
-            eyebrow={t("about.label")}
-            title={t("about.title")}
-            align="center"
-            tone="dark"
-          />
-        </div>
-      </MeshGradientBackground>
+    <>
+      <SEOMeta title={t('about:ee.seo.title')} description={t('about:ee.seo.description')} canonical="/about" type="website" />
 
-      <SolRule />
+      <HeroSplit
+        size="compact"
+        eyebrow={t('about:ee.hero.eyebrow')}
+        title={t('about:ee.hero.title')}
+        lead={heroLead}
+        image={{ ...PLACEHOLDER_ASSETS.hero, alt: t('about:ee.hero.imageAlt') }}
+      />
 
-      {/* ── About intro + Founder portrait — light canvas ── */}
-      <section className="bg-canvas py-14 sm:py-20">
-        <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
-          {/* Intro text + mission accordion */}
-          <VibrantFadeUp>
-            <div className="rounded-2xl border border-mkt-noche/10 bg-surface p-8">
-              <p className="text-base leading-relaxed text-mkt-noche/80">
-                {t("about.body1")}
-              </p>
-              <Accordion type="single" collapsible className="mt-6">
-                <AccordionItem value="mission" className="border-0">
-                  <AccordionTrigger className="py-2 text-xs font-semibold uppercase tracking-widest text-mkt-fiesta hover:text-mkt-fiesta/80">
-                    {t("about.mission_label")}
-                  </AccordionTrigger>
-                  <AccordionContent className="pt-1">
-                    <p className="text-base leading-relaxed text-mkt-noche/75">
-                      {t("about.body2")}
-                    </p>
-                    <p className="mt-4 text-base leading-relaxed text-mkt-noche/75">
-                      {t("about.mission_text")}
-                    </p>
-                  </AccordionContent>
-                </AccordionItem>
-              </Accordion>
-            </div>
-          </VibrantFadeUp>
+      {heroRest.length ? <LeadStatement tone="cream" paragraphs={heroRest} /> : null}
 
-          {/* Founder — 60/40 asymmetric editorial grid */}
-          <div className="mt-16 grid items-center gap-8 md:grid-cols-5">
-            {/* Left: bio text — 3 cols */}
-            <VibrantFadeUp className="md:col-span-3">
-              <VibrantSectionLabel tone="sol">
-                {t("founder.label")}
-              </VibrantSectionLabel>
-              <SolRule className="mb-6 mt-3" />
-              <div className="rounded-2xl border border-mkt-noche/10 bg-surface p-6">
-                <p className="text-base leading-relaxed text-mkt-noche/80">
-                  {t("founder.bio1")}
-                </p>
-                <Accordion type="single" collapsible className="mt-4">
-                  <AccordionItem value="bio" className="border-0">
-                    <AccordionTrigger className="py-2 text-sm font-medium text-mkt-noche/60 hover:text-mkt-fiesta">
-                      {t("founder.read_more")}
-                    </AccordionTrigger>
-                    <AccordionContent>
-                      <p className="mt-2 text-base leading-relaxed text-mkt-noche/75">
-                        {t("founder.bio2")}
-                      </p>
-                      <p className="mt-4 text-base leading-relaxed text-mkt-noche/75">
-                        {t("founder.bio3")}
-                      </p>
-                      <p className="mt-4 text-base leading-relaxed text-mkt-noche/75">
-                        {t("founder.bio4")}
-                      </p>
-                    </AccordionContent>
-                  </AccordionItem>
-                </Accordion>
-              </div>
-            </VibrantFadeUp>
+      <FounderStory
+        tone="white"
+        eyebrow={t('about:ee.founder.eyebrow')}
+        paragraphs={list('about:ee.founder.paragraphs')}
+        portrait={<PortraitPlaceholder />}
+      />
 
-            {/* Right: portrait — 2 cols, visual tension offset */}
-            <VibrantFadeUp
-              delay={0.15}
-              className="mt-8 md:col-span-2 md:-mt-12"
-            >
-              <MeshGradientBackground
-                variant="mediterraneo"
-                className="overflow-hidden rounded-2xl p-1"
-              >
-                <div className="overflow-hidden rounded-xl">
-                  <div
-                    className="flex h-80 w-full items-center justify-center bg-mkt-noche/50"
-                    aria-label={t("founder.image_alt")}
-                    role="img"
-                  >
-                    <User
-                      className="h-24 w-24 text-mkt-azahar/40"
-                      aria-hidden
-                    />
-                  </div>
-                  <div className="border-t border-mkt-azahar/10 bg-mkt-noche/60 px-5 py-4">
-                    <p className="font-mktdisplay text-lg font-semibold text-mkt-azahar">
-                      {t("founder.name")}
-                    </p>
-                    <p className="mt-1 text-sm text-mkt-azahar/70">
-                      {t("founder.role")}
-                    </p>
-                  </div>
-                </div>
-              </MeshGradientBackground>
-            </VibrantFadeUp>
-          </div>
-        </div>
-      </section>
+      <ValueGrid
+        eyebrow={t(VALUES_SECTION_KEYS.eyebrow)}
+        title={<TransEm i18nKey={VALUES_SECTION_KEYS.title} />}
+      />
 
-      <SolRule />
+      <ProcessSteps
+        id={COLLABORATION_ANCHOR}
+        eyebrow={t(PROCESS_SECTION_KEYS.aboutEyebrow)}
+        title={<TransEm i18nKey={PROCESS_SECTION_KEYS.title} />}
+        cta={{ label: t('common:ee.nav.cta'), to: ctaHref('consultation') }}
+      />
 
-      {/* ── Why Elite Education — BentoCell differentiators ── */}
-      <MeshGradientBackground
-        variant="noche"
-        as="section"
-        className="py-14 sm:py-20"
-      >
-        <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
-          <VibrantFadeUp className="mb-10 max-w-2xl">
-            <VibrantSectionLabel tone="sol">
-              {t("standout.label")}
-            </VibrantSectionLabel>
-            <SolRule className="mb-6 mt-3" />
-            <h2 className="font-mktdisplay text-2xl font-semibold text-mkt-azahar sm:text-3xl">
-              {t("standout.title")}
-            </h2>
-          </VibrantFadeUp>
-
-          <div className="grid items-stretch gap-4 sm:grid-cols-2">
-            {STANDOUT_ITEMS.map(({ key, Icon, tone }, i) => (
-              <VibrantFadeUp key={key} delay={i * 0.07} className="h-full">
-                <BentoCell tone={tone} className="h-full">
-                  <div className="flex gap-5">
-                    <div className="mt-0.5 flex-shrink-0">
-                      <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/15">
-                        <Icon
-                          className="h-5 w-5 text-mkt-sol"
-                          aria-hidden
-                        />
-                      </div>
-                    </div>
-                    <div>
-                      <h3 className="font-mktdisplay text-base font-semibold text-mkt-azahar">
-                        {t(`standout.${key}_title`)}
-                      </h3>
-                      <p className="mt-1.5 text-sm leading-relaxed text-mkt-azahar/75">
-                        {t(`standout.${key}_body`)}
-                      </p>
-                    </div>
-                  </div>
-                </BentoCell>
-              </VibrantFadeUp>
-            ))}
-          </div>
-        </div>
-      </MeshGradientBackground>
-
-      <SolRule />
-
-      {/* ── Partner promise — closing CTA ── */}
-      <MeshGradientBackground
-        variant="fiesta"
-        as="section"
-        className="py-20 sm:py-28"
-      >
-        <VibrantFadeUp className="mx-auto max-w-2xl px-8 text-center">
-          <p
-            className="font-mktdisplay text-5xl leading-none text-mkt-sol"
-            aria-hidden="true"
-          >
-            {'"'}
-          </p>
-          <SolRule className="mx-auto my-6 max-w-xs" />
-          <blockquote className="font-mktdisplay text-xl font-semibold leading-snug text-mkt-azahar sm:text-2xl">
-            {t("approach.subtitle")}
-          </blockquote>
-          <div className="mt-10 flex justify-center">
-            <Button
-              variant="primary"
-              size="lg"
-              className="bg-hero-ctaBg text-hero-ctaFg hover:bg-hero-ctaHover"
-              asChild
-            >
-              <Link to="/contact">
-                {t("cta.button")}
-                <ArrowRight className="ml-2 h-4 w-4" aria-hidden />
-              </Link>
-            </Button>
-          </div>
-        </VibrantFadeUp>
-      </MeshGradientBackground>
-    </div>
+      <FeatureBanner
+        tone="cream"
+        spacing="md"
+        eyebrow={t('home:ee.banner.eyebrow')}
+        title={t('home:ee.banner.title')}
+        body={t('home:ee.banner.body')}
+        cta={{ label: t('home:ee.banner.button'), to: ctaHref('firstHand') }}
+      />
+    </>
   );
 }

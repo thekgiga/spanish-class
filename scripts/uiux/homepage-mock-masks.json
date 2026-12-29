@@ -1,0 +1,27 @@
+{
+  "$comment": "Mask rectangles (CSS px at 1536x1024, DPR 1) excluded from the outside-mask mismatch in compare-homepage-mock.mjs. ALL coordinates are APPROXIMATIONS read off the mock; tighten them in P7 once real assets land. Base masks: hero photo (right ~55% of the hero below the 88px header) and the skyline illustration at the left of the 'Španija iz prve ruke' banner. NOTE: the mock shows BOTH dropdowns open over the hero photo (Usluge panel ~x765-970, Elite Guide panel ~x1030-1230, y88-220). The default state masks them with the photo; each dropdown state uses replaceBase so its own panel is compared while the other panel stays masked.",
+  "masks": [
+    { "id": "hero-photo", "x": 700, "y": 88, "width": 836, "height": 407 },
+    { "id": "banner-illustration", "x": 80, "y": 910, "width": 400, "height": 114 }
+  ],
+  "states": {
+    "dropdown-usluge": {
+      "replaceBase": true,
+      "masks": [
+        { "id": "hero-photo-below-panels", "x": 700, "y": 225, "width": 836, "height": 270 },
+        { "id": "hero-photo-left-of-usluge", "x": 700, "y": 88, "width": 60, "height": 137 },
+        { "id": "hero-photo-and-guide-panel", "x": 975, "y": 88, "width": 561, "height": 137 },
+        { "id": "banner-illustration", "x": 80, "y": 910, "width": 400, "height": 114 }
+      ]
+    },
+    "dropdown-guide": {
+      "replaceBase": true,
+      "masks": [
+        { "id": "hero-photo-below-panels", "x": 700, "y": 225, "width": 836, "height": 270 },
+        { "id": "hero-photo-and-usluge-panel", "x": 700, "y": 88, "width": 325, "height": 137 },
+        { "id": "hero-photo-right-of-guide", "x": 1235, "y": 88, "width": 301, "height": 137 },
+        { "id": "banner-illustration", "x": 80, "y": 910, "width": 400, "height": 114 }
+      ]
+    }
+  }
+}

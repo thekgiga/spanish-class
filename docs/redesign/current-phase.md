@@ -1,5 +1,44 @@
 # Current Redesign Phase
 
+## Elite Education — public-site redesign (current)
+
+**Status:** In progress — **P1 Foundations** (started 2026-12-29). P2 primitives and P3 navigation run in parallel once tokens land.
+**Plan:** [elite-education-redesign-plan.md](elite-education-redesign-plan.md) (decisions §0.1, components §3, phases §8, verification §9, reuse governance §13)
+**Rules:** root `CLAUDE.md` § "Elite Education — Public Site Rules" (replaces the Vibrant España 2026 rules)
+**Reference:** [reference/homepage-mock.jpg](reference/homepage-mock.jpg) (1536×1024) · copy: [reference/Elite_Education_Final_Srpska_Verzija.pdf](reference/Elite_Education_Final_Srpska_Verzija.pdf)
+**Tracking:** `EE-0xx` rows in [implementation-matrix.csv](implementation-matrix.csv)
+
+### Scope
+Public routes only (`/`, `/services`, `/about`, `/elite-guide`, `/faq`, `/contact`), rebuilt from a reusable library in `packages/frontend/src/components/elite/` under the `.ee-theme` scope. The authenticated app (`--ui-*` Editorial Teaching Studio) stays pixel-identical.
+
+### Phases
+| Phase | Scope | Status |
+|---|---|---|
+| P1 | Tokens (`elite.tokens.css`, `ee-*` Tailwind), fonts, `.ee-theme` scope, rules + guardrails | In progress |
+| P2 | Primitives + stories (`Elite/Primitives`) | Planned |
+| P3 | Header, MainNav + dropdowns, MobileNav, LanguageSwitcher, Footer, `navigation.config.ts` | Planned |
+| P4 | Homepage sections, sr copy + en/es drafts, pixel match vs mock | Planned |
+| P5 | Usluge, O nama, Elite Guide, FAQ, Kontakt on the library | Planned |
+| P6 | en/es review, key parity | Planned |
+| P7 | Pixel diff, axe, Lighthouse, responsive, cross-browser, E2E | Planned |
+| P8 | Remove `components/marketing/*`, `marketing.tokens.css`, old assets/keys; migrated-pages list → `src/pages/public/**` | Planned |
+
+### Guardrails (automatic)
+- `packages/frontend/eslint.config.js` — import restrictions for `src/components/elite/**` and every page in `scripts/uiux/elite-migrated-pages.json`
+- `scripts/uiux/check-elite-pages.mjs` — layout-only `className`s in migrated pages
+- `scripts/uiux/check-elite-tokens.mjs` — no raw colors outside `elite.tokens.css`; brand palette intact
+- `scripts/uiux/check-token-contrast.mjs` — elite brand pairs (§1.3)
+- `scripts/uiux/compare-homepage-mock.mjs` — pixel diff vs the mock (≤3% outside masks)
+
+### Exit criteria (whole redesign)
+- Homepage ≤3% mismatch vs mock outside photo masks at 1536×1024; dropdown states compared separately
+- Every public page listed in `elite-migrated-pages.json`, zero lint suppressions in `pages/public/**`
+- All strings in sr/en/es; 17 baseline E2E green; authenticated dashboard screenshot unchanged
+
+---
+
+# Previous phases (archive)
+
 ## Phase 0 — Architecture reconnaissance and regression baseline
 
 **Status:** Complete with documented blockers

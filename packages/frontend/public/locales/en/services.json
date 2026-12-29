@@ -1,0 +1,93 @@
+{
+  "ee": {
+    "seo": {
+      "title": "Services — Elite Education",
+      "description": "Study in Spain, Spanish language, language camps and educational programmes, and one-to-one consultations for anyone planning a move to Spain."
+    },
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Find your path to new opportunities.",
+      "lead": "Studies, language, camps and consultations — with a personal approach, clear information and support at every step.",
+      "ctaPrimary": "Book a consultation",
+      "imageAlt": "A Spanish university building in warm light"
+    },
+    "items": {
+      "studije": {
+        "title": "Study in Spain",
+        "tagline": "From first idea to enrolment.",
+        "intro": [
+          "Planning your studies abroad doesn’t have to be complicated. We help you find the right university and guide you through every step of the application."
+        ],
+        "bullets": [
+          "Choosing a university and degree programme",
+          "Reviewing admission requirements",
+          "Information on costs and deadlines",
+          "The PCE and UNEDasiss procedures",
+          "Preparing documents and applications"
+        ],
+        "closing": "There is no single path for everyone. So we look for the one that suits you.",
+        "cta": "Book a consultation",
+        "imageAlt": "Students outside a university building in Spain"
+      },
+      "spanski": {
+        "title": "Spanish language",
+        "tagline": "Spanish learned with purpose.",
+        "intro": [
+          "Learning programmes tailored to your level, pace and needs — from your very first words to advanced communication."
+        ],
+        "bullets": [
+          "Levels A1–C1",
+          "Private and group lessons",
+          "Conversation classes",
+          "DELE and SIELE exam preparation"
+        ],
+        "closing": "Speaking the language opens the door to new experiences.",
+        "cta": "Book a level assessment",
+        "imageAlt": "An open book and notes from a Spanish lesson"
+      },
+      "kampovi": {
+        "title": "Language camps & educational programmes",
+        "tagline": "Learn the language. Live new experiences. Broaden your horizons.",
+        "intro": [
+          "Language camps and educational programmes offer the chance to learn in an authentic setting, discover a new culture and grow in independence.",
+          "We share information on the programmes available, help you choose the right camp and walk you through the important details — age, language level, programme content and conditions."
+        ],
+        "bullets": [
+          "Choosing a programme and destination",
+          "Selecting the right accommodation",
+          "Application and document preparation",
+          "Liaising with the organisers"
+        ],
+        "closing": "Peace of mind for parents, an unforgettable experience for young people.",
+        "cta": "View programmes",
+        "imageAlt": "Young language-camp participants in a Spanish city"
+      },
+      "konsultacije": {
+        "title": "Spain consultations",
+        "tagline": "Is Spain in your plans? Let’s explore the possibilities.",
+        "intro": [
+          "Whether you are thinking about studying, relocating or simply a new experience in Spain, we offer one-to-one consultations and verified information to help you build the right plan."
+        ],
+        "bullets": [
+          "Choosing a city and region",
+          "Study options",
+          "Living and education costs",
+          "Housing and everyday life",
+          "Language preparation"
+        ],
+        "closing": "Spain feels closer when you know where to begin.",
+        "cta": "Book a consultation",
+        "imageAlt": "A square in a Spanish city in the afternoon"
+      }
+    },
+    "index": {
+      "ariaLabel": "Services on this page"
+    },
+    "banner": {
+      "eyebrow": "The first step",
+      "title": "Not sure where to start?",
+      "body": "Tell us what you are planning — together we will find the path that suits you, with clear information and support at every step.",
+      "cta": "Book a consultation"
+    }
+  }
+}

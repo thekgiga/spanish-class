@@ -81,51 +81,91 @@
   "articles": {
     "upis-fakulteta": {
       "title": "How to enrol in a university in Spain?",
-      "excerpt": "The process involves choosing a programme, checking admission requirements, preparing documentation, and tracking deadlines. Here is where to start."
+      "excerpt": "Admission involves choosing a study programme, checking entry requirements, preparing your documents and keeping track of deadlines. Here is an overview of the key steps to help you understand the procedure."
     },
     "unedasiss": {
       "title": "What is UNEDasiss and who needs it?",
-      "excerpt": "UNEDasiss is not a one-size-fits-all requirement. Whether you need it depends on your home education system and the specific university you are applying to."
+      "excerpt": "UNEDasiss plays an important role in the admission of international applicants to Spanish universities. Yet not every applicant needs the same accreditation or services — which ones apply depends on your previous education and the requirements of your chosen university."
     },
     "pce-priprema": {
       "title": "What is PCE and how do you prepare?",
-      "excerpt": "The right question is not 'how do I pass PCE?' but 'which PCE subjects do I actually need?' Start with the right question."
+      "excerpt": "PCE exams are an important part of admission to certain Spanish universities. Before you start preparing, however, you need to establish which subjects to take and how their results are weighted for admission."
     },
     "troskovi-studija": {
       "title": "How much do studies and student life in Spain cost?",
-      "excerpt": "The national average is around €15.37 per ECTS credit at public universities, but city and lifestyle choices matter just as much as tuition fees."
+      "excerpt": "University tuition and everyday living costs make up most of a student’s budget. The final amount, however, depends on your chosen programme, the city and the type of accommodation."
     },
     "dele-ili-siele": {
       "title": "DELE or SIELE — which exam should you choose?",
-      "excerpt": "DELE is a permanent diploma with no expiry. SIELE is a digital multi-level system valid for five years. The choice depends on what you need the certificate for."
+      "excerpt": "DELE and SIELE are internationally recognised Spanish exams, but they differ in format, in how they are taken and in how long they remain valid. The right choice depends on your goals and on the institution you plan to submit the certificate to."
     },
     "nivo-spanskog": {
       "title": "How to assess your Spanish level?",
-      "excerpt": "A level is a starting point for a plan, not a label. A proper assessment covers reading, listening, grammar, writing, and speaking — not just films you understand."
+      "excerpt": "Knowing your level is the starting point for further progress. A reliable assessment goes beyond how much Spanish you understand: it covers reading, listening, grammar, writing and speaking."
     },
     "koji-grad": {
       "title": "Madrid, Barcelona, Valencia or Málaga — which city is right for you?",
-      "excerpt": "There is no single best city for every student. It depends on your budget, your studies, your lifestyle, and your priorities."
+      "excerpt": "There is no single ideal city for every student. The right choice depends on your study programme, budget, lifestyle and the kind of setting in which you want to spend your student years."
     },
     "smestaj": {
       "title": "How to find accommodation in Spain?",
-      "excerpt": "Location is part of the decision, not just price. A room 100 € cheaper may not be cheaper if it adds two hours of commuting per day."
+      "excerpt": "Price is not the only criterion when choosing student accommodation. Location, living conditions and distance from the university matter just as much for your everyday quality of life."
     },
     "prvi-jezicki-kamp": {
       "title": "What to know before your child's first language camp?",
-      "excerpt": "Do not choose a camp only by the city or the photos. Here is what to check first — and what your child should know before they leave."
+      "excerpt": "A first language camp abroad brings new experiences — and a certain responsibility when it comes to organisation. Before choosing a programme, it is worth checking a few things that will make the stay rewarding and safe for your child."
     },
     "pet-stvari-spanija": {
       "title": "Five things you only notice after spending real time in Spain",
-      "excerpt": "The first visit stays with the sights and food. A longer stay brings an entirely different view. There is always a version of Spain you have not yet discovered."
+      "excerpt": "A longer stay gives you the chance to understand everyday life, the people and the differences that make Spain so fascinating. Because there is always a version of Spain you have not yet discovered."
     },
     "prvi-boravak-madrid": {
-      "title": "My first time in Madrid — what I would do differently today",
-      "excerpt": "The most I learned was when I had to figure things out on my own. That experience later became central to how I work with students."
+      "title": "What Madrid taught me about living abroad",
+      "excerpt": "I learned the most when I had to manage on my own. Over time, that experience also became important in my work with pupils and students who are thinking of going abroad."
     },
     "zasto-elite-education": {
       "title": "Why I started Elite Education",
       "excerpt": "Not to process applications, but to be the place where someone can arrive with 'I want to go to Spain, but I don't know where to start' and leave with a clear next step."
     }
+  },
+  "ee": {
+    "seo": {
+      "title": "Elite Guide — Spain, first-hand",
+      "description": "Inspiration, reliable information and expert advice for anyone who wants to learn, study or begin a new chapter of life in Spain."
+    },
+    "hub": {
+      "eyebrow": "Elite Guide",
+      "title": "Spain, first-hand.",
+      "lead": "Inspiration, reliable information and expert advice for anyone who wants to learn, study or begin a new chapter of life in Spain.",
+      "imageAlt": "Madrid streets at sunset"
+    },
+    "idea": {
+      "title": "It all begins with an idea.",
+      "body": "Elite Education was born of personal experience, a love of Spain and the belief that good choices begin with good information. Discover the idea that inspired us and the values that underpin our work today.",
+      "button": "Why Elite Education?"
+    },
+    "paths": {
+      "heading": "Where would you like to start?",
+      "study": {
+        "title": "I want to study in Spain",
+        "description": "Universities, admissions and entrance exams."
+      },
+      "language": {
+        "title": "I want to learn Spanish",
+        "description": "Levels, certificates and where to begin."
+      },
+      "camps": {
+        "title": "I’m a parent exploring language camps",
+        "description": "All about programmes, age groups, accommodation and organisation."
+      }
+    },
+    "qa": {
+      "title": "Q&A"
+    },
+    "stories": {
+      "title": "Stories & experiences",
+      "lead": "Real experiences from Spain — and what to know before your first language camp."
+    },
+    "readArticle": "Read the article"
   }
 }
