@@ -85,8 +85,8 @@ export interface StructuredDataBreadcrumb {
  * const meta = generateMetaTags({
  *   title: 'Premium Spanish Classes',
  *   description: 'Book Spanish lessons online',
- *   canonical: 'https://spanishclass.com/',
- *   ogImage: 'https://spanishclass.com/og-image.jpg',
+ *   canonical: 'https://elite-education.rs/',
+ *   ogImage: 'https://elite-education.rs/og-image.jpg',
  * });
  */
 export function generateMetaTags(config: MetaTags): MetaTags {
@@ -276,7 +276,7 @@ export function generateBreadcrumbSchema(
  */
 export function generateCanonicalUrl(
   path: string,
-  baseUrl: string = "https://spanishclass.com",
+  baseUrl: string = "https://elite-education.rs",
 ): string {
   // Remove trailing slash from base URL
   const cleanBase = baseUrl.replace(/\/$/, "");
@@ -302,7 +302,7 @@ export function generateCanonicalUrl(
  */
 export function generateOgImageUrl(
   imagePath: string,
-  baseUrl: string = "https://spanishclass.com",
+  baseUrl: string = "https://elite-education.rs",
 ): string {
   // If already absolute URL, return as-is
   if (imagePath.startsWith("http://") || imagePath.startsWith("https://")) {
@@ -393,7 +393,7 @@ export function generateCourseSchema(config: {
     provider: {
       "@type": "Organization",
       name: config.provider || "SpanishClass",
-      sameAs: "https://spanishclass.com",
+      sameAs: "https://elite-education.rs",
     },
   };
 
@@ -480,8 +480,8 @@ export const defaultSEO: MetaTags = {
   title: "Spanish Class - Premium Online Spanish Lessons",
   description:
     "Book premium Spanish lessons with certified teachers. Personalized 1-on-1 classes starting at 2000 RSD. Learn Spanish online at your own pace.",
-  canonical: "https://spanishclass.com/",
-  ogImage: "https://spanishclass.com/og-image.jpg",
+  canonical: "https://elite-education.rs/",
+  ogImage: "https://elite-education.rs/og-image.jpg",
   ogType: "website",
   twitterCard: "summary_large_image",
   keywords: [

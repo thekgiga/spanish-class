@@ -306,8 +306,8 @@ vercel --prod
 ### Environment Variables
 
 ```env
-VITE_API_URL=https://api.spanishclass.com
-VITE_SITE_URL=https://spanishclass.com
+VITE_API_URL=/api
+VITE_SITE_URL=https://elite-education.rs
 ```
 
 ## 🎯 Browser Support

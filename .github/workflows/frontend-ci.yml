@@ -62,7 +62,7 @@ jobs:
       - name: Build production bundle
         run: npm run build --workspace=@spanish-class/frontend
         env:
-          VITE_SITE_URL: https://spanishclass.com
+          VITE_SITE_URL: https://elite-education.rs
           VITE_API_URL: https://api.spanishclass.com
 
       - name: Upload build artifacts
