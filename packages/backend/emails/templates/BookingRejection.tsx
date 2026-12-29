@@ -18,7 +18,7 @@ export default function BookingRejection({
   professorName,
   classTime,
   reason,
-  browseSlotsUrl = "https://casovispanskog.rs/slots",
+  browseSlotsUrl = "https://elite-education.rs/slots",
   locale = "en",
 }: BookingRejectionProps) {
   const t = getTranslations(locale).bookingRejected;

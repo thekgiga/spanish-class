@@ -38,7 +38,7 @@ export function Footer() {
               {t("navigation.contact")}
             </Link>
             <a
-              href="mailto:professor@spanishclass.com"
+              href="mailto:info@elite-education.rs"
               className="flex items-center gap-1.5 text-[hsl(var(--mkt-azahar)/0.75)] hover:text-mkt-sol transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--mkt-mediterraneo))] rounded"
             >
               <Mail className="h-4 w-4" aria-hidden="true" />

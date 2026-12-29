@@ -11,7 +11,7 @@ services:
       - "80:80"
       - "443:443"
     environment:
-      SITE_ADDRESS: ${SITE_ADDRESS}     # e.g. spanishclass.com  (or :80 for local)
+      SITE_ADDRESS: ${SITE_ADDRESS}     # e.g. elite-education.rs  (or :80 for local)
       ACME_EMAIL:   ${ACME_EMAIL}
     volumes:
       - ./caddy/Caddyfile:/etc/caddy/Caddyfile:ro

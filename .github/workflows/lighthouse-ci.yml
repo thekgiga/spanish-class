@@ -30,7 +30,7 @@ jobs:
       - name: Build production bundle
         run: npm run build
         env:
-          VITE_SITE_URL: https://spanishclass.com
+          VITE_SITE_URL: https://elite-education.rs
           VITE_API_URL: https://api.spanishclass.com
 
       - name: Run Lighthouse CI

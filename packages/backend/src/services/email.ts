@@ -41,9 +41,9 @@ if (!isLiveKey) {
 }
 
 const EMAIL_FROM =
-  process.env.EMAIL_FROM || "Spanish Class <noreply@spanishclass.com>";
+  process.env.EMAIL_FROM || "Elite Education <noreply@elite-education.rs>";
 const PROFESSOR_EMAIL =
-  process.env.PROFESSOR_EMAIL || "professor@spanishclass.com";
+  process.env.PROFESSOR_EMAIL || "info@elite-education.rs";
 const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
 
 // Exported for use by the BullMQ email worker in worker.ts

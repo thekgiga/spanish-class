@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://spanishclass.com/sitemap.xml
+Sitemap: https://elite-education.rs/sitemap.xml
