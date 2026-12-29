@@ -31,6 +31,13 @@ Have these open/ready:
 
 ## Phase 1 — Ship the repo changes (laptop, 15 min)
 
+> ✅ **Done 2026-12-29**: merged to `main` via PR #81 (`chore(domain): move production
+> to elite-education.rs`). Skip to Phase 2. The steps below are kept for reference.
+>
+> Known CI noise: the *Lighthouse* and *Frontend Quality / static-quality* checks fail on
+> every commit since 2026-10 ("Failed to resolve entry for package @spanish-class/shared":
+> those workflows don't build the shared package first). Not caused by this change.
+
 The domain changes are already in the working tree on `redesign-homepage`, but
 mixed with uncommitted redesign work. Ship them separately to `main`:
 
@@ -69,8 +76,8 @@ booking-rejection email link, CI build URL; real PWA icons and removal of an unu
 hero preload. Calendar-invite UIDs (`@spanishclass.com` in `ics.ts`) are intentionally
 unchanged so existing invites still update/cancel correctly.
 
-> Merging to `main` auto-deploys to **staging** only. Production changes nothing until Phase 7.
-> If you have no staging server, that job fails. That is harmless.
+> Merging to `main` changes nothing in production. The server only picks it up
+> with `git pull` + rebuild in Phase 7 (the CI deploy workflow does not run).
 
 ---
 
@@ -139,12 +146,15 @@ Mirror the old zone:
 
 ---
 
-## Phase 5 — GitHub secrets (2 min)
+## Phase 5 — GitHub secrets (optional, 2 min)
 
-Repo → Settings → Secrets and variables → Actions:
+> As of 2026-12-29 the **Deploy workflow has never run**: GitHub rejects
+> `.github/workflows/deploy.yml` ("workflow file issue") and the repo has no Actions
+> secrets. Production is deployed **by building on the VM** (Phase 7). You can skip this
+> phase; set the secrets only when the CI deploy pipeline is fixed.
 
 - [ ] `PROD_DOMAIN` = `elite-education.rs`
-- [ ] `STAGING_DOMAIN` = `staging.elite-education.rs` (only if you run a staging VM, in which case also add a DNS record for it)
+- [ ] `STAGING_DOMAIN` = `staging.elite-education.rs` (only if you run a staging VM)
 
 ---
 
@@ -193,14 +203,44 @@ curl -I https://casovispanskog.rs/health      # still 200
 
 ---
 
-## Phase 7 — Production deploy (15 min)
+## Phase 7 — Rebuild and deploy on the VM (15–20 min, ~1 min downtime)
 
-The frontend bakes the site URL in at build time, so it must be rebuilt:
+The frontend bakes the site URL in at build time, and the code changes from Phase 1
+must reach the server. Production is built on the VM itself (the CI deploy never ran):
 
-- [ ] GitHub → **Actions → Deploy → Run workflow** → branch `main`, target **production** → approve the gate.
-- [ ] Wait for "smoke OK" in the job log (it checks `https://$PROD_DOMAIN/health`).
+```bash
+ssh <user>@<vm-ip>
+cd /srv/spanish-class
 
-If the smoke test fails, the job automatically rolls back to the previous image. See *Troubleshooting*.
+# 1. Check what the server runs before changing it
+git status -sb            # expect branch main, no local edits
+git log --oneline -1      # note this SHA for rollback: ____________
+docker compose images     # expect spanish-class-*:local (built on the VM)
+
+# 2. Get the Phase 1 changes
+git pull --ff-only origin main
+
+# 3. Build new images (uses VITE_SITE_URL from .env)
+docker compose build --no-cache backend frontend
+
+# 4. Recreate the frontend volume. Docker seeds a named volume only when it is
+#    created, so without this step the OLD JS bundle keeps being served.
+docker compose down                                   # downtime starts
+docker volume rm spanish-class_frontend_dist
+docker compose up -d                                  # downtime ends (~1 min)
+
+# 5. Smoke test
+docker compose ps
+curl -fsS https://elite-education.rs/health && echo OK
+curl -s https://elite-education.rs/about | grep -o 'rel="canonical"[^>]*'
+```
+
+> `docker compose down` keeps the MySQL, Redis and Caddy volumes. **Never** add `-v`.
+> If `docker volume ls` shows a different prefix than `spanish-class_`, use that name.
+
+If `docker compose images` showed `ghcr.io/...` images instead of `:local`, the
+server pulls prebuilt images. In that case set `BACKEND_IMAGE`/`FRONTEND_IMAGE` in
+`.env` to `spanish-class-backend:local`/`spanish-class-frontend:local` before step 3.
 
 ---
 
@@ -259,7 +299,9 @@ cp .env.bak-<date> .env
 cp config/prod/.env.bak-<date> config/prod/.env
 docker compose up -d
 ```
-Then set the GitHub secret `PROD_DOMAIN` back to `casovispanskog.rs` and re-run the production deploy.
+Because the old domain stays in `SITE_ADDRESS` throughout, casovispanskog.rs keeps working even
+if you don't roll back. To roll back the code too: `git checkout <SHA noted in Phase 7>`, then
+repeat Phase 7 steps 3–4.
 
 ---
 
@@ -275,5 +317,6 @@ Then set the GitHub secret `PROD_DOMAIN` back to `casovispanskog.rs` and re-run 
 | Login/booking fails, console says CORS | `CORS_ALLOWED_ORIGINS` missing the new domain | Fix `config/prod/.env`, `docker compose up -d` |
 | No emails sent; backend log mentions domain not verified | Resend domain not verified | Finish Phase 4b |
 | Emails land in spam | DKIM/SPF missing or proxied | Resend records must be **DNS only**; check "Show original" |
-| Canonical/OG still shows old domain | Frontend not rebuilt | Phase 7 (PROD_DOMAIN secret must be set first) |
-| Deploy smoke test fails | `PROD_DOMAIN` set but server not yet serving the new domain | Do Phase 6 before Phase 7 |
+| Canonical/OG still shows old domain | Old frontend bundle still in the volume, or `VITE_SITE_URL` not set in `.env` before building | Fix `.env`, repeat Phase 7 steps 3–4 (incl. `docker volume rm`) |
+| Site still looks old after rebuild | `frontend_dist` volume not recreated | Phase 7 step 4 |
+| `git pull` refuses (local changes / diverged) | Someone edited files on the server | `git stash push -m server-edits` or inspect with `git diff` first; don't force |
